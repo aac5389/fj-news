@@ -1,7 +1,335 @@
 {
- "updated": "2026-11-29T21:53:32.759060+00:00",
+ "updated": "2026-11-30T03:06:31.570654+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9872090,
+   "ts": "2026-11-30T02:36:35+00:00",
+   "ingested": "2026-11-30T03:06:31.569655+00:00",
+   "headline": "S.Korea central bank sells 91-day monetary stabilization bonds with yield of 3.290%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872074,
+   "ts": "2026-11-30T02:04:45+00:00",
+   "ingested": "2026-11-30T03:06:31.569675+00:00",
+   "headline": "BoJ Governor Ueda: will consider impact of past rate hikes on small firms, regional banks in policy guidance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872073,
+   "ts": "2026-11-30T02:04:12+00:00",
+   "ingested": "2026-11-30T03:06:31.569688+00:00",
+   "headline": "BoJ Governor Ueda: will keep close eye on fx market fluctuations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872072,
+   "ts": "2026-11-30T02:03:38+00:00",
+   "ingested": "2026-11-30T03:06:31.569701+00:00",
+   "headline": "BoJ Governor Ueda: crucial for fx rates to adjust in line with fundamentals",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872006,
+   "ts": "2026-11-30T01:57:34+00:00",
+   "ingested": "2026-11-30T03:06:31.569713+00:00",
+   "headline": "BoJ governor Ueda: stock prices volatile amid uncertainty on US AI regulation, monitoring moves closely",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872005,
+   "ts": "2026-11-30T01:55:54+00:00",
+   "ingested": "2026-11-30T03:06:31.569723+00:00",
+   "headline": "South Korea financial institutions to boost fundraising from Monday: regulator",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872004,
+   "ts": "2026-11-30T01:54:34+00:00",
+   "ingested": "2026-11-30T03:06:31.569734+00:00",
+   "headline": "South Korea to increase securities market stabilization fund: financial regulator",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9872003,
+   "ts": "2026-11-30T01:51:03+00:00",
+   "ingested": "2026-11-30T03:06:31.569745+00:00",
+   "headline": "US Treasury Secretary Bessent: Will continue to deny Tehran the resources it uses to threaten global security - Post on X",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871990,
+   "ts": "2026-11-30T01:37:54+00:00",
+   "ingested": "2026-11-30T03:06:31.569755+00:00",
+   "headline": "South Korea's Blue House: closely coordinating with China on Kim Jong Un's visit",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871989,
+   "ts": "2026-11-30T01:34:46+00:00",
+   "ingested": "2026-11-30T03:06:31.569782+00:00",
+   "headline": "South Korea unification ministry: hopes North Korea-China summit aids peace and stability on Korean peninsula",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871988,
+   "ts": "2026-11-30T01:32:44+00:00",
+   "ingested": "2026-11-30T03:06:31.569793+00:00",
+   "headline": "Chinese Composite PMI Actual 50.0 (Forecast -, Previous 49.7)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871984,
+   "ts": "2026-11-30T01:31:20+00:00",
+   "ingested": "2026-11-30T03:06:31.569803+00:00",
+   "headline": "China cbank pumps record daily cash via overnight reverse repos - source calculation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871980,
+   "ts": "2026-11-30T01:30:38+00:00",
+   "ingested": "2026-11-30T03:06:31.569813+00:00",
+   "headline": "Chinese NBS Manufacturing PMI Actual 49.4 (Forecast 49.4, Previous 49.3)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871979,
+   "ts": "2026-11-30T01:30:37+00:00",
+   "ingested": "2026-11-30T03:06:31.569823+00:00",
+   "headline": "Chinese NBS Non-Manufacturing PMI Actual 49.7 (Forecast 49.6, Previous 49.7)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871983,
+   "ts": "2026-11-30T01:30:19+00:00",
+   "ingested": "2026-11-30T03:06:31.569836+00:00",
+   "headline": "China November official manufacturing PMI at 49.4 vs 49.3 in October",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871982,
+   "ts": "2026-11-30T01:30:19+00:00",
+   "ingested": "2026-11-30T03:06:31.569845+00:00",
+   "headline": "China November official composite PMI at 50.0",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871981,
+   "ts": "2026-11-30T01:30:18+00:00",
+   "ingested": "2026-11-30T03:06:31.569855+00:00",
+   "headline": "China November official non-manufacturing PMI steady at 49.7 versus October's 49.7",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871978,
+   "ts": "2026-11-30T01:22:56+00:00",
+   "ingested": "2026-11-30T03:06:31.569867+00:00",
+   "headline": "BoJ governor Ueda: key factor for Japan, global economies in mid- to long-term will be how AI-related demand holds up",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871977,
+   "ts": "2026-11-30T01:22:00+00:00",
+   "ingested": "2026-11-30T03:06:31.569877+00:00",
+   "headline": "BoJ Governor Ueda: Rules on data centre building in US may soon be discussed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871976,
+   "ts": "2026-11-30T01:21:44+00:00",
+   "ingested": "2026-11-30T03:06:31.569888+00:00",
+   "headline": "China cbank injects 1.0835 trillion yuan via overnight reverse repos at 1.25%: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871975,
+   "ts": "2026-11-30T01:17:45+00:00",
+   "ingested": "2026-11-30T03:06:31.569897+00:00",
+   "headline": "BoJ Governor Ueda: monthly core CPI may exceed 3% near fiscal year-end",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871974,
+   "ts": "2026-11-30T01:17:44+00:00",
+   "ingested": "2026-11-30T03:06:31.569908+00:00",
+   "headline": "BoJ governor Ueda: pursuing price stability via monetary policy lays groundwork for firms to actively invest in growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871973,
+   "ts": "2026-11-30T01:17:44+00:00",
+   "ingested": "2026-11-30T03:06:31.569921+00:00",
+   "headline": "BoJ Governor Ueda: stabilising core inflation at 2% is key to avoiding excessive price rises, maintaining inflation at suitable level over medium term",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871972,
+   "ts": "2026-11-30T01:17:41+00:00",
+   "ingested": "2026-11-30T03:06:31.569932+00:00",
+   "headline": "BoJ Governor Ueda: consumer prices for a broad range of items expected to keep rising for now",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871971,
+   "ts": "2026-11-30T01:17:41+00:00",
+   "ingested": "2026-11-30T03:06:31.569943+00:00",
+   "headline": "Saudi civil defense: danger has passed in Najran city, Wadi Al-Dawasir and As-Sulayyil governorates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871970,
+   "ts": "2026-11-30T01:17:40+00:00",
+   "ingested": "2026-11-30T03:06:31.569954+00:00",
+   "headline": "BoJ Governor Ueda: growing number of companies cite rise in material costs and labor shortages as investment constraints",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871969,
+   "ts": "2026-11-30T01:17:37+00:00",
+   "ingested": "2026-11-30T03:06:31.569965+00:00",
+   "headline": "BoJ Governor Ueda: price pressures in B2B transactions are clearly spreading to consumer prices recently",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871968,
+   "ts": "2026-11-30T01:17:36+00:00",
+   "ingested": "2026-11-30T03:06:31.569976+00:00",
+   "headline": "BoJ Governor Ueda: firms likely to sustain wage growth despite temporary price drop, supporting underlying inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871967,
+   "ts": "2026-11-30T01:17:35+00:00",
+   "ingested": "2026-11-30T03:06:31.569990+00:00",
+   "headline": "BoJ Governor Ueda: Japan\u2019s economic growth expected to increase moderately from fiscal 2027 onward",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871966,
+   "ts": "2026-11-30T01:17:34+00:00",
+   "ingested": "2026-11-30T03:06:31.570001+00:00",
+   "headline": "BoJ Governor Ueda: labour and management seem eager to boost pay in next year's wage talks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871965,
+   "ts": "2026-11-30T01:17:34+00:00",
+   "ingested": "2026-11-30T03:06:31.570012+00:00",
+   "headline": "BoJ Governor Ueda: economy likely supported by factors like rise in AI-related demand, government initiatives",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871964,
+   "ts": "2026-11-30T01:17:32+00:00",
+   "ingested": "2026-11-30T03:06:31.570022+00:00",
+   "headline": "BoJ Governor Ueda: Inflation expectations may become unstable from various shocks, pushing core inflation away from 2%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871953,
+   "ts": "2026-11-30T01:10:22+00:00",
+   "ingested": "2026-11-30T03:06:31.570032+00:00",
+   "headline": "Saudi civil defense issues warning over potential threat in Najran city",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871935,
+   "ts": "2026-11-30T00:30:26+00:00",
+   "ingested": "2026-11-30T03:06:31.570042+00:00",
+   "headline": " Australian Gross Company Profits Actual 1.5% (Forecast 1.4%, Previous 1.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871934,
+   "ts": "2026-11-30T00:30:25+00:00",
+   "ingested": "2026-11-30T03:06:31.570052+00:00",
+   "headline": "Australian Business Inventories Actual 0.4% (Forecast -0.3%, Previous -0.2%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871933,
+   "ts": "2026-11-30T00:21:44+00:00",
+   "ingested": "2026-11-30T03:06:31.570064+00:00",
+   "headline": "Taiwan\u2019s Gigabyte: We did not present Alice Huang to Nvidia\u2019s Jensen Huang",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871921,
+   "ts": "2026-11-30T00:00:26+00:00",
+   "ingested": "2026-11-30T03:06:31.570073+00:00",
+   "headline": "NBNZ Own Activity Actual 49.6 (Forecast -, Previous 46.2)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871920,
+   "ts": "2026-11-30T00:00:25+00:00",
+   "ingested": "2026-11-30T03:06:31.570082+00:00",
+   "headline": "NBNZ Business Outlook Actual 57.0 (Forecast -, Previous 52.5)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871919,
+   "ts": "2026-11-29T23:50:29+00:00",
+   "ingested": "2026-11-30T03:06:31.570092+00:00",
+   "headline": "Japanese Industrial Output Prelim MoM SA Actual -1.6% (Forecast 2.1%, Previous 2.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871918,
+   "ts": "2026-11-29T23:50:28+00:00",
+   "ingested": "2026-11-30T03:06:31.570102+00:00",
+   "headline": "Japanese Retail Sales YoY Actual 3.6% (Forecast 2.7%, Previous 2.3%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9871886,
+   "ts": "2026-11-29T22:06:52+00:00",
+   "ingested": "2026-11-30T03:06:31.570113+00:00",
+   "headline": "Spain's PM Pedro Sanchez calls PP leader Feijoo to concede defeat in Sunday's election - EFE",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9871851,
    "ts": "2026-11-29T20:17:47+00:00",
@@ -3671,334 +3999,6 @@
    "ts": "2026-11-24T18:17:34+00:00",
    "ingested": "2026-11-24T23:51:12.054166+00:00",
    "headline": "BoC Governor Macklem: There is a build-up of cost pressures, history shows they usually take eight to nine months to show up in prices",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866513,
-   "ts": "2026-11-24T18:10:15+00:00",
-   "ingested": "2026-11-24T23:51:12.054175+00:00",
-   "headline": "BoC's Gov. Macklem: Of course we care about employment.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866512,
-   "ts": "2026-11-24T18:07:36+00:00",
-   "ingested": "2026-11-24T23:51:12.054188+00:00",
-   "headline": "Democratic Senate Leader Schumer accuses Nvidia CEO Huang of shipping \"extremely advanced chips to China, violating US export control law\" - Statement on X. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866511,
-   "ts": "2026-11-24T18:07:14+00:00",
-   "ingested": "2026-11-24T23:51:12.054197+00:00",
-   "headline": "BMO expects Bank of Canada to hike in December.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866510,
-   "ts": "2026-11-24T18:03:21+00:00",
-   "ingested": "2026-11-24T23:51:12.054206+00:00",
-   "headline": "US 5 Yr Note Auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866508,
-   "ts": "2026-11-24T18:02:20+00:00",
-   "ingested": "2026-11-24T23:51:12.054216+00:00",
-   "headline": "US 5-Year Note Bid-to-Cover Actual 2.370 (Forecast -, Previous 2.330)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866507,
-   "ts": "2026-11-24T18:02:06+00:00",
-   "ingested": "2026-11-24T23:51:12.054229+00:00",
-   "headline": "US 5-Year Note High Yield Actual 4.719% (Forecast -, Previous 4.845%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866490,
-   "ts": "2026-11-24T18:00:18+00:00",
-   "ingested": "2026-11-24T23:51:12.054240+00:00",
-   "headline": "Treasury WI 5 Yr yield 4.716% before $70 billion auction.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866489,
-   "ts": "2026-11-24T17:58:45+00:00",
-   "ingested": "2026-11-24T23:51:12.054253+00:00",
-   "headline": "Israeli Defense Minister Katz: Iran believed to be working to develop a dirty bomb. They are moving from enrichment to nuclear weapons - Israel I24 News Reporter on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866488,
-   "ts": "2026-11-24T17:47:42+00:00",
-   "ingested": "2026-11-24T23:51:12.054263+00:00",
-   "headline": "Iran claims container ship struck north of Oman's Khasab - IRIB",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866475,
-   "ts": "2026-11-24T17:45:58+00:00",
-   "ingested": "2026-11-24T23:51:12.054272+00:00",
-   "headline": "Fed bids for 5-year notes total $7.2 bln.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866470,
-   "ts": "2026-11-24T17:33:23+00:00",
-   "ingested": "2026-11-24T23:51:12.054284+00:00",
-   "headline": "BoC December rate hike chances rise to 80% from 65% after Macklem remarks, swap market data shows.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866464,
-   "ts": "2026-11-24T17:28:52+00:00",
-   "ingested": "2026-11-24T23:51:12.054295+00:00",
-   "headline": "BoC's Gov. Macklem: We will not rely exclusively on the two main core measures.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866463,
-   "ts": "2026-11-24T17:28:41+00:00",
-   "ingested": "2026-11-24T23:51:12.054307+00:00",
-   "headline": "BoC's Gov. Macklem: Our 2% target applies to total CPI inflation. Core measures are an input into our outlook for total CPI, not a target.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866462,
-   "ts": "2026-11-24T17:28:23+00:00",
-   "ingested": "2026-11-24T23:51:12.054318+00:00",
-   "headline": "BoC's Gov. Macklem: We need to communicate more clearly how we use core inflation measures.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866461,
-   "ts": "2026-11-24T17:28:02+00:00",
-   "ingested": "2026-11-24T23:51:12.054329+00:00",
-   "headline": "BoC's Gov. Macklem: Monetary policy framework has performed well but that doesn't mean we can't do better.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866459,
-   "ts": "2026-11-24T17:27:41+00:00",
-   "ingested": "2026-11-24T23:51:12.054342+00:00",
-   "headline": "BoC's Gov. Macklem: If inflation goes up but is expected to come down on its own, we generally don't need to respond.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866458,
-   "ts": "2026-11-24T17:27:29+00:00",
-   "ingested": "2026-11-24T23:51:12.054356+00:00",
-   "headline": "BoC's Gov. Macklem: A temporary disruption to supply can have bigger, broader and longer-lasting effects on inflation if economy is already running hot.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866457,
-   "ts": "2026-11-24T17:27:13+00:00",
-   "ingested": "2026-11-24T23:51:12.054370+00:00",
-   "headline": "BoC's Gov. Macklem: Economic shocks are now likely to be larger, more frequent and more difficult to assess in real time. It's hard to know how monetary policy should respond.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866456,
-   "ts": "2026-11-24T17:26:56+00:00",
-   "ingested": "2026-11-24T23:51:12.054382+00:00",
-   "headline": "BoC's Gov. Macklem: Increased supply shocks mean inflation is likely to be pushed off course more frequently and for longer.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866455,
-   "ts": "2026-11-24T17:26:42+00:00",
-   "ingested": "2026-11-24T23:51:12.054392+00:00",
-   "headline": "BoC's Gov. Macklem: Economy has shown more resilience than we expected.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866454,
-   "ts": "2026-11-24T17:26:31+00:00",
-   "ingested": "2026-11-24T23:51:12.054405+00:00",
-   "headline": "BoC's Gov. Macklem: Businesses are set to pass through more costs to consumers and this second-round effect of the oil shock will add to inflation persistence.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866453,
-   "ts": "2026-11-24T17:26:20+00:00",
-   "ingested": "2026-11-24T23:51:12.054417+00:00",
-   "headline": "BoC's Gov. Macklem: End-year inflation may not be quite as high as the roughly 3.5% the bank of Canada predicted in October.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866452,
-   "ts": "2026-11-24T17:25:59+00:00",
-   "ingested": "2026-11-24T23:51:12.054429+00:00",
-   "headline": "BoC Summary: Renewed framework drops all mentions of bank using the 1%-3% target range to seek maximum sustainable employment when conditions warrant",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866460,
-   "ts": "2026-11-24T17:25:51+00:00",
-   "ingested": "2026-11-24T23:51:12.054440+00:00",
-   "headline": "BoC's Gov. Macklem: If inflation is going to be too high for two long, we would need to hike rates.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866451,
-   "ts": "2026-11-24T17:25:34+00:00",
-   "ingested": "2026-11-24T23:51:12.054451+00:00",
-   "headline": "BoC Summary: Monetary policy can temporarily influence housing demand but cannot address supply constraints.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866432,
-   "ts": "2026-11-24T17:04:11+00:00",
-   "ingested": "2026-11-24T23:51:12.054460+00:00",
-   "headline": "Iraq rejects OPEC+ assessment of its oil production capacity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866431,
-   "ts": "2026-11-24T17:03:47+00:00",
-   "ingested": "2026-11-24T23:51:12.054470+00:00",
-   "headline": "Nvidia's Huang to hold all-hands meeting at 12:30 PM ET today. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866392,
-   "ts": "2026-11-24T16:43:56+00:00",
-   "ingested": "2026-11-24T23:51:12.054482+00:00",
-   "headline": "US Attorney General Blanche: If Nvidia was the target of a criminal investigation, that wouldn't be the message. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866390,
-   "ts": "2026-11-24T16:33:18+00:00",
-   "ingested": "2026-11-24T23:51:12.054491+00:00",
-   "headline": "US 52-Week Bill Auction",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866389,
-   "ts": "2026-11-24T16:32:31+00:00",
-   "ingested": "2026-11-24T23:51:12.054501+00:00",
-   "headline": "US 52-Week Bill Bid-to-Cover Actual 3.040 (Forecast -, Previous 3.150)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866388,
-   "ts": "2026-11-24T16:32:17+00:00",
-   "ingested": "2026-11-24T23:51:12.054511+00:00",
-   "headline": "US 52-Week Bill High Yield Actual 4.365% (Forecast -, Previous 4.290%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866373,
-   "ts": "2026-11-24T16:29:13+00:00",
-   "ingested": "2026-11-24T23:51:12.054521+00:00",
-   "headline": "UKMTO: Tanker struck while transiting Hormuz eastbound Nov. 22nd",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866367,
-   "ts": "2026-11-24T16:15:35+00:00",
-   "ingested": "2026-11-24T23:51:12.054530+00:00",
-   "headline": "Fed bids for 52-Week bills total $4.1 bln",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866361,
-   "ts": "2026-11-24T16:08:25+00:00",
-   "ingested": "2026-11-24T23:51:12.054541+00:00",
-   "headline": "Microsoft sets target for worldwide mitigation in under an hour for future incidents - Memo. $MSFT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866360,
-   "ts": "2026-11-24T16:08:09+00:00",
-   "ingested": "2026-11-24T23:51:12.054553+00:00",
-   "headline": "Microsoft has declared 'Code Red' for M365 core service health after Nov 12 outage, internal memos show. $MSFT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866345,
-   "ts": "2026-11-24T16:01:48+00:00",
-   "ingested": "2026-11-24T23:51:12.054563+00:00",
-   "headline": "Trump administration officials debating targeting Iran's leaders - NBC, citing sources",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866343,
-   "ts": "2026-11-24T16:00:31+00:00",
-   "ingested": "2026-11-24T23:51:12.054573+00:00",
-   "headline": "US Treasury to auction $105 bln 4-week bills on November 25th, to settle on December 1st",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866341,
-   "ts": "2026-11-24T15:52:14+00:00",
-   "ingested": "2026-11-24T23:51:12.054582+00:00",
-   "headline": "Putin: Russia will expand sales market.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866340,
-   "ts": "2026-11-24T15:51:58+00:00",
-   "ingested": "2026-11-24T23:51:12.054592+00:00",
-   "headline": "Putin: Attempts to curb Russian energy exports will backfire, especially for Europe.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866339,
-   "ts": "2026-11-24T15:51:31+00:00",
-   "ingested": "2026-11-24T23:51:12.054602+00:00",
-   "headline": "Putin: Need to develop new energy supply routes.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9866338,
-   "ts": "2026-11-24T15:49:30+00:00",
-   "ingested": "2026-11-24T23:51:12.054611+00:00",
-   "headline": "Putin: The Russian fuel market situation remains difficult.",
    "channel": "rss",
    "source": "financialjuice"
   }
