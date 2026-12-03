@@ -1,7 +1,783 @@
 {
- "updated": "2026-12-02T17:48:30.155958+00:00",
+ "updated": "2026-12-03T19:04:46.318824+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9878754,
+   "ts": "2026-12-03T18:48:59+00:00",
+   "ingested": "2026-12-03T19:04:46.314755+00:00",
+   "headline": "IBM CEO urges immediate action on post-quantum security.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878725,
+   "ts": "2026-12-03T18:25:42+00:00",
+   "ingested": "2026-12-03T19:04:46.314815+00:00",
+   "headline": "Democratic Senators call for NVIDIA\u2019s internal investigation. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878724,
+   "ts": "2026-12-03T18:24:47+00:00",
+   "ingested": "2026-12-03T19:04:46.314859+00:00",
+   "headline": "YouTube will pay $415 million over a five-year deal starting in 2029 for exclusive worldwide rights to the Oscars - WSJ. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878723,
+   "ts": "2026-12-03T18:20:03+00:00",
+   "ingested": "2026-12-03T19:04:46.314894+00:00",
+   "headline": "Trump: Senators should do what they need to on Huang - NYT. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878722,
+   "ts": "2026-12-03T18:18:55+00:00",
+   "ingested": "2026-12-03T19:04:46.314927+00:00",
+   "headline": "Trump continues to support Huang - NYT. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878701,
+   "ts": "2026-12-03T18:13:11+00:00",
+   "ingested": "2026-12-03T19:04:46.314958+00:00",
+   "headline": "Nvidia's CEO Huang's hearing with the Senate Banking Panel ends. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878700,
+   "ts": "2026-12-03T18:12:24+00:00",
+   "ingested": "2026-12-03T19:04:46.314991+00:00",
+   "headline": "Senate Banking Committee votes to authorize subpoena of Commerce Secretary Lutnick if he does not appear for December 17th hearing on Nvidia.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878697,
+   "ts": "2026-12-03T18:08:34+00:00",
+   "ingested": "2026-12-03T19:04:46.315018+00:00",
+   "headline": "US Sen. Tillis calls up a request to subpoena US Commerce Secretary Lutnick.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878696,
+   "ts": "2026-12-03T18:08:12+00:00",
+   "ingested": "2026-12-03T19:04:46.315046+00:00",
+   "headline": "Trump: Investigation of Nvidia and its leadership should be strong. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878695,
+   "ts": "2026-12-03T18:06:27+00:00",
+   "ingested": "2026-12-03T19:04:46.315076+00:00",
+   "headline": "Nvidia's Huang: We're part of, supporting and doing probes on smuggling. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878694,
+   "ts": "2026-12-03T18:04:00+00:00",
+   "ingested": "2026-12-03T19:04:46.315105+00:00",
+   "headline": "Nvidia's Huang: We're in communications with the DOJ and SEC. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878691,
+   "ts": "2026-12-03T18:03:03+00:00",
+   "ingested": "2026-12-03T19:04:46.315135+00:00",
+   "headline": "Nvidia's Huang: Do not recall being questioned by DOJ, FBI or Homeland Security about chip smuggling.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878688,
+   "ts": "2026-12-03T18:02:35+00:00",
+   "ingested": "2026-12-03T19:04:46.315163+00:00",
+   "headline": "Nvidia's CEO Huang: Alice thought the Nvidia China position needed enhancement.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878675,
+   "ts": "2026-12-03T18:01:14+00:00",
+   "ingested": "2026-12-03T19:04:46.315194+00:00",
+   "headline": "Nvidia's Huang: Last time I saw Alice Huang she had resigned from Megaspeed and was thinking about what else to do",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878674,
+   "ts": "2026-12-03T18:01:09+00:00",
+   "ingested": "2026-12-03T19:04:46.315221+00:00",
+   "headline": "Nvidia's Huang: Alice asked about employment after our relationship. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878659,
+   "ts": "2026-12-03T17:57:47+00:00",
+   "ingested": "2026-12-03T19:04:46.315248+00:00",
+   "headline": "Senate Democratic Leader Schumer: Today just a start for Jensen Huang. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878658,
+   "ts": "2026-12-03T17:55:46+00:00",
+   "ingested": "2026-12-03T19:04:46.315276+00:00",
+   "headline": "Nvidia's Huang: We don't sell to customers who divert, or would divert. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878657,
+   "ts": "2026-12-03T17:55:38+00:00",
+   "ingested": "2026-12-03T19:04:46.315303+00:00",
+   "headline": "Nvidia's Huang: Have great confidence Nvidia chips are not being diverted. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878655,
+   "ts": "2026-12-03T17:52:28+00:00",
+   "ingested": "2026-12-03T19:04:46.315331+00:00",
+   "headline": "Nvidia's Huang: Will comply if the US wants to set new policy. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878654,
+   "ts": "2026-12-03T17:50:33+00:00",
+   "ingested": "2026-12-03T19:04:46.315358+00:00",
+   "headline": "Nvidia's Huang: I will take the company to new heights. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878650,
+   "ts": "2026-12-03T17:46:39+00:00",
+   "ingested": "2026-12-03T19:04:46.315388+00:00",
+   "headline": "Nvidia's Huang: Unsure if I still have a US security clearance. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878646,
+   "ts": "2026-12-03T17:44:32+00:00",
+   "ingested": "2026-12-03T19:04:46.315420+00:00",
+   "headline": "US Senator Gallego: Drafted a subpoena for Lutnick and going to take a vote soon. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878645,
+   "ts": "2026-12-03T17:42:52+00:00",
+   "ingested": "2026-12-03T19:04:46.315451+00:00",
+   "headline": "Nvidia: New Nvidia RTX Spark compact desktops from Asus, Dell and MSI are available today. $NVDA $DELL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878644,
+   "ts": "2026-12-03T17:41:51+00:00",
+   "ingested": "2026-12-03T19:04:46.315508+00:00",
+   "headline": "Nvidia's Huang agrees the US is in a modernized arms race with China. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878643,
+   "ts": "2026-12-03T17:41:29+00:00",
+   "ingested": "2026-12-03T19:04:46.315538+00:00",
+   "headline": "Nvidia's Huang: Very important that all of America wins the AI race. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878641,
+   "ts": "2026-12-03T17:39:24+00:00",
+   "ingested": "2026-12-03T19:04:46.315568+00:00",
+   "headline": "Rubio told NATO officials Russia isn't serious about peace in Ukraine - WSJ",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878640,
+   "ts": "2026-12-03T17:38:29+00:00",
+   "ingested": "2026-12-03T19:04:46.315598+00:00",
+   "headline": "Sen. Alsobrooks questions Nvidia's Huang on reporting sales to Singapore. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878639,
+   "ts": "2026-12-03T17:36:10+00:00",
+   "ingested": "2026-12-03T19:04:46.315627+00:00",
+   "headline": "Nvidia's Huang: I'm aware that there's sec discussions but don't know the details. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878638,
+   "ts": "2026-12-03T17:35:48+00:00",
+   "ingested": "2026-12-03T19:04:46.315654+00:00",
+   "headline": "Nvidia's CEO Huang: White House did not promise to protect from sec probe. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878637,
+   "ts": "2026-12-03T17:34:53+00:00",
+   "ingested": "2026-12-03T19:04:46.315682+00:00",
+   "headline": "Nvidia's Huang: No SEC probe came up on Trump, Vance phone calls. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878635,
+   "ts": "2026-12-03T17:33:45+00:00",
+   "ingested": "2026-12-03T19:04:46.315708+00:00",
+   "headline": "Nvidia's Huang: Met Xi Jinping twice, each time at state dinners. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878620,
+   "ts": "2026-12-03T17:31:42+00:00",
+   "ingested": "2026-12-03T19:04:46.315741+00:00",
+   "headline": "Polish military chief: NATO commander lacks resources to implement air defence plans, urges members to provide more air defence assets",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878619,
+   "ts": "2026-12-03T17:31:35+00:00",
+   "ingested": "2026-12-03T19:04:46.315773+00:00",
+   "headline": "Polish military chief: NATO air defence assets are far insufficient to deal with intentional, unintentional threats from Russia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878612,
+   "ts": "2026-12-03T17:28:51+00:00",
+   "ingested": "2026-12-03T19:04:46.315805+00:00",
+   "headline": "Sen. Banks presses Huang on Nvidia acquisition of Mellanox. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878611,
+   "ts": "2026-12-03T17:24:49+00:00",
+   "ingested": "2026-12-03T19:04:46.315841+00:00",
+   "headline": "Nvidia's CEO Huang: I have given devices Alice had access to, to the company. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878610,
+   "ts": "2026-12-03T17:22:01+00:00",
+   "ingested": "2026-12-03T19:04:46.315872+00:00",
+   "headline": "Nvidia's Huang: I have new devices. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878609,
+   "ts": "2026-12-03T17:19:31+00:00",
+   "ingested": "2026-12-03T19:04:46.315909+00:00",
+   "headline": "Trump and Hakeem Jeffries spoke Thursday morning - Punchbowl; conversation included emphasis on healthcare and immigration - Jeffries' office",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878608,
+   "ts": "2026-12-03T17:19:07+00:00",
+   "ingested": "2026-12-03T19:04:46.315938+00:00",
+   "headline": "Lutnick denies CBS report on Nvidia probes interference. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878607,
+   "ts": "2026-12-03T17:18:18+00:00",
+   "ingested": "2026-12-03T19:04:46.315973+00:00",
+   "headline": "Japan targets reducing workloads equivalent to 48,000 engineers and administrative employees with AI labour push - Nikkei",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878605,
+   "ts": "2026-12-03T17:17:56+00:00",
+   "ingested": "2026-12-03T19:04:46.316002+00:00",
+   "headline": "Japan targets raising the al adoption rate in construction to at least 50% in 2030 - Nikkei",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878604,
+   "ts": "2026-12-03T17:17:49+00:00",
+   "ingested": "2026-12-03T19:04:46.316034+00:00",
+   "headline": "AL could be used through cameras to manage construction projects, and in design and cost estimations in Japan - Nikkei",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878589,
+   "ts": "2026-12-03T17:16:46+00:00",
+   "ingested": "2026-12-03T19:04:46.316066+00:00",
+   "headline": "Sen. Ricketts: Propose subpoena of Nvidia board members for information about Huang resignation. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878588,
+   "ts": "2026-12-03T17:16:20+00:00",
+   "ingested": "2026-12-03T19:04:46.316094+00:00",
+   "headline": "Sen. Ricketts: Propose subpoena of Nvidia board members. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878587,
+   "ts": "2026-12-03T17:15:37+00:00",
+   "ingested": "2026-12-03T19:04:46.316126+00:00",
+   "headline": "Trump and Hakeem Jeffries spoke this morning - Punchbowl",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878585,
+   "ts": "2026-12-03T17:14:17+00:00",
+   "ingested": "2026-12-03T19:04:46.316153+00:00",
+   "headline": "Google launches MedGemma 2 open health AI model. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878584,
+   "ts": "2026-12-03T17:13:48+00:00",
+   "ingested": "2026-12-03T19:04:46.316183+00:00",
+   "headline": "Japan pushes AI in state-backed construction to ease labor crunch - Nikkei.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878583,
+   "ts": "2026-12-03T17:10:50+00:00",
+   "ingested": "2026-12-03T19:04:46.316210+00:00",
+   "headline": "Hunterbrook Capital are short ARM. $ARM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878582,
+   "ts": "2026-12-03T17:09:37+00:00",
+   "ingested": "2026-12-03T19:04:46.316239+00:00",
+   "headline": "Nvidia's Huang: Found out in NYT news story that Alice Huang may be a Chinese intelligence asset. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878581,
+   "ts": "2026-12-03T17:08:26+00:00",
+   "ingested": "2026-12-03T19:04:46.316266+00:00",
+   "headline": "Meta's new Muse Charm AI device tops CTO's sales expectations. $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878580,
+   "ts": "2026-12-03T17:08:02+00:00",
+   "ingested": "2026-12-03T19:04:46.316291+00:00",
+   "headline": "Huang: Met Alice Huang at end of 2023. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878572,
+   "ts": "2026-12-03T17:01:54+00:00",
+   "ingested": "2026-12-03T19:04:46.316318+00:00",
+   "headline": "Nvidia's Huang: Nvidia should only sell to China if the US government allows. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878571,
+   "ts": "2026-12-03T17:01:24+00:00",
+   "ingested": "2026-12-03T19:04:46.316347+00:00",
+   "headline": "Freddie Mac: 30-year fixed-rate mortgage averaged 7.21% as of Dec. 3 vs 7.21% prior week",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878566,
+   "ts": "2026-12-03T16:57:50+00:00",
+   "ingested": "2026-12-03T19:04:46.316372+00:00",
+   "headline": "Senator Kim presses Nvidia's Huang on Alibaba's ties to Chinese military",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878565,
+   "ts": "2026-12-03T16:57:18+00:00",
+   "ingested": "2026-12-03T19:04:46.316397+00:00",
+   "headline": "Nvidia's Huang: Delighted that Alibaba was a Megaspeed client. $NVDA $BABA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878564,
+   "ts": "2026-12-03T16:56:02+00:00",
+   "ingested": "2026-12-03T19:04:46.316423+00:00",
+   "headline": "Nvidia CEO Huang: Megaspeed is a customer of a customer of Nvidia. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878547,
+   "ts": "2026-12-03T16:45:39+00:00",
+   "ingested": "2026-12-03T19:04:46.316452+00:00",
+   "headline": "Nvidia's Huang: Having a relationship with a Chinese spy would be violation of our code of conduct. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878542,
+   "ts": "2026-12-03T16:42:17+00:00",
+   "ingested": "2026-12-03T19:04:46.316504+00:00",
+   "headline": "Huang denies Trump got a 'deal' for return as CEO. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878540,
+   "ts": "2026-12-03T16:38:31+00:00",
+   "ingested": "2026-12-03T19:04:46.316533+00:00",
+   "headline": "Intel cements win against $2.2 billion patent award. $INTC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878539,
+   "ts": "2026-12-03T16:36:57+00:00",
+   "ingested": "2026-12-03T19:04:46.316564+00:00",
+   "headline": "AWS: AI exploit attempts rose ~800% in Q1-Q3 2026; over 70% of 2026 AI exploits were previously unseen. $AMZN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878538,
+   "ts": "2026-12-03T16:35:36+00:00",
+   "ingested": "2026-12-03T19:04:46.316587+00:00",
+   "headline": "AWS: AI exploit attempts rose ~800% in Q1-Q3 2026. $AMZN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878522,
+   "ts": "2026-12-03T16:31:54+00:00",
+   "ingested": "2026-12-03T19:04:46.316617+00:00",
+   "headline": "US 4-Week Bill High Yield Actual 4.1% (Forecast -, Previous 4.115%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878521,
+   "ts": "2026-12-03T16:31:54+00:00",
+   "ingested": "2026-12-03T19:04:46.316643+00:00",
+   "headline": "US 4-Week Bill Bid-to-Cover Actual 2.96 (Forecast -, Previous 2.640)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878515,
+   "ts": "2026-12-03T16:29:19+00:00",
+   "ingested": "2026-12-03T19:04:46.316671+00:00",
+   "headline": "Trump: I don\u2019t want to be presiding over a financial collapse.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878514,
+   "ts": "2026-12-03T16:28:14+00:00",
+   "ingested": "2026-12-03T19:04:46.316710+00:00",
+   "headline": "Nvidia's CEO Huang: I did not report the relationship with Alice to the US government, I had talks with attorneys about Alice and government forms. Attorneys told me I didn't have to disclose the Alice affair. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878513,
+   "ts": "2026-12-03T16:27:19+00:00",
+   "ingested": "2026-12-03T19:04:46.316742+00:00",
+   "headline": "Nvidia's Huang: Have received security clearance in the past from us government, but didn't fill out the form, someone else did. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878512,
+   "ts": "2026-12-03T16:26:26+00:00",
+   "ingested": "2026-12-03T19:04:46.316775+00:00",
+   "headline": "Trump: Chips far superior to the vaunted 'Blackwell' are in the making, and he is well along on a path to completing this unthinkable innovation. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878511,
+   "ts": "2026-12-03T16:26:11+00:00",
+   "ingested": "2026-12-03T19:04:46.316799+00:00",
+   "headline": "Meta CTO: 'One-sided rivalry' with Apple is thawing. $META $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878510,
+   "ts": "2026-12-03T16:25:51+00:00",
+   "ingested": "2026-12-03T19:04:46.316826+00:00",
+   "headline": "Nvidia's Huang: Didn't give Alice unsupervised access to phone, laptop",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878509,
+   "ts": "2026-12-03T16:25:29+00:00",
+   "ingested": "2026-12-03T19:04:46.316857+00:00",
+   "headline": "Trump: If nothing is found, the Nvidia probe should be ended; Jensen should be allowed to focus on growing Nvidia. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878507,
+   "ts": "2026-12-03T16:23:50+00:00",
+   "ingested": "2026-12-03T19:04:46.316891+00:00",
+   "headline": "Nvidia's Huang: Alice Huang raised no red flags. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878506,
+   "ts": "2026-12-03T16:23:18+00:00",
+   "ingested": "2026-12-03T19:04:46.316924+00:00",
+   "headline": "CENTCOM: CENTCOM forces continue to enforce blockade against all commercial vessels attempting to enter or depart Iranian ports and coastal areas - Post on X",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878505,
+   "ts": "2026-12-03T16:20:46+00:00",
+   "ingested": "2026-12-03T19:04:46.316949+00:00",
+   "headline": "Huang: I violated Nvidia's code of conduct. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878489,
+   "ts": "2026-12-03T16:15:25+00:00",
+   "ingested": "2026-12-03T19:04:46.316975+00:00",
+   "headline": "Fed bids for 4-week bills total $10.3 bln.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878485,
+   "ts": "2026-12-03T16:13:57+00:00",
+   "ingested": "2026-12-03T19:04:46.317004+00:00",
+   "headline": "Nvidia's CEO Huang: It is not true that Alice Huang could always get supplies of NVIDIA chips. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878484,
+   "ts": "2026-12-03T16:13:38+00:00",
+   "ingested": "2026-12-03T19:04:46.317029+00:00",
+   "headline": "Nvidia's CEO Huang: The affair with Alice began in late 2024, ended early 2026. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878483,
+   "ts": "2026-12-03T16:13:13+00:00",
+   "ingested": "2026-12-03T19:04:46.317055+00:00",
+   "headline": "IBM plans to introduce post-quantum key exchange across communication protocols in 2027. $IBM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878482,
+   "ts": "2026-12-03T16:11:28+00:00",
+   "ingested": "2026-12-03T19:04:46.317082+00:00",
+   "headline": "Yemen's Houthis: Attacked Al-Shagiq power station in Saudi Arabia - Statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878481,
+   "ts": "2026-12-03T16:11:24+00:00",
+   "ingested": "2026-12-03T19:04:46.317111+00:00",
+   "headline": "Yemen's Houthis: Attacked pumping station in Saudi East-West oil pipeline - Statement.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878480,
+   "ts": "2026-12-03T16:11:15+00:00",
+   "ingested": "2026-12-03T19:04:46.317141+00:00",
+   "headline": "US-backed deal for assets of Russia's Lukoil may take a year, may deliver $3.5b in revenue to US - AP.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878477,
+   "ts": "2026-12-03T16:03:38+00:00",
+   "ingested": "2026-12-03T19:04:46.317169+00:00",
+   "headline": "Nvidia CEO Huang: Do not believe Trump expects anything in return for getting me reinstated. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878470,
+   "ts": "2026-12-03T16:02:00+00:00",
+   "ingested": "2026-12-03T19:04:46.317198+00:00",
+   "headline": "Nvidia CEO Huang: To my knowledge, there are no ongoing DOJ investigations into Alice Huang and Megaspeed. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878469,
+   "ts": "2026-12-03T16:00:48+00:00",
+   "ingested": "2026-12-03T19:04:46.317221+00:00",
+   "headline": "US Treasury Auction Schedule",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878464,
+   "ts": "2026-12-03T15:59:27+00:00",
+   "ingested": "2026-12-03T19:04:46.317252+00:00",
+   "headline": "Nvidia CEO Huang: Talked to Vance, Trump while out of CEO job., $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878463,
+   "ts": "2026-12-03T15:54:15+00:00",
+   "ingested": "2026-12-03T19:04:46.317285+00:00",
+   "headline": "Nvidia CEO Huang: Megaspeed didn't want us looking at some of its boxes. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878462,
+   "ts": "2026-12-03T15:52:55+00:00",
+   "ingested": "2026-12-03T19:04:46.317321+00:00",
+   "headline": "Lutnick and deputies impeded probes into Nvidia chip smuggling; dozens of Nvidia export control probes halted last year - CBS. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878461,
+   "ts": "2026-12-03T15:52:43+00:00",
+   "ingested": "2026-12-03T19:04:46.317355+00:00",
+   "headline": "Nvidia's CEO Huang: I learned Megaspeed was diverting around 2025.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878460,
+   "ts": "2026-12-03T15:50:31+00:00",
+   "ingested": "2026-12-03T19:04:46.317388+00:00",
+   "headline": "Nvidia's CEO Huang, asked if Trump brought up his own gains: No.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878442,
+   "ts": "2026-12-03T15:47:03+00:00",
+   "ingested": "2026-12-03T19:04:46.317425+00:00",
+   "headline": "Nvidia's CEO Huang: Trump never brought up allegations about Alice. I don't believe Alice Huang is a Chinese asset.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878439,
+   "ts": "2026-12-03T15:41:18+00:00",
+   "ingested": "2026-12-03T19:04:46.317463+00:00",
+   "headline": "Huang: Doing our best to impose chip tracking on customers. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878438,
+   "ts": "2026-12-03T15:41:09+00:00",
+   "ingested": "2026-12-03T19:04:46.317513+00:00",
+   "headline": "Fear and Greed Index: 47/100 = Neutral",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878437,
+   "ts": "2026-12-03T15:40:09+00:00",
+   "ingested": "2026-12-03T19:04:46.317542+00:00",
+   "headline": "Nvidia's CEO Huang: We know our customers, we know they comply with controls.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878436,
+   "ts": "2026-12-03T15:39:42+00:00",
+   "ingested": "2026-12-03T19:04:46.317574+00:00",
+   "headline": "Nvidia's CEO Huang: I know of an instance related to system maker whose employees worked to divert to China some computer systems with our chips in it.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878435,
+   "ts": "2026-12-03T15:38:06+00:00",
+   "ingested": "2026-12-03T19:04:46.317598+00:00",
+   "headline": "Nvidia's CEO Huang: Megaspeed affiliates are possibly holding companies.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878434,
+   "ts": "2026-12-03T15:37:45+00:00",
+   "ingested": "2026-12-03T19:04:46.317627+00:00",
+   "headline": "Nvidia's CEO Huang on Megaspeed: We've done site visits, and found no evidence. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878432,
+   "ts": "2026-12-03T15:33:42+00:00",
+   "ingested": "2026-12-03T19:04:46.317656+00:00",
+   "headline": "Meta considers a phone-like device in Muse-driven hardware revamp. $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878400,
+   "ts": "2026-12-03T15:30:01+00:00",
+   "ingested": "2026-12-03T19:04:46.317684+00:00",
+   "headline": "EIA Natural Gas Change BCF Actual -24B (Forecast -21B, Previous -24B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9878399,
+   "ts": "2026-12-03T15:29:38+00:00",
+   "ingested": "2026-12-03T19:04:46.317710+00:00",
+   "headline": "Nvidia's CEO Huang: We will get to the bottom of potential chip smuggling.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9876769,
    "ts": "2026-12-02T17:47:00+00:00",
@@ -3223,782 +3999,6 @@
    "ts": "2026-11-30T01:17:34+00:00",
    "ingested": "2026-11-30T03:06:31.570001+00:00",
    "headline": "BoJ Governor Ueda: labour and management seem eager to boost pay in next year's wage talks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871965,
-   "ts": "2026-11-30T01:17:34+00:00",
-   "ingested": "2026-11-30T03:06:31.570012+00:00",
-   "headline": "BoJ Governor Ueda: economy likely supported by factors like rise in AI-related demand, government initiatives",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871964,
-   "ts": "2026-11-30T01:17:32+00:00",
-   "ingested": "2026-11-30T03:06:31.570022+00:00",
-   "headline": "BoJ Governor Ueda: Inflation expectations may become unstable from various shocks, pushing core inflation away from 2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871953,
-   "ts": "2026-11-30T01:10:22+00:00",
-   "ingested": "2026-11-30T03:06:31.570032+00:00",
-   "headline": "Saudi civil defense issues warning over potential threat in Najran city",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871935,
-   "ts": "2026-11-30T00:30:26+00:00",
-   "ingested": "2026-11-30T03:06:31.570042+00:00",
-   "headline": " Australian Gross Company Profits Actual 1.5% (Forecast 1.4%, Previous 1.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871934,
-   "ts": "2026-11-30T00:30:25+00:00",
-   "ingested": "2026-11-30T03:06:31.570052+00:00",
-   "headline": "Australian Business Inventories Actual 0.4% (Forecast -0.3%, Previous -0.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871933,
-   "ts": "2026-11-30T00:21:44+00:00",
-   "ingested": "2026-11-30T03:06:31.570064+00:00",
-   "headline": "Taiwan\u2019s Gigabyte: We did not present Alice Huang to Nvidia\u2019s Jensen Huang",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871921,
-   "ts": "2026-11-30T00:00:26+00:00",
-   "ingested": "2026-11-30T03:06:31.570073+00:00",
-   "headline": "NBNZ Own Activity Actual 49.6 (Forecast -, Previous 46.2)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871920,
-   "ts": "2026-11-30T00:00:25+00:00",
-   "ingested": "2026-11-30T03:06:31.570082+00:00",
-   "headline": "NBNZ Business Outlook Actual 57.0 (Forecast -, Previous 52.5)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871919,
-   "ts": "2026-11-29T23:50:29+00:00",
-   "ingested": "2026-11-30T03:06:31.570092+00:00",
-   "headline": "Japanese Industrial Output Prelim MoM SA Actual -1.6% (Forecast 2.1%, Previous 2.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871918,
-   "ts": "2026-11-29T23:50:28+00:00",
-   "ingested": "2026-11-30T03:06:31.570102+00:00",
-   "headline": "Japanese Retail Sales YoY Actual 3.6% (Forecast 2.7%, Previous 2.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871886,
-   "ts": "2026-11-29T22:06:52+00:00",
-   "ingested": "2026-11-30T03:06:31.570113+00:00",
-   "headline": "Spain's PM Pedro Sanchez calls PP leader Feijoo to concede defeat in Sunday's election - EFE",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871851,
-   "ts": "2026-11-29T20:17:47+00:00",
-   "ingested": "2026-11-29T21:53:32.758483+00:00",
-   "headline": "Iran's Revolutionary Guards: 'Violating' oil tanker ignites after striking naval mine off Strait of Hormuz - Press TV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871841,
-   "ts": "2026-11-29T20:16:17+00:00",
-   "ingested": "2026-11-29T21:53:32.758508+00:00",
-   "headline": "Saudi-led coalition: intercepts and destroys three cruise missiles launched by Yemen's Houthis toward western province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871834,
-   "ts": "2026-11-29T20:14:32+00:00",
-   "ingested": "2026-11-29T21:53:32.758530+00:00",
-   "headline": "Spain's Socialist Party slightly ahead in Sunday's election on 30.6%, conservative People's Party a close second - early tally with around 10% of votes counted",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871818,
-   "ts": "2026-11-29T19:03:49+00:00",
-   "ingested": "2026-11-29T21:53:32.758547+00:00",
-   "headline": "Yemen's Houthis say they struck two Saudi gas plants in eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871815,
-   "ts": "2026-11-29T19:02:00+00:00",
-   "ingested": "2026-11-29T21:53:32.758563+00:00",
-   "headline": "Yemen's Houthis say they hit Saudi Arabia's Jeddah port; no confirmation from Saudi",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871798,
-   "ts": "2026-11-29T18:06:03+00:00",
-   "ingested": "2026-11-29T21:53:32.758579+00:00",
-   "headline": "OPEC+ decides to maintain current oil production targets at Sunday meeting: Algerian energy ministry statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871786,
-   "ts": "2026-11-29T17:23:39+00:00",
-   "ingested": "2026-11-29T21:53:32.758598+00:00",
-   "headline": "Spain's election: Voter turnout at 67.7% by 6 p.m. vs 53.1% in 2023 - preliminary Interior Ministry data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871785,
-   "ts": "2026-11-29T17:22:34+00:00",
-   "ingested": "2026-11-29T21:53:32.758612+00:00",
-   "headline": "SpaceX on WaPo report that Iran used Starlink in attacks on US forces: This story is patently false. $SPCX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871544,
-   "ts": "2026-11-29T00:09:50+00:00",
-   "ingested": "2026-11-29T05:22:41.932927+00:00",
-   "headline": "Saudi-led coalition: intercepts and destroys ballistic missile launched by Yemen's Houthis toward Riyadh",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871540,
-   "ts": "2026-11-28T23:41:14+00:00",
-   "ingested": "2026-11-28T23:51:13.237678+00:00",
-   "headline": "Saudi civil defense issues warning over potential risk in Riyadh city - post on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871539,
-   "ts": "2026-11-28T23:37:00+00:00",
-   "ingested": "2026-11-28T23:51:13.237710+00:00",
-   "headline": "Saudi-led coalition: destroyed ballistic missile launcher in Yemen\u2019s Saada used by Houthis to attack Jazan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871532,
-   "ts": "2026-11-28T23:23:42+00:00",
-   "ingested": "2026-11-28T23:51:13.237732+00:00",
-   "headline": "Saudi-led coalition: falling shrapnel from interception causes no civilian injuries",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871531,
-   "ts": "2026-11-28T23:22:10+00:00",
-   "ingested": "2026-11-28T23:51:13.237752+00:00",
-   "headline": "Saudi-led coalition: intercepts and destroys two ballistic missiles launched by Yemen's Houthis toward eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871525,
-   "ts": "2026-11-28T22:21:05+00:00",
-   "ingested": "2026-11-28T23:51:13.237775+00:00",
-   "headline": "Saudi civil defense: danger has passed in Al Ahsa and Abqaiq governorates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871524,
-   "ts": "2026-11-28T22:14:51+00:00",
-   "ingested": "2026-11-28T23:51:13.237792+00:00",
-   "headline": "Saudi civil defense issues warning over potential threat in Al Ahsa and Abqaiq governorates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871510,
-   "ts": "2026-11-28T21:27:13+00:00",
-   "ingested": "2026-11-28T23:51:13.237812+00:00",
-   "headline": "Iran\u2019s army reports tanker fire after hitting mine on unauthorized route near Strait of Hormuz - Iranian news agency ISNA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871506,
-   "ts": "2026-11-28T21:03:16+00:00",
-   "ingested": "2026-11-28T23:51:13.237829+00:00",
-   "headline": "Iran employed Elon Musk\u2019s Starlink to support attacks against U.S.: Washington Post",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871501,
-   "ts": "2026-11-28T19:41:58+00:00",
-   "ingested": "2026-11-28T23:51:13.237847+00:00",
-   "headline": "Yemen's Houthis: attacked two power plants in southern Saudi Arabia",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871500,
-   "ts": "2026-11-28T19:41:58+00:00",
-   "ingested": "2026-11-28T23:51:13.237865+00:00",
-   "headline": "Saudi-led coalition: two missiles launched by Yemen's Houthis towards southern region intercepted and destroyed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871499,
-   "ts": "2026-11-28T19:41:20+00:00",
-   "ingested": "2026-11-28T23:51:13.237881+00:00",
-   "headline": "Yemen's Houthis say they struck Saudi Arabia's Jazan refinery",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871498,
-   "ts": "2026-11-28T19:40:53+00:00",
-   "ingested": "2026-11-28T23:51:13.237896+00:00",
-   "headline": "Yemen's Houthis report attack on Riyadh airport",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871447,
-   "ts": "2026-11-28T15:37:23+00:00",
-   "ingested": "2026-11-28T18:25:09.947902+00:00",
-   "headline": "Ukrainian military strikes Russian oil refinery in Rostov, other facilities in Samara and Bashkortostan: defence ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871420,
-   "ts": "2026-11-28T14:11:01+00:00",
-   "ingested": "2026-11-28T18:25:09.947920+00:00",
-   "headline": "Saudi-led coalition: will retaliate against efforts to target civilians",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871419,
-   "ts": "2026-11-28T14:10:34+00:00",
-   "ingested": "2026-11-28T18:25:09.947935+00:00",
-   "headline": "Saudi-led coalition: falling shrapnel results in no civilian casualties",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871418,
-   "ts": "2026-11-28T14:10:20+00:00",
-   "ingested": "2026-11-28T18:25:09.947948+00:00",
-   "headline": "Saudi-led coalition: intercepted and neutralized ballistic missile fired by Houthis toward Al-Shugaiq",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871417,
-   "ts": "2026-11-28T14:06:11+00:00",
-   "ingested": "2026-11-28T18:25:09.947958+00:00",
-   "headline": "Saudi civil defense: danger has passed in Jizan city",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871416,
-   "ts": "2026-11-28T14:05:48+00:00",
-   "ingested": "2026-11-28T18:25:09.947970+00:00",
-   "headline": "UKMTO: armed individuals who boarded cargo ship off Yemen have left vessel, crew unharmed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871412,
-   "ts": "2026-11-28T13:59:17+00:00",
-   "ingested": "2026-11-28T18:25:09.947980+00:00",
-   "headline": "Saudi civil defense issues warning of possible threat in Jazan city",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871361,
-   "ts": "2026-11-28T11:19:45+00:00",
-   "ingested": "2026-11-28T18:25:09.947996+00:00",
-   "headline": "Adviser to Iran's supreme leader warns Iraq against becoming \u2018Trump\u2019s tool\u2019 after border crossings closed - post on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871333,
-   "ts": "2026-11-28T09:26:38+00:00",
-   "ingested": "2026-11-28T10:33:16.764641+00:00",
-   "headline": "Saudi-led coalition: intercepts and destroys ballistic missile launched by Yemen's Houthis at southern region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871314,
-   "ts": "2026-11-28T08:14:00+00:00",
-   "ingested": "2026-11-28T10:33:16.764664+00:00",
-   "headline": "Saudi civil defense issues warning over potential hazard in Jazan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871313,
-   "ts": "2026-11-28T07:51:18+00:00",
-   "ingested": "2026-11-28T10:33:16.764677+00:00",
-   "headline": "UKMTO: unauthorized individuals are controlling the vessel",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871312,
-   "ts": "2026-11-28T07:50:59+00:00",
-   "ingested": "2026-11-28T10:33:16.764706+00:00",
-   "headline": "Ukmto: master of cargo ship reports being boarded by armed unauthorized individuals",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871311,
-   "ts": "2026-11-28T07:50:34+00:00",
-   "ingested": "2026-11-28T10:33:16.764722+00:00",
-   "headline": "UKMTO reports incident 64nm southwest of Yemen's Balhaf",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871303,
-   "ts": "2026-11-28T06:59:35+00:00",
-   "ingested": "2026-11-28T10:33:16.764733+00:00",
-   "headline": "Musk: Google shows interest in leasing additional compute capacity from SpaceX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871231,
-   "ts": "2026-11-28T03:12:03+00:00",
-   "ingested": "2026-11-28T10:33:16.764744+00:00",
-   "headline": "Saudi-led coalition: cruise missile launched by Yemen's Houthis toward Riyadh intercepted and destroyed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871079,
-   "ts": "2026-11-27T22:45:11+00:00",
-   "ingested": "2026-11-28T02:14:26.953740+00:00",
-   "headline": "Cryptostar Corp shareholders to vote on up to 30-for-1 stock consolidation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871078,
-   "ts": "2026-11-27T22:43:53+00:00",
-   "ingested": "2026-11-28T02:14:26.953767+00:00",
-   "headline": "Cryptostar Holdings forms strategic alliance with U.S. AI platform provider",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871077,
-   "ts": "2026-11-27T22:43:30+00:00",
-   "ingested": "2026-11-28T02:14:26.953788+00:00",
-   "headline": "Cryptostar Corp plans shift to AI and HPC equipment hosting in Utah",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871066,
-   "ts": "2026-11-27T22:19:23+00:00",
-   "ingested": "2026-11-28T02:14:26.953807+00:00",
-   "headline": "Saudi civil defense: danger over in eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871064,
-   "ts": "2026-11-27T22:13:32+00:00",
-   "ingested": "2026-11-28T02:14:26.953827+00:00",
-   "headline": "Week Ahead: Focus on AI, China Trade & Employment - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871063,
-   "ts": "2026-11-27T22:11:58+00:00",
-   "ingested": "2026-11-28T02:14:26.953844+00:00",
-   "headline": "Saudi civil defense: danger has passed in Al Kharj",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871062,
-   "ts": "2026-11-27T22:09:34+00:00",
-   "ingested": "2026-11-28T02:14:26.953862+00:00",
-   "headline": "Saudi civil defense issues warning over possible threat in Al Kharj",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871061,
-   "ts": "2026-11-27T22:08:22+00:00",
-   "ingested": "2026-11-28T02:14:26.953880+00:00",
-   "headline": "Saudi civil defense issues warning over potential risk in eastern province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871032,
-   "ts": "2026-11-27T21:20:55+00:00",
-   "ingested": "2026-11-28T02:14:26.953897+00:00",
-   "headline": "France Fin. Min. Lescure: France's economic outlook is still uncertain.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871031,
-   "ts": "2026-11-27T21:20:02+00:00",
-   "ingested": "2026-11-28T02:14:26.953915+00:00",
-   "headline": "France Fin. Min. Lescure: S&P says it is urgent to secure the budget.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871030,
-   "ts": "2026-11-27T21:18:19+00:00",
-   "ingested": "2026-11-28T02:14:26.953934+00:00",
-   "headline": "S&P: France outlook cut to negative on budget consolidation risks; 'A+/A-1' ratings confirmed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871029,
-   "ts": "2026-11-27T21:18:17+00:00",
-   "ingested": "2026-11-28T02:14:26.953951+00:00",
-   "headline": "S&P revises France outlook to negative, affirms A+/A-1 ratings",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871023,
-   "ts": "2026-11-27T21:14:55+00:00",
-   "ingested": "2026-11-28T02:14:26.953970+00:00",
-   "headline": "S&P: France's real GDP growth is likely to remain subdued in 2027 after two consecutive years of weak economic performance.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871022,
-   "ts": "2026-11-27T21:14:28+00:00",
-   "ingested": "2026-11-28T02:14:26.953993+00:00",
-   "headline": "S&P on France: Sees a high risk that political fragmentation will persist after the 2027 presidential election, continuing to constrain policy effectiveness.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871021,
-   "ts": "2026-11-27T21:13:52+00:00",
-   "ingested": "2026-11-28T02:14:26.954011+00:00",
-   "headline": "S&P: France Outlook changed from Stable to Negative.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870983,
-   "ts": "2026-11-27T19:47:49+00:00",
-   "ingested": "2026-11-27T19:49:47.763812+00:00",
-   "headline": "Brent Crude futures settle at $95.44/bbl, down $1.13, 1.17%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870976,
-   "ts": "2026-11-27T19:32:09+00:00",
-   "ingested": "2026-11-27T19:49:47.763831+00:00",
-   "headline": "NYMEX Diesel December futures settle at $3.7145 a gallon.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870975,
-   "ts": "2026-11-27T19:31:57+00:00",
-   "ingested": "2026-11-27T19:49:47.763844+00:00",
-   "headline": "NYMEX Natural Gas January futures settle at $3.4910/MMBtu.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870971,
-   "ts": "2026-11-27T19:31:33+00:00",
-   "ingested": "2026-11-27T19:49:47.763857+00:00",
-   "headline": "NYMEX Gasoline December futures settle at $2.4439 a gallon.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870970,
-   "ts": "2026-11-27T19:31:02+00:00",
-   "ingested": "2026-11-27T19:49:47.763869+00:00",
-   "headline": "NYMEX WTI Crude January futures settle at $83.08 a barrel, down 60 cents, 0.72%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870932,
-   "ts": "2026-11-27T18:31:32+00:00",
-   "ingested": "2026-11-27T19:49:47.763880+00:00",
-   "headline": "Turkish Foreign Minister: Mecca pact allies agreed on some principles for new additions to alliance.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870926,
-   "ts": "2026-11-27T18:23:15+00:00",
-   "ingested": "2026-11-27T19:49:47.763890+00:00",
-   "headline": "OpenAI countersues Apple for stealing trade secrets - FT. $AAPL",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870925,
-   "ts": "2026-11-27T18:18:08+00:00",
-   "ingested": "2026-11-27T19:49:47.763900+00:00",
-   "headline": "Venezuela's Rodriguez expects oil output at 1.3m b/d by year-end.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870905,
-   "ts": "2026-11-27T17:51:20+00:00",
-   "ingested": "2026-11-27T19:49:47.763908+00:00",
-   "headline": "MOC Imbalance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870897,
-   "ts": "2026-11-27T17:46:00+00:00",
-   "ingested": "2026-11-27T19:49:47.763923+00:00",
-   "headline": "Second Russian military flotilla bound for Libya has turned around in Mediterranean after warship sunk on Nov 22nd - three sources.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870861,
-   "ts": "2026-11-27T17:06:00+00:00",
-   "ingested": "2026-11-27T19:49:47.763933+00:00",
-   "headline": "France joins the Dutch in opposing proposed US export curbs.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870850,
-   "ts": "2026-11-27T16:57:29+00:00",
-   "ingested": "2026-11-27T19:49:47.763945+00:00",
-   "headline": "US Military: military aircraft launched precision munitions that struck the stern of Palau-flagged M/V Pacific Archer.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870842,
-   "ts": "2026-11-27T16:44:22+00:00",
-   "ingested": "2026-11-27T19:49:47.763955+00:00",
-   "headline": "Russia's Foreign Ministry: Russia reserves the right to take retaliatory measures against Latvia - RIA News.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870827,
-   "ts": "2026-11-27T16:18:19+00:00",
-   "ingested": "2026-11-27T19:49:47.763965+00:00",
-   "headline": "US CENTCOM: The vessel had departed an Iranian port and tried to run blockade.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870814,
-   "ts": "2026-11-27T16:16:16+00:00",
-   "ingested": "2026-11-27T19:49:47.763975+00:00",
-   "headline": "US forces disabled commercial vessel in Gulf of Oman on Nov. 26th.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870811,
-   "ts": "2026-11-27T16:07:47+00:00",
-   "ingested": "2026-11-27T19:49:47.763987+00:00",
-   "headline": "Russian Foreign Ministry: Latvia has made its airspace available for transit of Ukrainian drones intended for carrying out attacks against Russian targets.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870806,
-   "ts": "2026-11-27T16:00:20+00:00",
-   "ingested": "2026-11-27T19:49:47.763997+00:00",
-   "headline": "Canadian Budget Balance Actual -5.14B (Forecast -, Previous -0.22B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870768,
-   "ts": "2026-11-27T15:27:13+00:00",
-   "ingested": "2026-11-27T19:49:47.764008+00:00",
-   "headline": "Putin will hold a meeting on the development of the Navy's multi-purpose nuclear submarine group today in Severodvinsk - RIA News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870766,
-   "ts": "2026-11-27T15:19:26+00:00",
-   "ingested": "2026-11-27T19:49:47.764019+00:00",
-   "headline": "Fear & Greed Index: 21/100 - Extreme Fear",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870765,
-   "ts": "2026-11-27T15:17:46+00:00",
-   "ingested": "2026-11-27T19:49:47.764028+00:00",
-   "headline": "Crypto Fear & Greed Index: 12/100 - Extreme Fear",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870748,
-   "ts": "2026-11-27T15:03:41+00:00",
-   "ingested": "2026-11-27T19:49:47.764038+00:00",
-   "headline": "Ukraine's FM: Oil could only be part of a bigger energy ceasefire deal.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870747,
-   "ts": "2026-11-27T15:03:21+00:00",
-   "ingested": "2026-11-27T19:49:47.764048+00:00",
-   "headline": "Ukraine's FM: Russia wants to include oil transportation in the ceasefire deal.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870746,
-   "ts": "2026-11-27T15:03:02+00:00",
-   "ingested": "2026-11-27T19:49:47.764059+00:00",
-   "headline": "Ukraine's FM: Ukraine Submitted Black Sea ceasefire for food export offer to international allies.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870730,
-   "ts": "2026-11-27T15:01:10+00:00",
-   "ingested": "2026-11-27T19:49:47.764070+00:00",
-   "headline": "Iran's IRGC Aerospace Force Commander Mousavi: The enemy should expect action in the air and at sea.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870684,
-   "ts": "2026-11-27T14:07:02+00:00",
-   "ingested": "2026-11-27T19:49:47.764080+00:00",
-   "headline": "Goldman Sachs on EUR/USD - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870666,
-   "ts": "2026-11-27T14:00:22+00:00",
-   "ingested": "2026-11-27T19:49:47.764091+00:00",
-   "headline": "MUFG: JPY NEER Move During AI Sell-Off Has Been Marginal - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870665,
-   "ts": "2026-11-27T13:59:54+00:00",
-   "ingested": "2026-11-27T19:49:47.764102+00:00",
-   "headline": "Effective Fed funds rate 3.88% November 25th vs 3.88% November 24th.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870664,
-   "ts": "2026-11-27T13:57:59+00:00",
-   "ingested": "2026-11-27T19:49:47.764112+00:00",
-   "headline": "US Sentiment: Risk-On Back, Still a Ways to Go to Pre Huang Affair Levels - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870663,
-   "ts": "2026-11-27T13:52:08+00:00",
-   "ingested": "2026-11-27T19:49:47.764122+00:00",
-   "headline": "Barclays: Inflows into equity fund have gained momentum as markets sold off recently - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870662,
-   "ts": "2026-11-27T13:50:50+00:00",
-   "ingested": "2026-11-27T19:49:47.764134+00:00",
-   "headline": "German budget passes with \u20ac210 billion in new borrowing.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870661,
-   "ts": "2026-11-27T13:47:46+00:00",
-   "ingested": "2026-11-27T19:49:47.764144+00:00",
-   "headline": "German Lower House of Parliament passes 2027 budget - Vote Count.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870626,
-   "ts": "2026-11-27T13:30:20+00:00",
-   "ingested": "2026-11-27T19:49:47.764154+00:00",
-   "headline": "US Retail Inventories Ex-Auto Adv. Actual 0.6% (Forecast -, Previous 0.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870627,
-   "ts": "2026-11-27T13:30:02+00:00",
-   "ingested": "2026-11-27T19:49:47.764163+00:00",
-   "headline": "Canadian Current Account Actual 4.482B (Forecast 9.4B, Previous 8.84B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870625,
-   "ts": "2026-11-27T13:30:00+00:00",
-   "ingested": "2026-11-27T19:49:47.764173+00:00",
-   "headline": "US Advance Goods Trade Balance Actual -149.5B (Forecast -136B, Previous -135.08B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9870624,
-   "ts": "2026-11-27T13:30:00+00:00",
-   "ingested": "2026-11-27T19:49:47.764183+00:00",
-   "headline": "US Wholesale Inventories MoM Advance Actual 0.9% (Forecast 0.5%, Previous 0.7%)",
    "channel": "rss",
    "source": "financialjuice"
   }
