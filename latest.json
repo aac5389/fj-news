@@ -1,7 +1,783 @@
 {
- "updated": "2026-12-03T19:04:46.318824+00:00",
+ "updated": "2026-12-04T09:54:36.307335+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9879813,
+   "ts": "2026-12-04T09:31:10+00:00",
+   "ingested": "2026-12-04T09:54:36.305401+00:00",
+   "headline": "Europe Sentiment: Stocks Drop As OpenAI Shows Low Revenue - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879801,
+   "ts": "2026-12-04T09:30:00+00:00",
+   "ingested": "2026-12-04T09:54:36.305423+00:00",
+   "headline": "UK Construction PMI Actual 43 (Forecast 44.3, Previous 43.6)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879763,
+   "ts": "2026-12-04T08:58:39+00:00",
+   "ingested": "2026-12-04T09:54:36.305440+00:00",
+   "headline": "Iran's IRGC claims 3 tankers hit mines since last night - Tasnim",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879717,
+   "ts": "2026-12-04T08:01:12+00:00",
+   "ingested": "2026-12-04T09:54:36.305460+00:00",
+   "headline": "\t\nCurrency Strength Chart: Strongest: USD, JPY, CHF, CAD, EUR, GBP, NZD, AUD - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879710,
+   "ts": "2026-12-04T07:53:57+00:00",
+   "ingested": "2026-12-04T09:54:36.305482+00:00",
+   "headline": "Deutsche Bank cuts ASML target price to \u20ac1750 from \u20ac2150 $ASML",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879693,
+   "ts": "2026-12-04T07:45:00+00:00",
+   "ingested": "2026-12-04T09:54:36.305496+00:00",
+   "headline": "French Industrial Production MoM Actual 1.7% (Forecast 0.4%, Previous -0.5%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879685,
+   "ts": "2026-12-04T07:20:17+00:00",
+   "ingested": "2026-12-04T09:54:36.305514+00:00",
+   "headline": "Outlook 2027: Barclays forecasts US real GDP growth to slow from 2.7% on a Q4/Q4 basis in 2026 to 2.0% in 2027 and 1.8% in 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879653,
+   "ts": "2026-12-04T06:34:11+00:00",
+   "ingested": "2026-12-04T09:54:36.305525+00:00",
+   "headline": "SNB Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879652,
+   "ts": "2026-12-04T06:33:51+00:00",
+   "ingested": "2026-12-04T09:54:36.305535+00:00",
+   "headline": "RBNZ Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879651,
+   "ts": "2026-12-04T06:33:29+00:00",
+   "ingested": "2026-12-04T09:54:36.305545+00:00",
+   "headline": "RBA Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879650,
+   "ts": "2026-12-04T06:33:10+00:00",
+   "ingested": "2026-12-04T09:54:36.305556+00:00",
+   "headline": "BoJ Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879649,
+   "ts": "2026-12-04T06:32:49+00:00",
+   "ingested": "2026-12-04T09:54:36.305567+00:00",
+   "headline": "BoC Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879648,
+   "ts": "2026-12-04T06:32:28+00:00",
+   "ingested": "2026-12-04T09:54:36.305577+00:00",
+   "headline": "BoE Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879637,
+   "ts": "2026-12-04T06:32:09+00:00",
+   "ingested": "2026-12-04T09:54:36.305587+00:00",
+   "headline": "ECB Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879636,
+   "ts": "2026-12-04T06:31:49+00:00",
+   "ingested": "2026-12-04T09:54:36.305598+00:00",
+   "headline": "Fed Interest Rate Probabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879635,
+   "ts": "2026-12-04T06:31:00+00:00",
+   "ingested": "2026-12-04T09:54:36.305608+00:00",
+   "headline": "Commodities Implied Volatility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879634,
+   "ts": "2026-12-04T06:30:42+00:00",
+   "ingested": "2026-12-04T09:54:36.305618+00:00",
+   "headline": "FX Implied Volatility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879633,
+   "ts": "2026-12-04T06:30:27+00:00",
+   "ingested": "2026-12-04T09:54:36.305629+00:00",
+   "headline": "US Index Futures Implied Volatility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879626,
+   "ts": "2026-12-04T06:30:09+00:00",
+   "ingested": "2026-12-04T09:54:36.305641+00:00",
+   "headline": "Top S&P 500 Stock Names Implied Volatility",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879625,
+   "ts": "2026-12-04T06:29:02+00:00",
+   "ingested": "2026-12-04T09:54:36.305651+00:00",
+   "headline": "120-Day Correlaion Matrix",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879624,
+   "ts": "2026-12-04T06:28:44+00:00",
+   "ingested": "2026-12-04T09:54:36.305662+00:00",
+   "headline": "90-Day Correlation Matrix",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879623,
+   "ts": "2026-12-04T06:28:26+00:00",
+   "ingested": "2026-12-04T09:54:36.305671+00:00",
+   "headline": "60-Day Correlation Matrix",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879622,
+   "ts": "2026-12-04T06:27:57+00:00",
+   "ingested": "2026-12-04T09:54:36.305682+00:00",
+   "headline": "30-Day Correlation Matrix",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879513,
+   "ts": "2026-12-04T04:57:50+00:00",
+   "ingested": "2026-12-04T09:54:36.305694+00:00",
+   "headline": "RBI: Nagesh Kumar voted to increase repo rate by 25 basis points",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879512,
+   "ts": "2026-12-04T04:57:16+00:00",
+   "ingested": "2026-12-04T09:54:36.305707+00:00",
+   "headline": "Russia strikes power substations in Kyiv region and Dnipro in Ukraine: Russian newswires cite defence ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879511,
+   "ts": "2026-12-04T04:56:24+00:00",
+   "ingested": "2026-12-04T09:54:36.305719+00:00",
+   "headline": "RBI chief: 5 of 6 MPC members back repo rate move",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879510,
+   "ts": "2026-12-04T04:56:14+00:00",
+   "ingested": "2026-12-04T09:54:36.305732+00:00",
+   "headline": "Russia strikes cargo ship carrying military gear in Black Sea: Russian defense ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879509,
+   "ts": "2026-12-04T04:55:58+00:00",
+   "ingested": "2026-12-04T09:54:36.305744+00:00",
+   "headline": "RBI chief: Ram Singh maintains neutral policy stance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879508,
+   "ts": "2026-12-04T04:55:51+00:00",
+   "ingested": "2026-12-04T09:54:36.305759+00:00",
+   "headline": "RBI chief: Nagesh Kumar, Saugata Bhattacharya, Shri Indranil Bhattacharyya, Poonam Gupta and Sanjay Malhotra favored calibrated tightening stance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879507,
+   "ts": "2026-12-04T04:52:24+00:00",
+   "ingested": "2026-12-04T09:54:36.305770+00:00",
+   "headline": "RBI chief: committed to maintaining price stability mandate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879506,
+   "ts": "2026-12-04T04:52:24+00:00",
+   "ingested": "2026-12-04T09:54:36.305781+00:00",
+   "headline": "RBI chief concludes monetary policy statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879505,
+   "ts": "2026-12-04T04:52:17+00:00",
+   "ingested": "2026-12-04T09:54:36.305791+00:00",
+   "headline": "RBI chief: inflation outlook requires vigilance",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879504,
+   "ts": "2026-12-04T04:52:17+00:00",
+   "ingested": "2026-12-04T09:54:36.305804+00:00",
+   "headline": "RBI chief: despite uncertain environment, Indian economy resilient and set to achieve strong growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879503,
+   "ts": "2026-12-04T04:52:13+00:00",
+   "ingested": "2026-12-04T09:54:36.305817+00:00",
+   "headline": "Despite uncertain environment, Indian economy resilient, set for strong growth",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879502,
+   "ts": "2026-12-04T04:52:10+00:00",
+   "ingested": "2026-12-04T09:54:36.305828+00:00",
+   "headline": "RBI chief: Indian economy shows resilience",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879501,
+   "ts": "2026-12-04T04:51:53+00:00",
+   "ingested": "2026-12-04T09:54:36.305840+00:00",
+   "headline": "RBI chief proposes letting banks raise funds through general purpose bonds",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879500,
+   "ts": "2026-12-04T04:51:51+00:00",
+   "ingested": "2026-12-04T09:54:36.305853+00:00",
+   "headline": "RBI chief proposes allowing banks to raise funds via general purpose bonds in India",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879499,
+   "ts": "2026-12-04T04:51:40+00:00",
+   "ingested": "2026-12-04T09:54:36.305866+00:00",
+   "headline": "RBI chief: starting in the new year, to make foreign direct investment records accessible electronically",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879498,
+   "ts": "2026-12-04T04:51:11+00:00",
+   "ingested": "2026-12-04T09:54:36.305880+00:00",
+   "headline": "RBI chief: allowing NRIs, OCIs to invest in all corporate debt securities eligible for FPIs without investment limit",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879497,
+   "ts": "2026-12-04T04:50:44+00:00",
+   "ingested": "2026-12-04T09:54:36.305893+00:00",
+   "headline": "RBI chief: to launch single entry point for new foreign portfolio investments in corporate debt securities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879496,
+   "ts": "2026-12-04T04:49:36+00:00",
+   "ingested": "2026-12-04T09:54:36.305903+00:00",
+   "headline": "RBI chief: to unveil further steps",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879495,
+   "ts": "2026-12-04T04:49:35+00:00",
+   "ingested": "2026-12-04T09:54:36.305915+00:00",
+   "headline": "RBI chief: exchange rate shifts can absorb or amplify shocks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879494,
+   "ts": "2026-12-04T04:49:29+00:00",
+   "ingested": "2026-12-04T09:54:36.305926+00:00",
+   "headline": "RBI chief: system-wide indicators of banks, non-banks remain healthy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879493,
+   "ts": "2026-12-04T04:48:57+00:00",
+   "ingested": "2026-12-04T09:54:36.305937+00:00",
+   "headline": "RBI chief: will maintain ample liquidity for banking system",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879492,
+   "ts": "2026-12-04T04:48:55+00:00",
+   "ingested": "2026-12-04T09:54:36.305949+00:00",
+   "headline": "RBI chief: Exchange rates mirror interplay of fundamentals, financial elements",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879491,
+   "ts": "2026-12-04T04:48:53+00:00",
+   "ingested": "2026-12-04T09:54:36.305961+00:00",
+   "headline": "Exchange rate adjustments: absorbers and amplifiers of macroeconomic shocks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879490,
+   "ts": "2026-12-04T04:48:53+00:00",
+   "ingested": "2026-12-04T09:54:36.305972+00:00",
+   "headline": "RBI chief: will ensure ample liquidity in banking system",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879489,
+   "ts": "2026-12-04T04:48:42+00:00",
+   "ingested": "2026-12-04T09:54:36.305983+00:00",
+   "headline": "RBI chief: transmission to credit market adequate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879488,
+   "ts": "2026-12-04T04:48:42+00:00",
+   "ingested": "2026-12-04T09:54:36.305994+00:00",
+   "headline": "Balance of payments to show robust surplus in fy27",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879487,
+   "ts": "2026-12-04T04:48:42+00:00",
+   "ingested": "2026-12-04T09:54:36.306006+00:00",
+   "headline": "Change rates reflect interaction of fundamentals, financial factors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879486,
+   "ts": "2026-12-04T04:48:42+00:00",
+   "ingested": "2026-12-04T09:54:36.306017+00:00",
+   "headline": "Exchange rate adjustments as buffers, amplifiers of shocks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879485,
+   "ts": "2026-12-04T04:48:42+00:00",
+   "ingested": "2026-12-04T09:54:36.306029+00:00",
+   "headline": "Financial factors often make exchange rate a source of instability",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879484,
+   "ts": "2026-12-04T04:48:08+00:00",
+   "ingested": "2026-12-04T09:54:36.306041+00:00",
+   "headline": "RBI chief: tighter liquidity keeps WACR in upper half of policy range",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879483,
+   "ts": "2026-12-04T04:48:08+00:00",
+   "ingested": "2026-12-04T09:54:36.306053+00:00",
+   "headline": "Balance of payments expected to post solid surplus this fiscal year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879477,
+   "ts": "2026-12-04T04:47:16+00:00",
+   "ingested": "2026-12-04T09:54:36.306066+00:00",
+   "headline": "RBI chief: committed to ensuring orderly adjustment in exchange rate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879475,
+   "ts": "2026-12-04T04:47:04+00:00",
+   "ingested": "2026-12-04T09:54:36.306078+00:00",
+   "headline": "RBI chief: financial factors can frequently make exchange rate a source of instability",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879474,
+   "ts": "2026-12-04T04:46:46+00:00",
+   "ingested": "2026-12-04T09:54:36.306092+00:00",
+   "headline": "Moderation in global crude prices, finalizing India-US trade deal: positive for CAD",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879473,
+   "ts": "2026-12-04T04:46:46+00:00",
+   "ingested": "2026-12-04T09:54:36.306104+00:00",
+   "headline": "RBI chief: exchange rates show interaction of fundamentals, financial elements",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879472,
+   "ts": "2026-12-04T04:46:30+00:00",
+   "ingested": "2026-12-04T09:54:36.306118+00:00",
+   "headline": "Moderation in crude prices, India-US trade deal finalization to support current account",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879471,
+   "ts": "2026-12-04T04:46:28+00:00",
+   "ingested": "2026-12-04T09:54:36.306130+00:00",
+   "headline": "RBI chief: exchange rate shifts can cushion or amplify macroeconomic shocks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879469,
+   "ts": "2026-12-04T04:46:20+00:00",
+   "ingested": "2026-12-04T09:54:36.306146+00:00",
+   "headline": "Q2 CPI inflation estimated at 5.3%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879468,
+   "ts": "2026-12-04T04:46:04+00:00",
+   "ingested": "2026-12-04T09:54:36.306157+00:00",
+   "headline": "RBI chief: balance of payments to post robust surplus in FY27",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879467,
+   "ts": "2026-12-04T04:46:03+00:00",
+   "ingested": "2026-12-04T09:54:36.306170+00:00",
+   "headline": "RBI chief: balance of payments forecast to post strong surplus this fiscal year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879466,
+   "ts": "2026-12-04T04:45:51+00:00",
+   "ingested": "2026-12-04T09:54:36.306181+00:00",
+   "headline": "RBI chief: forex reserves stay sufficient",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879461,
+   "ts": "2026-12-04T04:43:46+00:00",
+   "ingested": "2026-12-04T09:54:36.306192+00:00",
+   "headline": "RBI chief: Q1 consumer inflation forecast at 5.8%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879460,
+   "ts": "2026-12-04T04:43:30+00:00",
+   "ingested": "2026-12-04T09:54:36.306204+00:00",
+   "headline": "FY27 CPI inflation outlook revised to 5.3% from 5.2%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879459,
+   "ts": "2026-12-04T04:43:09+00:00",
+   "ingested": "2026-12-04T09:54:36.306215+00:00",
+   "headline": "RBI chief: external sector holds steady",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879458,
+   "ts": "2026-12-04T04:42:56+00:00",
+   "ingested": "2026-12-04T09:54:36.306227+00:00",
+   "headline": "RBI chief: core inflation forecasted at 4.3% for FY27",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879457,
+   "ts": "2026-12-04T04:42:53+00:00",
+   "ingested": "2026-12-04T09:54:36.306238+00:00",
+   "headline": "Food inflation sees broad-based rise",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879456,
+   "ts": "2026-12-04T04:42:53+00:00",
+   "ingested": "2026-12-04T09:54:36.306250+00:00",
+   "headline": "Real GDP expansion for Q1 and Q2 projected at 7.2% and 7.3%, respectively",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879455,
+   "ts": "2026-12-04T04:42:53+00:00",
+   "ingested": "2026-12-04T09:54:36.306262+00:00",
+   "headline": "RBI chief: FY27 core inflation forecast seen at 4.3%, down from 4.4%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879454,
+   "ts": "2026-12-04T04:42:53+00:00",
+   "ingested": "2026-12-04T09:54:36.306275+00:00",
+   "headline": "inflation rise driven by food prices, core inflation also climbs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879453,
+   "ts": "2026-12-04T04:42:53+00:00",
+   "ingested": "2026-12-04T09:54:36.306287+00:00",
+   "headline": "Prevailing El Nino conditions continue to negatively affect farm sector",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879452,
+   "ts": "2026-12-04T04:42:29+00:00",
+   "ingested": "2026-12-04T09:54:36.306300+00:00",
+   "headline": "RBI chief: Q3 FY27 CPI inflation forecast 6.3%, up from 6.0%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879451,
+   "ts": "2026-12-04T04:42:25+00:00",
+   "ingested": "2026-12-04T09:54:36.306332+00:00",
+   "headline": "FY27 CPI inflation forecast at 6.3%, up from 6.0% previously",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879450,
+   "ts": "2026-12-04T04:42:23+00:00",
+   "ingested": "2026-12-04T09:54:36.306345+00:00",
+   "headline": "RBI chief: FY27 CPI inflation outlook rises to 5.3% from 5.2%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879449,
+   "ts": "2026-12-04T04:42:20+00:00",
+   "ingested": "2026-12-04T09:54:36.306358+00:00",
+   "headline": "RBI chief: real GDP expansion for Q1 and Q2 projected at 7.2% and 7.3%, respectively",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879448,
+   "ts": "2026-12-04T04:41:59+00:00",
+   "ingested": "2026-12-04T09:54:36.306370+00:00",
+   "headline": "RBI chief: ongoing El Nino conditions persistently affect farm sector",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879447,
+   "ts": "2026-12-04T04:41:42+00:00",
+   "ingested": "2026-12-04T09:54:36.306382+00:00",
+   "headline": "Resilient nonfarm activity could partly counterbalance some effects",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879446,
+   "ts": "2026-12-04T04:41:39+00:00",
+   "ingested": "2026-12-04T09:54:36.306395+00:00",
+   "headline": "Lower reservoir levels, strong El Nino to pressure rural demand",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879445,
+   "ts": "2026-12-04T04:41:37+00:00",
+   "ingested": "2026-12-04T09:54:36.306406+00:00",
+   "headline": "RBI chief: broad-based rise in food inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879444,
+   "ts": "2026-12-04T04:41:24+00:00",
+   "ingested": "2026-12-04T09:54:36.306418+00:00",
+   "headline": "RBI chief: private sector capital expenditure cycle continues recovery path",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879443,
+   "ts": "2026-12-04T04:41:24+00:00",
+   "ingested": "2026-12-04T09:54:36.306431+00:00",
+   "headline": "RBI chief: rise in inflation fueled by food prices, but core inflation also climbs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879442,
+   "ts": "2026-12-04T04:41:24+00:00",
+   "ingested": "2026-12-04T09:54:36.306442+00:00",
+   "headline": "inflationary pressures may dampen private consumption",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879441,
+   "ts": "2026-12-04T04:40:46+00:00",
+   "ingested": "2026-12-04T09:54:36.306455+00:00",
+   "headline": "High-frequency indicators point to broadly resilient economic activity",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879440,
+   "ts": "2026-12-04T04:40:41+00:00",
+   "ingested": "2026-12-04T09:54:36.306468+00:00",
+   "headline": "RBI chief: Q3 FY27 real GDP growth estimated at 7.5%, up from 6.9% previously",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879439,
+   "ts": "2026-12-04T04:40:39+00:00",
+   "ingested": "2026-12-04T09:54:36.306480+00:00",
+   "headline": "FY27 real GDP expansion projected at 7.5% (previously 6.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879437,
+   "ts": "2026-12-04T04:40:26+00:00",
+   "ingested": "2026-12-04T09:54:36.306498+00:00",
+   "headline": "RBI chief: geopolitical tensions, volatile oil prices present downside risks to near-term growth outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879436,
+   "ts": "2026-12-04T04:40:26+00:00",
+   "ingested": "2026-12-04T09:54:36.306510+00:00",
+   "headline": "MPC noted quantum, duration of tightening uncertain at this juncture",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879435,
+   "ts": "2026-12-04T04:40:26+00:00",
+   "ingested": "2026-12-04T09:54:36.306524+00:00",
+   "headline": "Lower reservoir levels, strong El Ni\u00f1o conditions to pressure rural demand",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879434,
+   "ts": "2026-12-04T04:40:26+00:00",
+   "ingested": "2026-12-04T09:54:36.306536+00:00",
+   "headline": "Despite rising inflation, private spending stays resilient",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879433,
+   "ts": "2026-12-04T04:40:07+00:00",
+   "ingested": "2026-12-04T09:54:36.306549+00:00",
+   "headline": "RBI chief: services exports to remain steady, merchandise exports to gain from trade partnerships",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879432,
+   "ts": "2026-12-04T04:39:40+00:00",
+   "ingested": "2026-12-04T09:54:36.306561+00:00",
+   "headline": "High-frequency indicators suggest economic activity broadly steady",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879431,
+   "ts": "2026-12-04T04:39:40+00:00",
+   "ingested": "2026-12-04T09:54:36.306573+00:00",
+   "headline": "Rbi chief: inflationary pressures may curb private consumption",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879430,
+   "ts": "2026-12-04T04:39:40+00:00",
+   "ingested": "2026-12-04T09:54:36.306584+00:00",
+   "headline": "Private sector investment cycle continued on recovery trajectory",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879429,
+   "ts": "2026-12-04T04:39:29+00:00",
+   "ingested": "2026-12-04T09:54:36.306596+00:00",
+   "headline": "RBI chief: robust non-farm activity may partly cushion some impact",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9879428,
+   "ts": "2026-12-04T04:39:21+00:00",
+   "ingested": "2026-12-04T09:54:36.306608+00:00",
+   "headline": "RBI chief: reduced reservoir levels, strong El Nino to pressure rural demand",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9878754,
    "ts": "2026-12-03T18:48:59+00:00",
@@ -3223,782 +3999,6 @@
    "ts": "2026-11-30T12:00:31+00:00",
    "ingested": "2026-11-30T13:25:03.999501+00:00",
    "headline": "Corsair & NVIDIA report pact to deliver enterprise XR & AI.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872643,
-   "ts": "2026-11-30T11:44:23+00:00",
-   "ingested": "2026-11-30T13:25:03.999510+00:00",
-   "headline": "UBS raises Goldman Sachs to buy from neutral; raises target price to $1,010 from $1,000. $GS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872642,
-   "ts": "2026-11-30T11:39:08+00:00",
-   "ingested": "2026-11-30T13:25:03.999518+00:00",
-   "headline": "Wells Fargo cuts Salesforce target price to $215 from $250. $CRM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872615,
-   "ts": "2026-11-30T11:07:59+00:00",
-   "ingested": "2026-11-30T13:25:03.999526+00:00",
-   "headline": "Italian PPI YoY Actual 16.0% (Forecast -, Previous 13.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872614,
-   "ts": "2026-11-30T11:07:59+00:00",
-   "ingested": "2026-11-30T13:25:03.999535+00:00",
-   "headline": "Italian PPI MoM Actual 1.6% (Forecast -, Previous 2.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872196,
-   "ts": "2026-11-30T10:43:13+00:00",
-   "ingested": "2026-11-30T13:25:03.999544+00:00",
-   "headline": "Trump says Israel shouldn't strike Iran before new government - Axios",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872561,
-   "ts": "2026-11-30T10:06:13+00:00",
-   "ingested": "2026-11-30T13:25:03.999556+00:00",
-   "headline": "IEA's Birol: Don\u2019t expect a physical shortage on gas.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872560,
-   "ts": "2026-11-30T10:04:43+00:00",
-   "ingested": "2026-11-30T13:25:03.999564+00:00",
-   "headline": "IEA\u2019s Birol: European gas storage levels are \u201cnot comforting at all\u201d.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872559,
-   "ts": "2026-11-30T10:02:29+00:00",
-   "ingested": "2026-11-30T13:25:03.999572+00:00",
-   "headline": "Deutsche Bank: Oil - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872543,
-   "ts": "2026-11-30T10:00:31+00:00",
-   "ingested": "2026-11-30T13:25:03.999580+00:00",
-   "headline": "Italian HICP Prelim MoM Actual -0.3% (Forecast -0.2%, Previous 1.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872542,
-   "ts": "2026-11-30T10:00:31+00:00",
-   "ingested": "2026-11-30T13:25:03.999588+00:00",
-   "headline": "Italian HICP Prelim YoY Actual 5.6% (Forecast 5.7%, Previous 5.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872541,
-   "ts": "2026-11-30T10:00:31+00:00",
-   "ingested": "2026-11-30T13:25:03.999597+00:00",
-   "headline": "Italian CPI YoY Prelim Actual 5.5% (Forecast 5.6%, Previous 5.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872540,
-   "ts": "2026-11-30T10:00:31+00:00",
-   "ingested": "2026-11-30T13:25:03.999605+00:00",
-   "headline": "Italian CPI MoM Prelim Actual -0.3% (Forecast -0.2%, Previous 1.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872156,
-   "ts": "2026-11-30T09:56:12+00:00",
-   "ingested": "2026-11-30T13:25:03.999613+00:00",
-   "headline": "White House Officials Split on How to Proceed with Iran - Semafor",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872506,
-   "ts": "2026-11-30T09:30:09+00:00",
-   "ingested": "2026-11-30T13:25:03.999622+00:00",
-   "headline": "UK Mortgage Lending Actual 3.987B (Forecast 3.45B, Previous 3.866B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872505,
-   "ts": "2026-11-30T09:30:08+00:00",
-   "ingested": "2026-11-30T13:25:03.999630+00:00",
-   "headline": "BoE Consumer Credit Actual 1.917B (Forecast 2B, Previous 1.914B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872504,
-   "ts": "2026-11-30T09:30:08+00:00",
-   "ingested": "2026-11-30T13:25:03.999640+00:00",
-   "headline": "UK M4 Money Supply Actual 0.2% (Forecast -, Previous 0.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872503,
-   "ts": "2026-11-30T09:30:04+00:00",
-   "ingested": "2026-11-30T13:25:03.999651+00:00",
-   "headline": "UK Mortgage Approvals Actual 54.419k (Forecast 53k, Previous 53.443k)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872502,
-   "ts": "2026-11-30T09:27:20+00:00",
-   "ingested": "2026-11-30T13:25:03.999659+00:00",
-   "headline": "Goldman Sachs: The ECB - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872501,
-   "ts": "2026-11-30T09:21:56+00:00",
-   "ingested": "2026-11-30T13:25:03.999666+00:00",
-   "headline": "Uk Defence finance charter to be unveiled tomorrow - Sky",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872482,
-   "ts": "2026-11-30T09:12:02+00:00",
-   "ingested": "2026-11-30T13:25:03.999674+00:00",
-   "headline": "Saxony CPI YoY Actual 2.7% (Forecast -, Previous 2.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872481,
-   "ts": "2026-11-30T09:12:02+00:00",
-   "ingested": "2026-11-30T13:25:03.999682+00:00",
-   "headline": "Saxony CPI MoM Actual -0.3% (Forecast -, Previous -0.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872464,
-   "ts": "2026-11-30T09:01:02+00:00",
-   "ingested": "2026-11-30T13:25:03.999691+00:00",
-   "headline": "Italian Mfg Business Confidence Actual 91.1 (Forecast 91.5, Previous 91.9 ,Revision 91.7)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872463,
-   "ts": "2026-11-30T09:01:02+00:00",
-   "ingested": "2026-11-30T13:25:03.999701+00:00",
-   "headline": "Italian Consumer Confidence Actual 91.3 (Forecast 90, Previous 90.3)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872462,
-   "ts": "2026-11-30T09:00:57+00:00",
-   "ingested": "2026-11-30T13:25:03.999709+00:00",
-   "headline": "North Rhine CPI MoM Actual -0.5% (Forecast -, Previous -0.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872461,
-   "ts": "2026-11-30T09:00:38+00:00",
-   "ingested": "2026-11-30T13:25:03.999716+00:00",
-   "headline": "North-Rhine CPI YoY Actual 2.5% (Forecast -, Previous 2.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872460,
-   "ts": "2026-11-30T09:00:26+00:00",
-   "ingested": "2026-11-30T13:25:03.999724+00:00",
-   "headline": "Bavaria CPI YoY Actual 2.6% (Forecast -, Previous 2.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872459,
-   "ts": "2026-11-30T09:00:26+00:00",
-   "ingested": "2026-11-30T13:25:03.999732+00:00",
-   "headline": "Bavaria CPI MoM Actual -0.5% (Forecast -, Previous 0.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872458,
-   "ts": "2026-11-30T08:59:25+00:00",
-   "ingested": "2026-11-30T13:25:03.999740+00:00",
-   "headline": "Spanish Current Account Balance Actual 2.922B (Forecast -, Previous 5.05B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872417,
-   "ts": "2026-11-30T08:17:05+00:00",
-   "ingested": "2026-11-30T13:25:03.999748+00:00",
-   "headline": "SK Hynix seeks to begin us DRAM fab construction in December - Maeil",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872400,
-   "ts": "2026-11-30T08:02:15+00:00",
-   "ingested": "2026-11-30T13:25:03.999757+00:00",
-   "headline": "Currency Strength Chart: Strongest: USD, JPY, CAD, EUR, GBP, AUD, CHF, NZD - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872399,
-   "ts": "2026-11-30T08:00:00+00:00",
-   "ingested": "2026-11-30T13:25:03.999765+00:00",
-   "headline": "Swiss KOF Indicator Actual 106.1 (Forecast 107.9, Previous 107.6)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872398,
-   "ts": "2026-11-30T08:00:00+00:00",
-   "ingested": "2026-11-30T13:25:03.999773+00:00",
-   "headline": "Swiss GDP YoY Actual 2.7% (Forecast 3.2%, Previous 2.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872397,
-   "ts": "2026-11-30T08:00:00+00:00",
-   "ingested": "2026-11-30T13:25:03.999781+00:00",
-   "headline": "Swiss GDP QoQ Actual -0.1% (Forecast 0.2%, Previous 1.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872331,
-   "ts": "2026-11-30T07:00:29+00:00",
-   "ingested": "2026-11-30T13:25:03.999788+00:00",
-   "headline": "German Real Retail Sales YoY Actual -2.1% (Forecast -, Previous -2.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872328,
-   "ts": "2026-11-30T07:00:29+00:00",
-   "ingested": "2026-11-30T13:25:03.999797+00:00",
-   "headline": "German Import Prices YoY Actual 12.2% (Forecast 11.7%, Previous 10.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872329,
-   "ts": "2026-11-30T07:00:04+00:00",
-   "ingested": "2026-11-30T13:25:03.999805+00:00",
-   "headline": "German Real Retail Sales MoM Actual 0.5% (Forecast 1.5%, Previous -2.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872327,
-   "ts": "2026-11-30T07:00:04+00:00",
-   "ingested": "2026-11-30T13:25:03.999814+00:00",
-   "headline": "German Imports Prices MoM Actual 1.8% (Forecast 1.4%, Previous 2.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872326,
-   "ts": "2026-11-30T06:58:06+00:00",
-   "ingested": "2026-11-30T13:25:03.999848+00:00",
-   "headline": "Iraq's Deputy PM for Energy Affairs: Talks with OPEC are ongoing to raise Iraq's oil production quota to 5.9 million barrels per day.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872269,
-   "ts": "2026-11-30T06:11:33+00:00",
-   "ingested": "2026-11-30T13:25:03.999895+00:00",
-   "headline": "Japanese Housing Starts YoY Actual -10.0% (Forecast -6.65%, Previous -2.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872238,
-   "ts": "2026-11-30T05:42:30+00:00",
-   "ingested": "2026-11-30T13:25:03.999905+00:00",
-   "headline": "Some major Chinese banks to cut interbank demand deposit rate to 1.25% from 1.4%, sources say",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872219,
-   "ts": "2026-11-30T05:09:21+00:00",
-   "ingested": "2026-11-30T13:25:03.999914+00:00",
-   "headline": "US tsunami warning system: tsunami advisory canceled for Aleutian Islands coastal areas",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872218,
-   "ts": "2026-11-30T05:02:52+00:00",
-   "ingested": "2026-11-30T13:25:03.999926+00:00",
-   "headline": "BoJ Governor Ueda: will consider stock price impact on financial conditions from a somewhat long-term view, also factor in other elements",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872217,
-   "ts": "2026-11-30T05:02:36+00:00",
-   "ingested": "2026-11-30T13:25:03.999936+00:00",
-   "headline": "BoJ Governor Ueda: stock price fluctuations crucial for assessing financial conditions as they impact household spending, firms, and corporate fundraising",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872195,
-   "ts": "2026-11-30T04:59:37+00:00",
-   "ingested": "2026-11-30T13:25:03.999945+00:00",
-   "headline": "BoJ governor Ueda: next year's wage talks likely to lead to increases similar to this year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872194,
-   "ts": "2026-11-30T04:58:19+00:00",
-   "ingested": "2026-11-30T13:25:03.999954+00:00",
-   "headline": "BoJ governor Ueda: sharp drop in fund demand as rates rise suggests tightening financial conditions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872193,
-   "ts": "2026-11-30T04:57:16+00:00",
-   "ingested": "2026-11-30T13:25:03.999964+00:00",
-   "headline": "BoJ Governor Ueda: immediate risk of core inflation, inflation expectations rising sharply not high",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872192,
-   "ts": "2026-11-30T04:55:28+00:00",
-   "ingested": "2026-11-30T13:25:03.999973+00:00",
-   "headline": "BoJ Governor Ueda: headline consumer inflation likely to keep rising, potentially impacting underlying inflation and inflation expectations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872191,
-   "ts": "2026-11-30T04:53:55+00:00",
-   "ingested": "2026-11-30T13:25:03.999981+00:00",
-   "headline": "BoJ Governor Ueda: we cannot ease vigilance against rising price risks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872190,
-   "ts": "2026-11-30T04:53:48+00:00",
-   "ingested": "2026-11-30T13:25:03.999989+00:00",
-   "headline": "BoJ Governor Ueda: data since previous meeting in October show inflation roughly in line with forecast",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872189,
-   "ts": "2026-11-30T04:51:22+00:00",
-   "ingested": "2026-11-30T13:25:04+00:00",
-   "headline": "BoJ Governor Ueda: some companies depend on external financing for all capex, may face difficulties securing funds as we monitor how widespread these actions could be",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872188,
-   "ts": "2026-11-30T04:50:44+00:00",
-   "ingested": "2026-11-30T13:25:04.000010+00:00",
-   "headline": "BoJ Governor Ueda: we will assess how far policy rate is from neutral by monitoring survey results and data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872187,
-   "ts": "2026-11-30T04:50:25+00:00",
-   "ingested": "2026-11-30T13:25:04.000021+00:00",
-   "headline": "BoJ governor Ueda: reviewing multiple data to assess impact of past rate increases on economy including surveys of smaller companies",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872186,
-   "ts": "2026-11-30T04:48:26+00:00",
-   "ingested": "2026-11-30T13:25:04.000029+00:00",
-   "headline": "BoJ Governor Ueda: we are communicating closely through various channels on future rate hikes",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872185,
-   "ts": "2026-11-30T04:46:50+00:00",
-   "ingested": "2026-11-30T13:25:04.000039+00:00",
-   "headline": "Oj Gov Ueda: he didn't intend to signal anything specific when questioned if his speech hinted at chance of December rate increase",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872184,
-   "ts": "2026-11-30T04:46:50+00:00",
-   "ingested": "2026-11-30T13:25:04.000048+00:00",
-   "headline": "Russia hits power substations in Sumy and Rivne region in Ukraine: Russian newswires",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872176,
-   "ts": "2026-11-30T04:45:54+00:00",
-   "ingested": "2026-11-30T13:25:04.000056+00:00",
-   "headline": "Russia hit cargo vessel in Black Sea used for dual use in Ukraine: Russian defence ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872175,
-   "ts": "2026-11-30T04:45:52+00:00",
-   "ingested": "2026-11-30T13:25:04.000064+00:00",
-   "headline": "BoJ Governor Ueda: Corporate earnings around AI remain robust in Japan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872174,
-   "ts": "2026-11-30T04:45:41+00:00",
-   "ingested": "2026-11-30T13:25:04.000078+00:00",
-   "headline": "BoJ Governor Ueda: Annual demand remains very strong, this trend continues in November",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872170,
-   "ts": "2026-11-30T04:44:21+00:00",
-   "ingested": "2026-11-30T13:25:04.000087+00:00",
-   "headline": "BoJ Governor Ueda: despite stock price drop, we increased rates in June and September",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872169,
-   "ts": "2026-11-30T04:42:15+00:00",
-   "ingested": "2026-11-30T13:25:04.000101+00:00",
-   "headline": "BoJ Governor Ueda: true stock prices have declined recently but over the long term, Japanese stocks have risen compared with US and European shares",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872160,
-   "ts": "2026-11-30T04:30:08+00:00",
-   "ingested": "2026-11-30T13:25:04.000109+00:00",
-   "headline": "Japan October crude oil imports rise 4.4% year on year: meti",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872159,
-   "ts": "2026-11-30T04:30:08+00:00",
-   "ingested": "2026-11-30T13:25:04.000117+00:00",
-   "headline": "Japan Oct gasoline sales fall 2.4% yr/yr: Meti",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872158,
-   "ts": "2026-11-30T04:30:08+00:00",
-   "ingested": "2026-11-30T13:25:04.000126+00:00",
-   "headline": "Japan oct kerosene sales fall 10.1% yr/yr: meti",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872157,
-   "ts": "2026-11-30T04:30:08+00:00",
-   "ingested": "2026-11-30T13:25:04.000134+00:00",
-   "headline": "Japan October total oil product sales fall 1.5% yr/yr: METI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872155,
-   "ts": "2026-11-30T04:22:12+00:00",
-   "ingested": "2026-11-30T13:25:04.000144+00:00",
-   "headline": "Drones strike industrial site in Russia's Kaluga, one person dead: Russian newswires quote governor",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872148,
-   "ts": "2026-11-30T04:13:22+00:00",
-   "ingested": "2026-11-30T13:25:04.000163+00:00",
-   "headline": "PAJ chairman: Japanese government and Adnoc CEO expected to discuss Japan's oil reserves with producers, joint reserves in Asia later today",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872147,
-   "ts": "2026-11-30T04:11:20+00:00",
-   "ingested": "2026-11-30T13:25:04.000176+00:00",
-   "headline": "Petroleum Association of Japan president: no major shift expected in share of Japan's 2027 crude oil term contracts with Middle Eastern producers compared to 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872090,
-   "ts": "2026-11-30T02:36:35+00:00",
-   "ingested": "2026-11-30T03:06:31.569655+00:00",
-   "headline": "S.Korea central bank sells 91-day monetary stabilization bonds with yield of 3.290%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872074,
-   "ts": "2026-11-30T02:04:45+00:00",
-   "ingested": "2026-11-30T03:06:31.569675+00:00",
-   "headline": "BoJ Governor Ueda: will consider impact of past rate hikes on small firms, regional banks in policy guidance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872073,
-   "ts": "2026-11-30T02:04:12+00:00",
-   "ingested": "2026-11-30T03:06:31.569688+00:00",
-   "headline": "BoJ Governor Ueda: will keep close eye on fx market fluctuations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872072,
-   "ts": "2026-11-30T02:03:38+00:00",
-   "ingested": "2026-11-30T03:06:31.569701+00:00",
-   "headline": "BoJ Governor Ueda: crucial for fx rates to adjust in line with fundamentals",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872006,
-   "ts": "2026-11-30T01:57:34+00:00",
-   "ingested": "2026-11-30T03:06:31.569713+00:00",
-   "headline": "BoJ governor Ueda: stock prices volatile amid uncertainty on US AI regulation, monitoring moves closely",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872005,
-   "ts": "2026-11-30T01:55:54+00:00",
-   "ingested": "2026-11-30T03:06:31.569723+00:00",
-   "headline": "South Korea financial institutions to boost fundraising from Monday: regulator",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872004,
-   "ts": "2026-11-30T01:54:34+00:00",
-   "ingested": "2026-11-30T03:06:31.569734+00:00",
-   "headline": "South Korea to increase securities market stabilization fund: financial regulator",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9872003,
-   "ts": "2026-11-30T01:51:03+00:00",
-   "ingested": "2026-11-30T03:06:31.569745+00:00",
-   "headline": "US Treasury Secretary Bessent: Will continue to deny Tehran the resources it uses to threaten global security - Post on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871990,
-   "ts": "2026-11-30T01:37:54+00:00",
-   "ingested": "2026-11-30T03:06:31.569755+00:00",
-   "headline": "South Korea's Blue House: closely coordinating with China on Kim Jong Un's visit",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871989,
-   "ts": "2026-11-30T01:34:46+00:00",
-   "ingested": "2026-11-30T03:06:31.569782+00:00",
-   "headline": "South Korea unification ministry: hopes North Korea-China summit aids peace and stability on Korean peninsula",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871988,
-   "ts": "2026-11-30T01:32:44+00:00",
-   "ingested": "2026-11-30T03:06:31.569793+00:00",
-   "headline": "Chinese Composite PMI Actual 50.0 (Forecast -, Previous 49.7)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871984,
-   "ts": "2026-11-30T01:31:20+00:00",
-   "ingested": "2026-11-30T03:06:31.569803+00:00",
-   "headline": "China cbank pumps record daily cash via overnight reverse repos - source calculation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871980,
-   "ts": "2026-11-30T01:30:38+00:00",
-   "ingested": "2026-11-30T03:06:31.569813+00:00",
-   "headline": "Chinese NBS Manufacturing PMI Actual 49.4 (Forecast 49.4, Previous 49.3)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871979,
-   "ts": "2026-11-30T01:30:37+00:00",
-   "ingested": "2026-11-30T03:06:31.569823+00:00",
-   "headline": "Chinese NBS Non-Manufacturing PMI Actual 49.7 (Forecast 49.6, Previous 49.7)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871983,
-   "ts": "2026-11-30T01:30:19+00:00",
-   "ingested": "2026-11-30T03:06:31.569836+00:00",
-   "headline": "China November official manufacturing PMI at 49.4 vs 49.3 in October",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871982,
-   "ts": "2026-11-30T01:30:19+00:00",
-   "ingested": "2026-11-30T03:06:31.569845+00:00",
-   "headline": "China November official composite PMI at 50.0",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871981,
-   "ts": "2026-11-30T01:30:18+00:00",
-   "ingested": "2026-11-30T03:06:31.569855+00:00",
-   "headline": "China November official non-manufacturing PMI steady at 49.7 versus October's 49.7",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871978,
-   "ts": "2026-11-30T01:22:56+00:00",
-   "ingested": "2026-11-30T03:06:31.569867+00:00",
-   "headline": "BoJ governor Ueda: key factor for Japan, global economies in mid- to long-term will be how AI-related demand holds up",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871977,
-   "ts": "2026-11-30T01:22:00+00:00",
-   "ingested": "2026-11-30T03:06:31.569877+00:00",
-   "headline": "BoJ Governor Ueda: Rules on data centre building in US may soon be discussed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871976,
-   "ts": "2026-11-30T01:21:44+00:00",
-   "ingested": "2026-11-30T03:06:31.569888+00:00",
-   "headline": "China cbank injects 1.0835 trillion yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871975,
-   "ts": "2026-11-30T01:17:45+00:00",
-   "ingested": "2026-11-30T03:06:31.569897+00:00",
-   "headline": "BoJ Governor Ueda: monthly core CPI may exceed 3% near fiscal year-end",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871974,
-   "ts": "2026-11-30T01:17:44+00:00",
-   "ingested": "2026-11-30T03:06:31.569908+00:00",
-   "headline": "BoJ governor Ueda: pursuing price stability via monetary policy lays groundwork for firms to actively invest in growth",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871973,
-   "ts": "2026-11-30T01:17:44+00:00",
-   "ingested": "2026-11-30T03:06:31.569921+00:00",
-   "headline": "BoJ Governor Ueda: stabilising core inflation at 2% is key to avoiding excessive price rises, maintaining inflation at suitable level over medium term",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871972,
-   "ts": "2026-11-30T01:17:41+00:00",
-   "ingested": "2026-11-30T03:06:31.569932+00:00",
-   "headline": "BoJ Governor Ueda: consumer prices for a broad range of items expected to keep rising for now",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871971,
-   "ts": "2026-11-30T01:17:41+00:00",
-   "ingested": "2026-11-30T03:06:31.569943+00:00",
-   "headline": "Saudi civil defense: danger has passed in Najran city, Wadi Al-Dawasir and As-Sulayyil governorates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871970,
-   "ts": "2026-11-30T01:17:40+00:00",
-   "ingested": "2026-11-30T03:06:31.569954+00:00",
-   "headline": "BoJ Governor Ueda: growing number of companies cite rise in material costs and labor shortages as investment constraints",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871969,
-   "ts": "2026-11-30T01:17:37+00:00",
-   "ingested": "2026-11-30T03:06:31.569965+00:00",
-   "headline": "BoJ Governor Ueda: price pressures in B2B transactions are clearly spreading to consumer prices recently",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871968,
-   "ts": "2026-11-30T01:17:36+00:00",
-   "ingested": "2026-11-30T03:06:31.569976+00:00",
-   "headline": "BoJ Governor Ueda: firms likely to sustain wage growth despite temporary price drop, supporting underlying inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871967,
-   "ts": "2026-11-30T01:17:35+00:00",
-   "ingested": "2026-11-30T03:06:31.569990+00:00",
-   "headline": "BoJ Governor Ueda: Japan\u2019s economic growth expected to increase moderately from fiscal 2027 onward",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9871966,
-   "ts": "2026-11-30T01:17:34+00:00",
-   "ingested": "2026-11-30T03:06:31.570001+00:00",
-   "headline": "BoJ Governor Ueda: labour and management seem eager to boost pay in next year's wage talks",
    "channel": "rss",
    "source": "financialjuice"
   }
