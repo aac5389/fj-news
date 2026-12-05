@@ -1,7 +1,471 @@
 {
- "updated": "2026-12-05T09:29:42.656037+00:00",
+ "updated": "2026-12-05T18:21:09.417546+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881623,
+   "ts": "2026-12-05T18:04:41+00:00",
+   "ingested": "2026-12-05T18:21:09.416179+00:00",
+   "headline": "IAEA: essential repairs to power infrastructure near Zaporizhzhia nuclear plant completed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881606,
+   "ts": "2026-12-05T17:27:28+00:00",
+   "ingested": "2026-12-05T18:21:09.416203+00:00",
+   "headline": "Anthropic: limited access to findings, enhanced security for top models, withholding methods and precise discovery dates",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881605,
+   "ts": "2026-12-05T17:26:46+00:00",
+   "ingested": "2026-12-05T18:21:09.416222+00:00",
+   "headline": "Anthropic: Both companies are enhancing safeguards around commercial and internal models to stop them from aiding development of new attacks on widely used cryptography",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881604,
+   "ts": "2026-12-05T17:25:57+00:00",
+   "ingested": "2026-12-05T18:21:09.416236+00:00",
+   "headline": "Anthropic and OpenAI accelerate migration of own systems to first half of 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881603,
+   "ts": "2026-12-05T17:24:15+00:00",
+   "ingested": "2026-12-05T18:21:09.416249+00:00",
+   "headline": "Anthropic: promptly notified US government of these vulnerabilities, collaborating closely with them",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881602,
+   "ts": "2026-12-05T17:24:15+00:00",
+   "ingested": "2026-12-05T18:21:09.416260+00:00",
+   "headline": "Anthropic: strongly back accelerating the shift to post-quantum cryptography",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881601,
+   "ts": "2026-12-05T17:23:48+00:00",
+   "ingested": "2026-12-05T18:21:09.416270+00:00",
+   "headline": "Anthropic: promptly notified US government of these vulnerabilities",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881600,
+   "ts": "2026-12-05T17:23:19+00:00",
+   "ingested": "2026-12-05T18:21:09.416284+00:00",
+   "headline": "Anthropic: recent tests on unreleased models reveal vulnerabilities in internet cryptography, researchers at Anthropic and OpenAI say",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881599,
+   "ts": "2026-12-05T17:22:28+00:00",
+   "ingested": "2026-12-05T18:21:09.416295+00:00",
+   "headline": "Anthropic, OpenAI issue joint statement on recent progress in cryptography",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881569,
+   "ts": "2026-12-05T15:35:55+00:00",
+   "ingested": "2026-12-05T18:21:09.416307+00:00",
+   "headline": "Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881565,
+   "ts": "2026-12-05T15:18:34+00:00",
+   "ingested": "2026-12-05T18:21:09.416319+00:00",
+   "headline": "Yemen's Houthi-run Al Masirah TV: Saudi Arabia strikes oil firm in Sanaa",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881544,
+   "ts": "2026-12-05T14:27:03+00:00",
+   "ingested": "2026-12-05T18:21:09.416330+00:00",
+   "headline": "Machado's caravan proceeds, no injuries reported after objects thrown: witness",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881543,
+   "ts": "2026-12-05T14:25:30+00:00",
+   "ingested": "2026-12-05T18:21:09.416341+00:00",
+   "headline": "Venezuela opposition leader Maria Corina Machado's caravan hit by stones, sticks: witness",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881542,
+   "ts": "2026-12-05T14:25:30+00:00",
+   "ingested": "2026-12-05T18:21:09.416357+00:00",
+   "headline": "Yemen\u2019s Houthis warn airlines saudi airspace unsafe due to planned military operations: military spokesman",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881541,
+   "ts": "2026-12-05T14:22:54+00:00",
+   "ingested": "2026-12-05T18:21:09.416368+00:00",
+   "headline": "Yemen's Houthis threaten to strike Riyadh's iconic Al-Faisaliah Tower",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881540,
+   "ts": "2026-12-05T14:21:06+00:00",
+   "ingested": "2026-12-05T18:21:09.416381+00:00",
+   "headline": "Yemen's Houthis threaten to hit Aramco's Riyadh headquarters if Saudi Arabia launches planned strikes in Sanaa: military spokesman",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881534,
+   "ts": "2026-12-05T14:09:37+00:00",
+   "ingested": "2026-12-05T18:21:09.416395+00:00",
+   "headline": "Saudi-led coalition urges civilians to evacuate Yemen oil company\u2019s Al-Sabaha central station in Sanaa for safety: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881533,
+   "ts": "2026-12-05T14:04:07+00:00",
+   "ingested": "2026-12-05T18:21:09.416406+00:00",
+   "headline": "Yemen's Houthis say they struck financial district in Riyadh - military spokesman",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881530,
+   "ts": "2026-12-05T14:01:27+00:00",
+   "ingested": "2026-12-05T18:21:09.416418+00:00",
+   "headline": "Doha: Iran's Aragchi says Tehran seeks end to Lebanon conflict in interim accord with US",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881525,
+   "ts": "2026-12-05T14:00:17+00:00",
+   "ingested": "2026-12-05T18:21:09.416429+00:00",
+   "headline": "Israel and US send armed militants to Iran: Iraqchi says 200 police killed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881524,
+   "ts": "2026-12-05T13:58:30+00:00",
+   "ingested": "2026-12-05T18:21:09.416441+00:00",
+   "headline": "Saudi-led coalition: to issue evacuation alert to civilians in Yemen's Sanaa ahead of military operation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881523,
+   "ts": "2026-12-05T13:58:27+00:00",
+   "ingested": "2026-12-05T18:21:09.416453+00:00",
+   "headline": "Yemen\u2019s Houthis: Farasan attack retaliates against Saudi strikes on Yemeni islands in Red Sea",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881522,
+   "ts": "2026-12-05T13:57:43+00:00",
+   "ingested": "2026-12-05T18:21:09.416465+00:00",
+   "headline": "Yemen's Houthis: multiple targets hit on Saudi Arabia\u2019s Farasan Island, military spokesman",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881521,
+   "ts": "2026-12-05T13:53:26+00:00",
+   "ingested": "2026-12-05T18:21:09.416477+00:00",
+   "headline": "Doha: Aragchi says local debate over nuclear non-proliferation treaty stems from attacks on Iranian nuclear sites",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881520,
+   "ts": "2026-12-05T13:50:33+00:00",
+   "ingested": "2026-12-05T18:21:09.416488+00:00",
+   "headline": "Doha \u2013 Iran's Aragchi: Nuclear non-proliferation treaty failed to shield Iran",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881519,
+   "ts": "2026-12-05T13:49:54+00:00",
+   "ingested": "2026-12-05T18:21:09.416500+00:00",
+   "headline": "Doha: Iran's Aragchi says Tehran ready for new war or diplomacy, US can decide",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881518,
+   "ts": "2026-12-05T13:49:32+00:00",
+   "ingested": "2026-12-05T18:21:09.416513+00:00",
+   "headline": "Doha-Iran's foreign minister Araqchi: if US agrees to Iran's conditions, diplomacy can resume",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881513,
+   "ts": "2026-12-05T13:43:13+00:00",
+   "ingested": "2026-12-05T18:21:09.416524+00:00",
+   "headline": "Saudi-led coalition: has launched decisive military response against Yemen's Houthis - statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881502,
+   "ts": "2026-12-05T13:17:38+00:00",
+   "ingested": "2026-12-05T18:21:09.416536+00:00",
+   "headline": "Hezbollah chief Naim: move to defend existence, will confront authority of guardianship with protests",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881488,
+   "ts": "2026-12-05T13:07:38+00:00",
+   "ingested": "2026-12-05T18:21:09.416548+00:00",
+   "headline": "Bitcoin falls 13.8% to $41,399.77; Ether declines 15.07% to $1,275.44",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881457,
+   "ts": "2026-12-05T12:12:31+00:00",
+   "ingested": "2026-12-05T18:21:09.416559+00:00",
+   "headline": "India finance minister: to meet UK chancellor of the exchequer again on Dec. 10",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881456,
+   "ts": "2026-12-05T12:12:20+00:00",
+   "ingested": "2026-12-05T18:21:09.416569+00:00",
+   "headline": "India finance minister: aims to settle UK bulk scotch imports dispute",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881455,
+   "ts": "2026-12-05T12:12:02+00:00",
+   "ingested": "2026-12-05T18:21:09.416581+00:00",
+   "headline": "India finance minister: spoke to UK chancellor of the exchequer on Friday on UK bulk scotch imports concern",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881454,
+   "ts": "2026-12-05T12:11:32+00:00",
+   "ingested": "2026-12-05T18:21:09.416592+00:00",
+   "headline": "India finance minister: to smoothly resolve UK bulk scotch imports challenge",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881453,
+   "ts": "2026-12-05T12:11:04+00:00",
+   "ingested": "2026-12-05T18:21:09.416603+00:00",
+   "headline": "UKMTO: condition of tanker and crew unknown, no environmental impact reported",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881452,
+   "ts": "2026-12-05T12:10:56+00:00",
+   "ingested": "2026-12-05T18:21:09.416615+00:00",
+   "headline": "UKMTO: tanker involved in maritime security incident while anchored 10 nautical miles east of UAE's Fujairah",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881451,
+   "ts": "2026-12-05T12:09:22+00:00",
+   "ingested": "2026-12-05T18:21:09.416626+00:00",
+   "headline": "India finance minister: reviewing proposals on tax alterations for foreign investors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881450,
+   "ts": "2026-12-05T12:08:11+00:00",
+   "ingested": "2026-12-05T18:21:09.416636+00:00",
+   "headline": "India finance minister: govt implementing supply-side measures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881449,
+   "ts": "2026-12-05T12:08:00+00:00",
+   "ingested": "2026-12-05T18:21:09.416645+00:00",
+   "headline": "India finance minister: inflation requires attention",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881448,
+   "ts": "2026-12-05T12:07:08+00:00",
+   "ingested": "2026-12-05T18:21:09.416656+00:00",
+   "headline": "India finance minister: aims to achieve revenue goals projected in FY27 budget",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881447,
+   "ts": "2026-12-05T12:06:56+00:00",
+   "ingested": "2026-12-05T18:21:09.416667+00:00",
+   "headline": "India finance minister: confident of achieving fiscal deficit target for fiscal year 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881446,
+   "ts": "2026-12-05T12:03:22+00:00",
+   "ingested": "2026-12-05T18:21:09.416678+00:00",
+   "headline": "Saudi-led coalition: foiled attempted Houthi strike on power station on Farasan Island",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881441,
+   "ts": "2026-12-05T12:00:02+00:00",
+   "ingested": "2026-12-05T18:21:09.416690+00:00",
+   "headline": "World Bank aims for at least $100 billion for poor nations in next funding round, executive says",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881427,
+   "ts": "2026-12-05T11:31:45+00:00",
+   "ingested": "2026-12-05T18:21:09.416702+00:00",
+   "headline": "Three people killed in Ukrainian strike on Russian-held part of Luhansk region: RIA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881414,
+   "ts": "2026-12-05T11:05:51+00:00",
+   "ingested": "2026-12-05T18:21:09.416712+00:00",
+   "headline": "Kremlin: Russia's proposal for Europeans to visit Moscow remains valid - Ifax",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881413,
+   "ts": "2026-12-05T11:05:11+00:00",
+   "ingested": "2026-12-05T18:21:09.416724+00:00",
+   "headline": "Kremlin: Need to clarify Europeans' stance on Ukraine before adjusting negotiation format - RIA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881392,
+   "ts": "2026-12-05T10:24:48+00:00",
+   "ingested": "2026-12-05T18:21:09.416735+00:00",
+   "headline": "Saudi-led coalition: intercepts and neutralizes drone launched by Yemen's Houthis toward southern region",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881391,
+   "ts": "2026-12-05T10:24:43+00:00",
+   "ingested": "2026-12-05T18:21:09.416746+00:00",
+   "headline": "India finance minister: Tata group disputes should be resolved amicably, settled privately",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881390,
+   "ts": "2026-12-05T10:23:17+00:00",
+   "ingested": "2026-12-05T18:21:09.416757+00:00",
+   "headline": "India finance minister: we don't want tata brand to be impacted at all",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881389,
+   "ts": "2026-12-05T10:22:21+00:00",
+   "ingested": "2026-12-05T18:21:09.416767+00:00",
+   "headline": "India finance minister: decline in gold prices not a worry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881378,
+   "ts": "2026-12-05T10:16:06+00:00",
+   "ingested": "2026-12-05T18:21:09.416777+00:00",
+   "headline": "India finance minister: aims for rupee to be more stable",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881377,
+   "ts": "2026-12-05T10:09:11+00:00",
+   "ingested": "2026-12-05T18:21:09.416789+00:00",
+   "headline": "India finance minister: 2026-27 expected to be a strong growth year overall",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881376,
+   "ts": "2026-12-05T10:08:17+00:00",
+   "ingested": "2026-12-05T18:21:09.416799+00:00",
+   "headline": "India finance minister: growth pace will persist",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881375,
+   "ts": "2026-12-05T10:07:26+00:00",
+   "ingested": "2026-12-05T18:21:09.416811+00:00",
+   "headline": "India finance minister to News18: private sector investment gaining momentum",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881370,
+   "ts": "2026-12-05T09:53:44+00:00",
+   "ingested": "2026-12-05T18:21:09.416822+00:00",
+   "headline": "UKMTO: condition of vessel and crew presently unknown, no environmental impact reported",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881369,
+   "ts": "2026-12-05T09:53:20+00:00",
+   "ingested": "2026-12-05T18:21:09.416832+00:00",
+   "headline": "UKMTO: military officials report tanker hit by unidentified projectile while at anchor",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881368,
+   "ts": "2026-12-05T09:53:09+00:00",
+   "ingested": "2026-12-05T18:21:09.416843+00:00",
+   "headline": "UKMTO receives delayed report of incident 15nm east of UAE's Dibba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881358,
+   "ts": "2026-12-05T09:33:41+00:00",
+   "ingested": "2026-12-05T18:21:09.416857+00:00",
+   "headline": "Binance co-CEO Richard Teng: your assets are secure; no proof quantum computers can crack bitcoin, ethereum or other key networks cryptography",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881346,
    "ts": "2026-12-05T09:00:59+00:00",
@@ -3535,470 +3999,6 @@
    "ts": "2026-12-02T15:55:00+00:00",
    "ingested": "2026-12-02T17:48:30.155054+00:00",
    "headline": "ECB's lane: Barring any unexpected changes, I believe it would be wise to raise interest rates at the next meeting.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876621,
-   "ts": "2026-12-02T15:53:28+00:00",
-   "ingested": "2026-12-02T17:48:30.155062+00:00",
-   "headline": "ECB's Lane to Zeit: Inflation is expected to peak at the start of next year, things will improve after that.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876620,
-   "ts": "2026-12-02T15:51:40+00:00",
-   "ingested": "2026-12-02T17:48:30.155069+00:00",
-   "headline": "US House of Representatives set to vote on Chinese car ban next week - Congressional Aides.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876619,
-   "ts": "2026-12-02T15:49:12+00:00",
-   "ingested": "2026-12-02T17:48:30.155076+00:00",
-   "headline": "Nvidia's Huang: US has opportunity to bring back manufacturing. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876616,
-   "ts": "2026-12-02T15:47:49+00:00",
-   "ingested": "2026-12-02T17:48:30.155082+00:00",
-   "headline": "Nvidia's Huang: Company wants to reindustrialize US. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876597,
-   "ts": "2026-12-02T15:45:34+00:00",
-   "ingested": "2026-12-02T17:48:30.155089+00:00",
-   "headline": "Nvidia's CEO Huang to appear at the Senate banking panel hearing December 3rd (Confirmation) $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876594,
-   "ts": "2026-12-02T15:45:05+00:00",
-   "ingested": "2026-12-02T17:48:30.155096+00:00",
-   "headline": "Nvidia working to make sure US in control of own AI models. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876593,
-   "ts": "2026-12-02T15:44:10+00:00",
-   "ingested": "2026-12-02T17:48:30.155103+00:00",
-   "headline": "Nvidia's Huang recaps company product announcement in speech. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876592,
-   "ts": "2026-12-02T15:41:08+00:00",
-   "ingested": "2026-12-02T17:48:30.155110+00:00",
-   "headline": "US CISA, NSA and White House: Recent AI advances do not present an immediate and widespread threat to cryptography",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876591,
-   "ts": "2026-12-02T15:34:58+00:00",
-   "ingested": "2026-12-02T17:48:30.155117+00:00",
-   "headline": "Nvidia's Huang to give impromptu keynote at GTC conference. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876573,
-   "ts": "2026-12-02T15:31:13+00:00",
-   "ingested": "2026-12-02T17:48:30.155124+00:00",
-   "headline": "Nvidia's Jensen Huang: Feels great to be back - Fox Business. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876572,
-   "ts": "2026-12-02T15:31:04+00:00",
-   "ingested": "2026-12-02T17:48:30.155132+00:00",
-   "headline": "US money-market fund assets surpass $8.5T for the first time - Crane Data.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876568,
-   "ts": "2026-12-02T15:30:32+00:00",
-   "ingested": "2026-12-02T17:48:30.155139+00:00",
-   "headline": "EIA Crude Cushing Inventories  Actual -0.590M (Forecast -, Previous -0.534M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876567,
-   "ts": "2026-12-02T15:30:01+00:00",
-   "ingested": "2026-12-02T17:48:30.155145+00:00",
-   "headline": "EIA Crude Oil Inventories Actual 3.288M (Forecast 1M, Previous 1.109M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876566,
-   "ts": "2026-12-02T15:30:01+00:00",
-   "ingested": "2026-12-02T17:48:30.155156+00:00",
-   "headline": "EIA Gasoline Inventories Actual 1.138M (Forecast 2M, Previous 1.733M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876565,
-   "ts": "2026-12-02T15:30:01+00:00",
-   "ingested": "2026-12-02T17:48:30.155162+00:00",
-   "headline": "EIA Distillate Inventories Actual 1.193M (Forecast 1M, Previous 0.715M)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876564,
-   "ts": "2026-12-02T15:29:39+00:00",
-   "ingested": "2026-12-02T17:48:30.155170+00:00",
-   "headline": "The US and Mexico hope to unveil a trade deal at the G20 summit - Politico.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876561,
-   "ts": "2026-12-02T15:24:24+00:00",
-   "ingested": "2026-12-02T17:48:30.155177+00:00",
-   "headline": "UK's PM Burnham to delay decision on Rosebank oil field until next year - Telegraph report.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876560,
-   "ts": "2026-12-02T15:20:32+00:00",
-   "ingested": "2026-12-02T17:48:30.155185+00:00",
-   "headline": "Putin allows Lukoil to purchase stake in Caspian pipeline consortium from its international affiliate - decree",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876546,
-   "ts": "2026-12-02T15:15:50+00:00",
-   "ingested": "2026-12-02T17:48:30.155199+00:00",
-   "headline": "AI task force includes senators, Nvidia co-founder Malachowsky. Bipartisan AI task force issues report on the future of work. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876541,
-   "ts": "2026-12-02T15:11:23+00:00",
-   "ingested": "2026-12-02T17:48:30.155206+00:00",
-   "headline": "Jensen Huang now set to appear at GTC - Semafor. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876540,
-   "ts": "2026-12-02T15:09:28+00:00",
-   "ingested": "2026-12-02T17:48:30.155213+00:00",
-   "headline": "ECB\u2019s Lane: France spillovers are limited so far and need monitoring.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876539,
-   "ts": "2026-12-02T15:09:27+00:00",
-   "ingested": "2026-12-02T17:48:30.155220+00:00",
-   "headline": "White House Official: President Trump to sign energy permitting bill on Thursday.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876538,
-   "ts": "2026-12-02T15:08:33+00:00",
-   "ingested": "2026-12-02T17:48:30.155227+00:00",
-   "headline": "ECB\u2019s Lane: There are tentative signs of spillovers from France.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876537,
-   "ts": "2026-12-02T15:08:20+00:00",
-   "ingested": "2026-12-02T17:48:30.155234+00:00",
-   "headline": "ECB's Lane: French yields also driven by budget uncertainty.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876536,
-   "ts": "2026-12-02T15:04:31+00:00",
-   "ingested": "2026-12-02T17:48:30.155241+00:00",
-   "headline": "ECB\u2019s Lane: Higher yields are likely to exert a drag on future inflation.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876535,
-   "ts": "2026-12-02T15:04:01+00:00",
-   "ingested": "2026-12-02T17:48:30.155247+00:00",
-   "headline": "ECB\u2019s Lane: higher yields add to headwinds for demand.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876534,
-   "ts": "2026-12-02T15:03:32+00:00",
-   "ingested": "2026-12-02T17:48:30.155254+00:00",
-   "headline": "ECB's Lane: The rise in yields reflects mainly global forces.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876533,
-   "ts": "2026-12-02T15:03:17+00:00",
-   "ingested": "2026-12-02T17:48:30.155265+00:00",
-   "headline": "ECB's Lane: An increase in the R-Star relative to 2024 can account for only a small share of the rise in far-forward real rates. The bulk of the increase appears to be a higher real term premium.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876530,
-   "ts": "2026-12-02T15:01:37+00:00",
-   "ingested": "2026-12-02T17:48:30.155272+00:00",
-   "headline": "ECB's Lane: Longer-term yields have risen significantly.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876528,
-   "ts": "2026-12-02T15:01:11+00:00",
-   "ingested": "2026-12-02T17:48:30.155279+00:00",
-   "headline": "Ukraine Defence Ministry: Russian drone struck right by entrance of the German embassy in central Kyiv.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876508,
-   "ts": "2026-12-02T14:46:51+00:00",
-   "ingested": "2026-12-02T17:48:30.155286+00:00",
-   "headline": "South Korea\u2019s parliament passes 825T won 2027 budget.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876501,
-   "ts": "2026-12-02T14:38:27+00:00",
-   "ingested": "2026-12-02T17:48:30.155294+00:00",
-   "headline": "Microsoft: Legal Services Corporation and Microsoft announce one-year AI legal aid pilot - Blog. $MSFT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876500,
-   "ts": "2026-12-02T14:35:05+00:00",
-   "ingested": "2026-12-02T17:48:30.155302+00:00",
-   "headline": "OpenAI: Dots now available globally on ChatGPT plus, pro, business standard, and business premium plans.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876485,
-   "ts": "2026-12-02T14:30:56+00:00",
-   "ingested": "2026-12-02T17:48:30.155310+00:00",
-   "headline": "OpenAI expands access to the Dots agent in rivalry with Meta. Rolls out the Dots agent to ChatGPT Plus users in the US and Europe $META.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876484,
-   "ts": "2026-12-02T14:30:36+00:00",
-   "ingested": "2026-12-02T17:48:30.155316+00:00",
-   "headline": "MOO Imbalance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876481,
-   "ts": "2026-12-02T14:29:39+00:00",
-   "ingested": "2026-12-02T17:48:30.155325+00:00",
-   "headline": "GM CFO on Cruise: It was going to be really difficult for us to build a Robotaxi fleet against the Tesla's and the Waymos of the world. $TSLA $GM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876480,
-   "ts": "2026-12-02T14:27:59+00:00",
-   "ingested": "2026-12-02T17:48:30.155332+00:00",
-   "headline": "Rep. Meeks: We will compare Teter's and Huang's testimonies. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876479,
-   "ts": "2026-12-02T14:27:37+00:00",
-   "ingested": "2026-12-02T17:48:30.155338+00:00",
-   "headline": "Rep. Meeks: Next Nvidia hearings to be public $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876478,
-   "ts": "2026-12-02T14:27:06+00:00",
-   "ingested": "2026-12-02T17:48:30.155345+00:00",
-   "headline": "Rep. Meeks: New congress to hold more NVIDIA hearings in 2027.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876477,
-   "ts": "2026-12-02T14:24:54+00:00",
-   "ingested": "2026-12-02T17:48:30.155354+00:00",
-   "headline": "Canada's Chief US Trade Negotiator: The bid to strengthen the EU ties is in addition to stabilizing the trading relationship with the US.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876476,
-   "ts": "2026-12-02T14:23:09+00:00",
-   "ingested": "2026-12-02T17:48:30.155362+00:00",
-   "headline": "Canada's Chief US Trade Negotiator: Ottawa is interested in talking with the US about what more we could be doing in regards to China.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876475,
-   "ts": "2026-12-02T14:22:25+00:00",
-   "ingested": "2026-12-02T17:48:30.155370+00:00",
-   "headline": "Canada's Chief US Trade Negotiator: Canada shares US concerns about China in terms of economic and national security.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876474,
-   "ts": "2026-12-02T14:21:46+00:00",
-   "ingested": "2026-12-02T17:48:30.155376+00:00",
-   "headline": "Huang meeting with Himes, house Intel's Top Democrat - Punchbowl. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876473,
-   "ts": "2026-12-02T14:20:51+00:00",
-   "ingested": "2026-12-02T17:48:30.155385+00:00",
-   "headline": "Canada's Chief US Trade Negotiator: We need a tariff deal that covers the entire range of trucks, not just part of the vehicles we build.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876472,
-   "ts": "2026-12-02T14:20:42+00:00",
-   "ingested": "2026-12-02T17:48:30.155393+00:00",
-   "headline": "US Treasury: Moving to cut off UAE branches of Pakistan's united bank limited from US correspondent bank relationships over Iran transactions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876471,
-   "ts": "2026-12-02T14:20:31+00:00",
-   "ingested": "2026-12-02T17:48:30.155401+00:00",
-   "headline": "US Treasury: UBL UAE branches processed over $775 million in transactions that are potentially part of Iran's shadow banking networks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876470,
-   "ts": "2026-12-02T14:20:31+00:00",
-   "ingested": "2026-12-02T17:48:30.155408+00:00",
-   "headline": "US Treasury imposes OFAC sanctions against employee of UBL's UAE operation for aiding Iranian transactions.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876469,
-   "ts": "2026-12-02T14:19:18+00:00",
-   "ingested": "2026-12-02T17:48:30.155416+00:00",
-   "headline": "US Secretary of State Rubio to attend NATO foreign ministers meeting Dec 2nd.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876468,
-   "ts": "2026-12-02T14:17:58+00:00",
-   "ingested": "2026-12-02T17:48:30.155424+00:00",
-   "headline": "Ford US Nov. total sales 150.255, -8.9% YoY. Ford US Nov. electric vehicles sales 1,166, -72.5% YoY $F",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876467,
-   "ts": "2026-12-02T14:17:55+00:00",
-   "ingested": "2026-12-02T17:48:30.155430+00:00",
-   "headline": "Jensen Huang is currently meeting with Jim Himes - Punchbowl",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876452,
-   "ts": "2026-12-02T14:16:14+00:00",
-   "ingested": "2026-12-02T17:48:30.155439+00:00",
-   "headline": "Terafab ordered at least one of the most advanced chip fabrication machines from ASML, but delivery has been delayed until early 2027 - The Information.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876448,
-   "ts": "2026-12-02T14:12:45+00:00",
-   "ingested": "2026-12-02T17:48:30.155446+00:00",
-   "headline": "Goldman Sachs: Euro Area Inflation Falls More Than Expected as Core Weakens Sharply - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876447,
-   "ts": "2026-12-02T14:12:13+00:00",
-   "ingested": "2026-12-02T17:48:30.155453+00:00",
-   "headline": "Canada's Chief US Trade Negotiator: If nothing happens at G20, we'll just keep working.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876446,
-   "ts": "2026-12-02T14:11:49+00:00",
-   "ingested": "2026-12-02T17:48:30.155461+00:00",
-   "headline": "Canada's Chief US Trade Negotiator: Have to work until we have the right deal, Carney will be with Trump at G20.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876445,
-   "ts": "2026-12-02T14:11:08+00:00",
-   "ingested": "2026-12-02T17:48:30.155469+00:00",
-   "headline": "Canada's chief US trade negotiator: It may not be possible to go back to the USMCA trade deal",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876444,
-   "ts": "2026-12-02T14:10:14+00:00",
-   "ingested": "2026-12-02T17:48:30.155476+00:00",
-   "headline": "Canada's chief US trade negotiator: The goal is to have lowest rate of tariffs on narrowest basket of goods",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876443,
-   "ts": "2026-12-02T14:10:12+00:00",
-   "ingested": "2026-12-02T17:48:30.155483+00:00",
-   "headline": "JPMorgan: AI Recovery Pauses as Nvidia Weakens and USD Holds Firm - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876442,
-   "ts": "2026-12-02T14:10:01+00:00",
-   "ingested": "2026-12-02T17:48:30.155490+00:00",
-   "headline": "Google: Achieves approval for NATO restricted workloads across cloud and AI services.",
    "channel": "rss",
    "source": "financialjuice"
   }
