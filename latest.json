@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T00:24:19.872365+00:00",
+ "updated": "2026-12-06T07:57:27.601393+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9881863,
+   "ts": "2026-12-06T06:48:53+00:00",
+   "ingested": "2026-12-06T07:57:27.600811+00:00",
+   "headline": "Saudi-led coalition: drone launched by Yemen's Houthis towards Riyadh region destroyed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9881856,
+   "ts": "2026-12-06T06:20:08+00:00",
+   "ingested": "2026-12-06T07:57:27.600839+00:00",
+   "headline": "BoJ notifies government of plan to raise policy interest rate to 1.5% from 1.25% at next meeting on Dec. 17-18, Kyodo reports",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9881638,
    "ts": "2026-12-05T18:49:02+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-02T15:59:24+00:00",
    "ingested": "2026-12-02T17:48:30.155031+00:00",
    "headline": "Huang asked for the meeting with Rep. Himes - Punchbowl Reporter on X. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876624,
-   "ts": "2026-12-02T15:58:48+00:00",
-   "ingested": "2026-12-02T17:48:30.155039+00:00",
-   "headline": "Nvidia's Huang and House Intel's Himes discussed supply chains in 45-minute meeting - Punchbowl. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9876623,
-   "ts": "2026-12-02T15:55:51+00:00",
-   "ingested": "2026-12-02T17:48:30.155046+00:00",
-   "headline": "NVIDIA CEO: Open models are democratic technology. $NVDA",
    "channel": "rss",
    "source": "financialjuice"
   }
