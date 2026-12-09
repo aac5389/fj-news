@@ -1,7 +1,791 @@
 {
- "updated": "2026-12-08T15:53:27.528365+00:00",
+ "updated": "2026-12-09T01:37:17.807310+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9885851,
+   "ts": "2026-12-09T01:36:43+00:00",
+   "ingested": "2026-12-09T01:37:17.806072+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: will oversee forex market following Japan-US statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885850,
+   "ts": "2026-12-09T01:35:05+00:00",
+   "ingested": "2026-12-09T01:37:17.806091+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: expect BoJ to implement suitable monetary policy to sustainably, stably achieve 2% inflation target, collaborating closely with government",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885849,
+   "ts": "2026-12-09T01:34:56+00:00",
+   "ingested": "2026-12-09T01:37:17.806102+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: BoJ monetary policy not aimed at forex market",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885848,
+   "ts": "2026-12-09T01:34:22+00:00",
+   "ingested": "2026-12-09T01:37:17.806115+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: closely monitoring forex moves with heightened urgency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885847,
+   "ts": "2026-12-09T01:34:09+00:00",
+   "ingested": "2026-12-09T01:37:17.806123+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: will not comment on currency fluctuations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885846,
+   "ts": "2026-12-09T01:33:58+00:00",
+   "ingested": "2026-12-09T01:37:17.806131+00:00",
+   "headline": "Japan chief cabinet secretary Kihara: currency fluctuations driven by multiple factors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885845,
+   "ts": "2026-12-09T01:33:38+00:00",
+   "ingested": "2026-12-09T01:37:17.806138+00:00",
+   "headline": "Saudi civil defence: Riyadh tower attack wounds seven Saudis, six foreign residents",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885837,
+   "ts": "2026-12-09T01:31:54+00:00",
+   "ingested": "2026-12-09T01:37:17.806146+00:00",
+   "headline": "Saudi civil defence: 13 injured in projectile strike on Riyadh tower",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885823,
+   "ts": "2026-12-09T01:31:00+00:00",
+   "ingested": "2026-12-09T01:37:17.806153+00:00",
+   "headline": "Chinese CPI MoM Actual -0.2% (Forecast -, Previous 0.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885820,
+   "ts": "2026-12-09T01:30:54+00:00",
+   "ingested": "2026-12-09T01:37:17.806160+00:00",
+   "headline": "Chinese PPI YoY Actual 5.3% (Forecast 5.2%, Previous 5.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885825,
+   "ts": "2026-12-09T01:30:20+00:00",
+   "ingested": "2026-12-09T01:37:17.806168+00:00",
+   "headline": "China November CPI declines 0.2% from prior month in line with poll",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885824,
+   "ts": "2026-12-09T01:30:19+00:00",
+   "ingested": "2026-12-09T01:37:17.806178+00:00",
+   "headline": "China: November food CPI down 3.7% from a year earlier; non-food CPI up 1.6%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885822,
+   "ts": "2026-12-09T01:30:15+00:00",
+   "ingested": "2026-12-09T01:37:17.806185+00:00",
+   "headline": "China November producer prices fall 0.3% month-on-month",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885821,
+   "ts": "2026-12-09T01:30:15+00:00",
+   "ingested": "2026-12-09T01:37:17.806192+00:00",
+   "headline": "China November consumer price index rises 0.6% from year ago in line with poll",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885819,
+   "ts": "2026-12-09T01:30:11+00:00",
+   "ingested": "2026-12-09T01:37:17.806199+00:00",
+   "headline": "Chinese CPI YoY Actual 0.6% (Forecast 0.6%, Previous 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885818,
+   "ts": "2026-12-09T01:21:10+00:00",
+   "ingested": "2026-12-09T01:37:17.806207+00:00",
+   "headline": "China cbank pumps 242.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885803,
+   "ts": "2026-12-09T01:04:13+00:00",
+   "ingested": "2026-12-09T01:37:17.806214+00:00",
+   "headline": "RBNZ minutes: inflation forecast to return within target band by mid-2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885802,
+   "ts": "2026-12-09T01:04:02+00:00",
+   "ingested": "2026-12-09T01:37:17.806220+00:00",
+   "headline": "RBNZ minutes: excess capacity continues in economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885801,
+   "ts": "2026-12-09T01:03:47+00:00",
+   "ingested": "2026-12-09T01:37:17.806227+00:00",
+   "headline": "Rbnz minutes: domestic financial conditions stay relatively accommodative",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885800,
+   "ts": "2026-12-09T01:03:29+00:00",
+   "ingested": "2026-12-09T01:37:17.806235+00:00",
+   "headline": "RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885799,
+   "ts": "2026-12-09T01:03:17+00:00",
+   "ingested": "2026-12-09T01:37:17.806242+00:00",
+   "headline": "RBNZ minutes: further hikes likely if inflation pressures develop as expected",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885798,
+   "ts": "2026-12-09T01:03:11+00:00",
+   "ingested": "2026-12-09T01:37:17.806249+00:00",
+   "headline": "RBNZ minutes: committee observed rise would lift OCR near central estimate of long-term neutral rate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885797,
+   "ts": "2026-12-09T01:02:57+00:00",
+   "ingested": "2026-12-09T01:37:17.806257+00:00",
+   "headline": "RBNZ minutes: central projection indicates more tightening soon, timing and scale of increases remain uncertain",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885784,
+   "ts": "2026-12-09T01:02:38+00:00",
+   "ingested": "2026-12-09T01:37:17.806266+00:00",
+   "headline": "RBNZ minutes: committee agrees to raise OCR by 25 basis points to 3 percent",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885783,
+   "ts": "2026-12-09T01:02:29+00:00",
+   "ingested": "2026-12-09T01:37:17.806273+00:00",
+   "headline": "RBNZ minutes: members agree further hikes likely if inflation pressures develop as expected",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885780,
+   "ts": "2026-12-09T01:02:11+00:00",
+   "ingested": "2026-12-09T01:37:17.806281+00:00",
+   "headline": "RBNZ: labour market weak with high unemployment and modest wage growth limiting inflation pressure",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885779,
+   "ts": "2026-12-09T01:02:06+00:00",
+   "ingested": "2026-12-09T01:37:17.806289+00:00",
+   "headline": "RBNZ: inflation expectations at longer horizons stay near 2%, wage growth remains contained",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885778,
+   "ts": "2026-12-09T01:01:51+00:00",
+   "ingested": "2026-12-09T01:37:17.806303+00:00",
+   "headline": "RBNZ: earlier OCR hikes gradually reflecting in borrowing costs for households and companies",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885777,
+   "ts": "2026-12-09T01:01:46+00:00",
+   "ingested": "2026-12-09T01:37:17.806311+00:00",
+   "headline": "RBNZ: inflation forecast to hit 4.3% in December quarter before easing into target range by mid-2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885776,
+   "ts": "2026-12-09T01:01:32+00:00",
+   "ingested": "2026-12-09T01:37:17.806319+00:00",
+   "headline": "RBNZ: Risks to global economy remain significant, New Zealand recovery may be stronger or weaker than expected",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885775,
+   "ts": "2026-12-09T01:01:28+00:00",
+   "ingested": "2026-12-09T01:37:17.806327+00:00",
+   "headline": "rbnz: projects OCR at 3.47% in June 2028, 3.49% in December 2028",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885774,
+   "ts": "2026-12-09T01:01:28+00:00",
+   "ingested": "2026-12-09T01:37:17.806336+00:00",
+   "headline": "RBNZ: Committee judges 25 basis point OCR hike at this meeting appropriate to guard against higher near-term inflation risk",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885773,
+   "ts": "2026-12-09T01:01:28+00:00",
+   "ingested": "2026-12-09T01:37:17.806342+00:00",
+   "headline": "RBNZ forecasts OCR at 3.42% in December 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885772,
+   "ts": "2026-12-09T01:01:25+00:00",
+   "ingested": "2026-12-09T01:37:17.806349+00:00",
+   "headline": "RBNZ forecasts OCR at 3.23% in June 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885771,
+   "ts": "2026-12-09T01:01:24+00:00",
+   "ingested": "2026-12-09T01:37:17.806356+00:00",
+   "headline": "rbnz: future hikes depend on medium-term inflation outlook",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885770,
+   "ts": "2026-12-09T01:01:23+00:00",
+   "ingested": "2026-12-09T01:37:17.806362+00:00",
+   "headline": "RBNZ: additional hikes in OCR likely needed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885769,
+   "ts": "2026-12-09T01:01:20+00:00",
+   "ingested": "2026-12-09T01:37:17.806369+00:00",
+   "headline": "Reserve Bank of New Zealand sets official cash rate at 3.0%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885768,
+   "ts": "2026-12-09T01:01:19+00:00",
+   "ingested": "2026-12-09T01:37:17.806376+00:00",
+   "headline": "OCR rises 25 basis points to 3%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885767,
+   "ts": "2026-12-09T01:01:19+00:00",
+   "ingested": "2026-12-09T01:37:17.806382+00:00",
+   "headline": "New Zealand Reserve Bank lifts OCR to 3.00%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885766,
+   "ts": "2026-12-09T01:01:19+00:00",
+   "ingested": "2026-12-09T01:37:17.806390+00:00",
+   "headline": "monetary policy committee today agrees to lift official cash rate by 25 basis points to 3 percent",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885763,
+   "ts": "2026-12-09T01:00:51+00:00",
+   "ingested": "2026-12-09T01:37:17.806397+00:00",
+   "headline": "New Zealand Cash Rate Actual 3.00% (Forecast 3%, Previous 2.75%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885762,
+   "ts": "2026-12-09T00:52:46+00:00",
+   "ingested": "2026-12-09T01:37:17.806405+00:00",
+   "headline": "Taiwan overnight interbank rate starts at 0.814% versus 0.805% in prior session opening",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885750,
+   "ts": "2026-12-09T00:43:13+00:00",
+   "ingested": "2026-12-09T01:37:17.806414+00:00",
+   "headline": "IMF: board approves $203 million under new extended credit facility for Niger",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885730,
+   "ts": "2026-12-09T00:22:32+00:00",
+   "ingested": "2026-12-09T01:37:17.806421+00:00",
+   "headline": "China PBOC set yuan midpoint at 6.6698 per dollar: estimate",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885710,
+   "ts": "2026-12-08T23:48:36+00:00",
+   "ingested": "2026-12-09T01:37:17.806429+00:00",
+   "headline": "Venezuela's interim president Delcy Rodriguez appoints Ricardo Gomez as new electricity minister",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885709,
+   "ts": "2026-12-08T23:47:59+00:00",
+   "ingested": "2026-12-09T01:37:17.806440+00:00",
+   "headline": "US Senate blocks attempt to halt Trump\u2019s Saudi civilian nuclear deal",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885679,
+   "ts": "2026-12-08T23:26:09+00:00",
+   "ingested": "2026-12-09T01:37:17.806447+00:00",
+   "headline": "Saudi-led coalition: tower suffers significant damage",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885678,
+   "ts": "2026-12-08T23:24:57+00:00",
+   "ingested": "2026-12-09T01:37:17.806455+00:00",
+   "headline": "Saudi-led coalition: air defences intercept and destroy two Houthi ballistic missiles targeting Riyadh",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885659,
+   "ts": "2026-12-08T23:00:04+00:00",
+   "ingested": "2026-12-09T01:37:17.806463+00:00",
+   "headline": "S. Korea revises Q3 private consumption q/q to -0.2% from earlier estimate of -0.2%, central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885658,
+   "ts": "2026-12-08T23:00:03+00:00",
+   "ingested": "2026-12-09T01:37:17.806472+00:00",
+   "headline": "Tankan: Japan manufacturers\u2019 March index projected at 21, non-manufacturers at 30",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885657,
+   "ts": "2026-12-08T23:00:03+00:00",
+   "ingested": "2026-12-09T01:37:17.806480+00:00",
+   "headline": "S. Korea revises Q3 GDP growth to 3.5% y/y vs 3.4% earlier estimate: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885656,
+   "ts": "2026-12-08T23:00:03+00:00",
+   "ingested": "2026-12-09T01:37:17.806488+00:00",
+   "headline": "S.Korea revises Q3 facilities investment to +4.6% q/q versus earlier 4.1% estimate: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885655,
+   "ts": "2026-12-08T23:00:03+00:00",
+   "ingested": "2026-12-09T01:37:17.806495+00:00",
+   "headline": "Tankan: Japan manufacturers index rises 23 in December vs 27 in November",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885654,
+   "ts": "2026-12-08T23:00:03+00:00",
+   "ingested": "2026-12-09T01:37:17.806502+00:00",
+   "headline": "Tankan: Japan non-manufacturing index steady at +35 in December",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885653,
+   "ts": "2026-12-08T23:00:03+00:00",
+   "ingested": "2026-12-09T01:37:17.806510+00:00",
+   "headline": "S. Korea revises Q3 GDP up 1.1% q/q vs 1.0% estimated earlier: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885651,
+   "ts": "2026-12-08T23:00:01+00:00",
+   "ingested": "2026-12-09T01:37:17.806517+00:00",
+   "headline": "S. Korean GDP YoY Revised Actual 3.5% (Forecast 3.4%, Previous 3.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885650,
+   "ts": "2026-12-08T23:00:00+00:00",
+   "ingested": "2026-12-09T01:37:17.806525+00:00",
+   "headline": "S. Korean GDP QoQ Revised Actual 1.1% (Forecast 1%, Previous 1.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885649,
+   "ts": "2026-12-08T22:57:53+00:00",
+   "ingested": "2026-12-09T01:37:17.806533+00:00",
+   "headline": "Roundtable led by DNI Clayton, OPM Director Kupor with VP Vance, JPMorgan's Dimon and Goldman Sachs' Solomon attending: Politico",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885648,
+   "ts": "2026-12-08T22:55:43+00:00",
+   "ingested": "2026-12-09T01:37:17.806543+00:00",
+   "headline": "Trump's al task force to hold cybersecurity and critical infrastructure roundtable at White House on Wednesday: Politico, citing administration officials",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885647,
+   "ts": "2026-12-08T22:55:42+00:00",
+   "ingested": "2026-12-09T01:37:17.806551+00:00",
+   "headline": "Trump's AI task force to hold cybersecurity and critical infrastructure roundtable at White House Wednesday: Politico citing administration officials",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885637,
+   "ts": "2026-12-08T22:33:57+00:00",
+   "ingested": "2026-12-09T01:37:17.806559+00:00",
+   "headline": "Reserve Bank of NZ: governor attended and led all monetary policy committee meetings",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885636,
+   "ts": "2026-12-08T22:33:27+00:00",
+   "ingested": "2026-12-09T01:37:17.806567+00:00",
+   "headline": "Reserve Bank of Nz: governor Anna Breman to miss today\u2019s MPs media briefing due to illness",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885634,
+   "ts": "2026-12-08T22:31:08+00:00",
+   "ingested": "2026-12-09T01:37:17.806574+00:00",
+   "headline": "Saudi civil defense: danger subsided in Riyadh and Eastern Province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885627,
+   "ts": "2026-12-08T22:29:19+00:00",
+   "ingested": "2026-12-09T01:37:17.806582+00:00",
+   "headline": "Smoke rises above central Riyadh Olaya neighborhood: witness source",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885626,
+   "ts": "2026-12-08T22:26:22+00:00",
+   "ingested": "2026-12-09T01:37:17.806590+00:00",
+   "headline": "Altagas CEO: Ridley Island energy export terminal may reach full 500,000 bpd capacity by late 2030s",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885625,
+   "ts": "2026-12-08T22:24:57+00:00",
+   "ingested": "2026-12-09T01:37:17.806597+00:00",
+   "headline": "Reporter observes missile descending over central Riyadh",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885624,
+   "ts": "2026-12-08T22:23:50+00:00",
+   "ingested": "2026-12-09T01:37:17.806605+00:00",
+   "headline": "IDB authorized $2.87 billion loan for Venezuela on December 4, project register shows",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885623,
+   "ts": "2026-12-08T22:23:50+00:00",
+   "ingested": "2026-12-09T01:37:17.806613+00:00",
+   "headline": "IDB approves Venezuela loan under special development finance window, register shows",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885622,
+   "ts": "2026-12-08T22:22:13+00:00",
+   "ingested": "2026-12-09T01:37:17.806621+00:00",
+   "headline": "Saudi civil defense issues warning of possible hazard in Eastern Province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885611,
+   "ts": "2026-12-08T22:17:28+00:00",
+   "ingested": "2026-12-09T01:37:17.806628+00:00",
+   "headline": "Saudi civil defense issues warning of possible threat in Riyadh",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885603,
+   "ts": "2026-12-08T22:07:25+00:00",
+   "ingested": "2026-12-09T01:37:17.806637+00:00",
+   "headline": "Meta spokesperson: board reviews section 16 officer designations annually, determines specific designation no longer needed",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885602,
+   "ts": "2026-12-08T22:06:01+00:00",
+   "ingested": "2026-12-09T01:37:17.806646+00:00",
+   "headline": "Meta: aligned with current practice at most peer firms, which don\u2019t designate their CTOs as section 16 officers",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885600,
+   "ts": "2026-12-08T22:05:25+00:00",
+   "ingested": "2026-12-09T01:37:17.806656+00:00",
+   "headline": "Meta: no changes to Andrew Bosworth\u2019s responsibilities as CTO overseeing AI transformation, Reality Labs, and future bets like robotics",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885572,
+   "ts": "2026-12-08T21:46:05+00:00",
+   "ingested": "2026-12-09T01:37:17.806663+00:00",
+   "headline": "Fitch Ratings North America Technology Outlook: Rising AI capex benefits semiconductors, IT hardware",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885571,
+   "ts": "2026-12-08T21:45:51+00:00",
+   "ingested": "2026-12-09T01:37:17.806670+00:00",
+   "headline": "US API Gasoline Stock Change Actual 5.1M (Forecast -, Previous 2.908M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885570,
+   "ts": "2026-12-08T21:45:34+00:00",
+   "ingested": "2026-12-09T01:37:17.806678+00:00",
+   "headline": "US API Distillate Stock Change Actual 5.3M (Forecast -, Previous 1.6M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885567,
+   "ts": "2026-12-08T21:45:20+00:00",
+   "ingested": "2026-12-09T01:37:17.806685+00:00",
+   "headline": "US API Cushing Stock Change Actual -0.4M (Forecast -, Previous -0.8M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885566,
+   "ts": "2026-12-08T21:45:08+00:00",
+   "ingested": "2026-12-09T01:37:17.806692+00:00",
+   "headline": "US API Crude Stock Change Actual 2.2M (Forecast 1.5M, Previous -1.191M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885553,
+   "ts": "2026-12-08T21:25:03+00:00",
+   "ingested": "2026-12-09T01:37:17.806700+00:00",
+   "headline": "US Interest Rate Prep: Will the Updated SEP Reflect the Recent Hawkish Repricing? - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885552,
+   "ts": "2026-12-08T21:25:01+00:00",
+   "ingested": "2026-12-09T01:37:17.806707+00:00",
+   "headline": "FOMC December Meeting Crib Sheet - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885551,
+   "ts": "2026-12-08T21:21:57+00:00",
+   "ingested": "2026-12-09T01:37:17.806715+00:00",
+   "headline": "ServiceNow expects post-quantum cryptography product in Q1 2027",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885532,
+   "ts": "2026-12-08T21:03:53+00:00",
+   "ingested": "2026-12-09T01:37:17.806723+00:00",
+   "headline": "Supermicro: 3 individuals charged no longer tied to company $SMCI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885516,
+   "ts": "2026-12-08T21:02:06+00:00",
+   "ingested": "2026-12-09T01:37:17.806733+00:00",
+   "headline": "Supermicro not charged in US DoJ superseding indictment: Did not sell export-controlled products to restricted parties or locations; blocked Megaspeed in February 2025, never a customer $SMCI",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885515,
+   "ts": "2026-12-08T21:01:27+00:00",
+   "ingested": "2026-12-09T01:37:17.806740+00:00",
+   "headline": "Morgan Stanley cuts Q1 Dated Brent forecast by $5 to $95/barrel $MS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885497,
+   "ts": "2026-12-08T20:31:06+00:00",
+   "ingested": "2026-12-09T01:37:17.806750+00:00",
+   "headline": "Bill Gates was spotted saying hello to Sen. Bernie Sanders in the Senate subway - Punchbowl Reporter.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885487,
+   "ts": "2026-12-08T20:19:57+00:00",
+   "ingested": "2026-12-09T01:37:17.806760+00:00",
+   "headline": "US Intelligence Chief Clayton: Need to move ASAP to post-quantum encryption",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885483,
+   "ts": "2026-12-08T20:17:50+00:00",
+   "ingested": "2026-12-09T01:37:17.806767+00:00",
+   "headline": "Sen. Warren expects chip measures to make it into defense bill - Politico",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885470,
+   "ts": "2026-12-08T20:13:10+00:00",
+   "ingested": "2026-12-09T01:37:17.806774+00:00",
+   "headline": "Apple pushes to launch its AI-powered tabletop robot next year $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885469,
+   "ts": "2026-12-08T20:12:52+00:00",
+   "ingested": "2026-12-09T01:37:17.806781+00:00",
+   "headline": "Apple aims for consumer release of higher-end HomeView in 2027 $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885468,
+   "ts": "2026-12-08T20:12:47+00:00",
+   "ingested": "2026-12-09T01:37:17.806788+00:00",
+   "headline": "Apple engineers working to resolve software and hardware snags. $AAPL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885467,
+   "ts": "2026-12-08T20:05:44+00:00",
+   "ingested": "2026-12-09T01:37:17.806796+00:00",
+   "headline": "Citi: Made significant progress in strengthening our risk management, controls and data capabilities across firm $C",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885455,
+   "ts": "2026-12-08T20:02:09+00:00",
+   "ingested": "2026-12-09T01:37:17.806803+00:00",
+   "headline": "The US invites oil traders to discuss boosting Middle East energy flows.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885450,
+   "ts": "2026-12-08T19:57:03+00:00",
+   "ingested": "2026-12-09T01:37:17.806811+00:00",
+   "headline": "Brent Crude futures settle at $90.75/bbl, up 86 cents, 0.96%.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885449,
+   "ts": "2026-12-08T19:54:27+00:00",
+   "ingested": "2026-12-09T01:37:17.806820+00:00",
+   "headline": "Afghanistan Ministry of Defense: Afghanistan carried out airstrikes in Pakistan\u2019s Balochistan province in retaliation for Pakistani strikes on Monday night.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885431,
+   "ts": "2026-12-08T19:31:57+00:00",
+   "ingested": "2026-12-09T01:37:17.806827+00:00",
+   "headline": "NYMEX Nat Gas Jan. futures settle at $3.6070/MMBtu.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885430,
+   "ts": "2026-12-08T19:31:25+00:00",
+   "ingested": "2026-12-09T01:37:17.806834+00:00",
+   "headline": "NYMEX Diesel Jan. futures settle at $3.4046 a gallon.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885429,
+   "ts": "2026-12-08T19:31:18+00:00",
+   "ingested": "2026-12-09T01:37:17.806841+00:00",
+   "headline": "NYMEX Gasoline Jan. futures settle at $2.4876 a gallon.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9885428,
+   "ts": "2026-12-08T19:31:01+00:00",
+   "ingested": "2026-12-09T01:37:17.806848+00:00",
+   "headline": "NYMEX WTI Crude Jan. futures settle at $82.29 a barrel, up 70 cents, 0.86%.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9885148,
    "ts": "2026-12-08T15:48:45+00:00",
@@ -3215,790 +3999,6 @@
    "ts": "2026-12-05T08:45:02+00:00",
    "ingested": "2026-12-05T09:29:42.655478+00:00",
    "headline": "UK MI6 spy chief Metreweli: Expect heightened cognitive warfare from Russia",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881329,
-   "ts": "2026-12-05T08:45:02+00:00",
-   "ingested": "2026-12-05T09:29:42.655486+00:00",
-   "headline": "UK MI6 spy chief Metreweli: Britain has no intent to deliver strategic defeat to Russia",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881328,
-   "ts": "2026-12-05T08:45:02+00:00",
-   "ingested": "2026-12-05T09:29:42.655494+00:00",
-   "headline": "UK MI6 spy chief Metreweli: must collaborate with China to handle AI risks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881327,
-   "ts": "2026-12-05T08:40:09+00:00",
-   "ingested": "2026-12-05T09:29:42.655501+00:00",
-   "headline": "Saudi-led coalition: to retaliate against Houthi strikes on civilians and infrastructure",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881326,
-   "ts": "2026-12-05T08:39:36+00:00",
-   "ingested": "2026-12-05T09:29:42.655509+00:00",
-   "headline": "Saudi-led coalition: strike inflicted minor material damage, no casualties",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881325,
-   "ts": "2026-12-05T08:39:15+00:00",
-   "ingested": "2026-12-05T09:29:42.655516+00:00",
-   "headline": "Saudi-led coalition: yemen's Houthis launch attack on Farasan port marine pier",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881324,
-   "ts": "2026-12-05T08:37:20+00:00",
-   "ingested": "2026-12-05T09:29:42.655524+00:00",
-   "headline": "China's central bank deputy governor: China will ensure tight integration of investment in physical and human capital",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881323,
-   "ts": "2026-12-05T08:36:56+00:00",
-   "ingested": "2026-12-05T09:29:42.655532+00:00",
-   "headline": "China's central bank deputy governor: China will further boost effective domestic demand during 15 five-year plan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881315,
-   "ts": "2026-12-05T08:29:38+00:00",
-   "ingested": "2026-12-05T09:29:42.655540+00:00",
-   "headline": "UKMTO: all crew safe and accounted for, no environmental impact reported",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881314,
-   "ts": "2026-12-05T08:29:24+00:00",
-   "ingested": "2026-12-05T09:29:42.655547+00:00",
-   "headline": "UKMTO: tanker hit by unidentified projectile causing fire, now extinguished",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881313,
-   "ts": "2026-12-05T08:28:50+00:00",
-   "ingested": "2026-12-05T09:29:42.655555+00:00",
-   "headline": "Ukmto reports incident 18 nm east of UAE's Fujairah",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881307,
-   "ts": "2026-12-05T08:15:22+00:00",
-   "ingested": "2026-12-05T09:29:42.655563+00:00",
-   "headline": "Binance launches post-quantum support program with initial pledge of at least $10 million",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881306,
-   "ts": "2026-12-05T08:13:28+00:00",
-   "ingested": "2026-12-05T09:29:42.655572+00:00",
-   "headline": "Binance: will make precautionary tweaks to cold wallets, batch consolidate assets into new addresses with unseen public keys on chain",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881305,
-   "ts": "2026-12-05T08:11:09+00:00",
-   "ingested": "2026-12-05T09:29:42.655581+00:00",
-   "headline": "Binance: no public proof quantum computers can crack signature algorithms used by Bitcoin, Ethereum or other major networks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881300,
-   "ts": "2026-12-05T07:32:53+00:00",
-   "ingested": "2026-12-05T09:29:42.655588+00:00",
-   "headline": "Iran's Revolutionary Guards navy: It seized U.S. unmanned vessel overnight - Iranian state media",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881290,
-   "ts": "2026-12-05T07:01:35+00:00",
-   "ingested": "2026-12-05T09:29:42.655597+00:00",
-   "headline": "Iran's Khatam al-Anbiya Central Headquarters: US F-16 jet shot down by another US F-16 - spokesperson",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881285,
-   "ts": "2026-12-05T06:39:53+00:00",
-   "ingested": "2026-12-05T09:29:42.655606+00:00",
-   "headline": "Iran's Mehr news agency: US F-16 fighter jet shot down by Iranian air defenses over Strait of Hormuz",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881236,
-   "ts": "2026-12-05T04:18:24+00:00",
-   "ingested": "2026-12-05T09:29:42.655614+00:00",
-   "headline": "Trump: Waltz replacement at United Nations to be revealed at the right time",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881235,
-   "ts": "2026-12-05T04:18:01+00:00",
-   "ingested": "2026-12-05T09:29:42.655622+00:00",
-   "headline": "Trump: he will begin duties as press secretary on January 1, 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881234,
-   "ts": "2026-12-05T04:17:33+00:00",
-   "ingested": "2026-12-05T09:29:42.655630+00:00",
-   "headline": "Trump: pleased to announce michael waltz, US ambassador to the UN, will be White House press secretary",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881219,
-   "ts": "2026-12-05T03:36:15+00:00",
-   "ingested": "2026-12-05T09:29:42.655637+00:00",
-   "headline": "US Centcom: exact cause of the incident under investigation, pilot in stable condition",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881218,
-   "ts": "2026-12-05T03:35:55+00:00",
-   "ingested": "2026-12-05T09:29:42.655646+00:00",
-   "headline": "US Centcom: successfully rescued a US Air Force F-16 pilot Dec. 4 after ejection near Oman coast",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881196,
-   "ts": "2026-12-05T03:00:14+00:00",
-   "ingested": "2026-12-05T09:29:42.655654+00:00",
-   "headline": "Saudi-led coalition: intercepted and destroyed drone launched by Yemen's Houthis towards Riyadh region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881171,
-   "ts": "2026-12-05T02:08:59+00:00",
-   "ingested": "2026-12-05T09:29:42.655662+00:00",
-   "headline": "Tractor fire in Fujian's Jikeng tunnel kills 22, traps 26: CCTV",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881045,
-   "ts": "2026-12-05T01:07:30+00:00",
-   "ingested": "2026-12-05T01:22:01.672101+00:00",
-   "headline": "Trump: renaming San Bernardino National Forest to John Wayne forest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881044,
-   "ts": "2026-12-05T01:07:25+00:00",
-   "ingested": "2026-12-05T01:22:01.672126+00:00",
-   "headline": "Trump: I would rename Santiago Peak in California to John Wayne Peak",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881031,
-   "ts": "2026-12-05T00:46:01+00:00",
-   "ingested": "2026-12-05T01:22:01.672144+00:00",
-   "headline": "TSMC says its confirmed Arizona investment remains $265 billion",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881021,
-   "ts": "2026-12-05T00:27:55+00:00",
-   "ingested": "2026-12-05T01:22:01.672162+00:00",
-   "headline": "Week Ahead: Central Bank Mania, Bitcoin Tanks, Nvidia Punches Equities in The Gut - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9881018,
-   "ts": "2026-12-05T00:17:45+00:00",
-   "ingested": "2026-12-05T01:22:01.672178+00:00",
-   "headline": "US Justice Department appeals decision halting Trump triumphal arch - filing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880996,
-   "ts": "2026-12-04T23:54:15+00:00",
-   "ingested": "2026-12-05T01:22:01.672201+00:00",
-   "headline": "Transcript of Jensen Huang closed-door interview shows he said \u2018I do not recall\u2019 138 times and \u2018I don\u2019t know\u2019 122 times during his testimony",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880979,
-   "ts": "2026-12-04T23:41:23+00:00",
-   "ingested": "2026-12-05T01:22:01.672216+00:00",
-   "headline": "Trump on F-16: Uncertain if Hit or Technical Issue with Aircraft",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880978,
-   "ts": "2026-12-04T23:40:43+00:00",
-   "ingested": "2026-12-05T01:22:01.672229+00:00",
-   "headline": "Trump on F-16: pilot is okay",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880969,
-   "ts": "2026-12-04T23:19:19+00:00",
-   "ingested": "2026-12-05T01:22:01.672245+00:00",
-   "headline": "Cuban armed forces: incident happened simultaneously with authorized US cargo plane declaring in-flight emergency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880968,
-   "ts": "2026-12-04T23:18:56+00:00",
-   "ingested": "2026-12-05T01:22:01.672260+00:00",
-   "headline": "Cuban armed forces: pilot failed to contact Havana air traffic control and hid identity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880967,
-   "ts": "2026-12-04T23:18:40+00:00",
-   "ingested": "2026-12-05T01:22:01.672275+00:00",
-   "headline": "Cuban armed forces: light aircraft blatantly breached national airspace on Friday morning",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880944,
-   "ts": "2026-12-04T23:00:00+00:00",
-   "ingested": "2026-12-05T01:22:01.672290+00:00",
-   "headline": "US still working to determine cause of F-16 crash near Iran: WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880943,
-   "ts": "2026-12-04T22:58:35+00:00",
-   "ingested": "2026-12-05T01:22:01.672313+00:00",
-   "headline": "An F-16 jet fighter crashed near the Strait of Hormuz on Friday: pilot rescued by US drone boat - WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880928,
-   "ts": "2026-12-04T22:36:05+00:00",
-   "ingested": "2026-12-05T01:22:01.672328+00:00",
-   "headline": "Saudi-led coalition: ballistic missile launched by Yemen's Houthis toward Riyadh region intercepted and destroyed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880915,
-   "ts": "2026-12-04T22:23:03+00:00",
-   "ingested": "2026-12-05T01:22:01.672381+00:00",
-   "headline": "Life360 enters AWS private pricing addendum with Amazon Web Services: SEC filing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880914,
-   "ts": "2026-12-04T22:22:39+00:00",
-   "ingested": "2026-12-05T01:22:01.672404+00:00",
-   "headline": "US lawmakers will soon release transcript of Nvidia CEO Jensen Huang's closed-door testimony on December 1, house panel on China",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880913,
-   "ts": "2026-12-04T22:18:32+00:00",
-   "ingested": "2026-12-05T01:22:01.672418+00:00",
-   "headline": "Saudi civil defense: danger has passed in Riyadh region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880912,
-   "ts": "2026-12-04T22:18:27+00:00",
-   "ingested": "2026-12-05T01:22:01.672433+00:00",
-   "headline": "US lawmakers publish transcript of Nvidia CEO Jensen Huang's closed-door testimony from December 1",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880901,
-   "ts": "2026-12-04T22:15:04+00:00",
-   "ingested": "2026-12-05T01:22:01.672450+00:00",
-   "headline": "Nvidia: probe includes violations of company policies by Ajay K. Puri linked to relationship with ex-sales leader at Super Micro Computer",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880900,
-   "ts": "2026-12-04T22:11:51+00:00",
-   "ingested": "2026-12-05T01:22:01.672463+00:00",
-   "headline": "Saudi civil defense issues warning over possible threat in Riyadh region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880899,
-   "ts": "2026-12-04T22:11:08+00:00",
-   "ingested": "2026-12-05T01:22:01.672477+00:00",
-   "headline": "Nvidia's Huang to testify before US House Intel panel on December 10: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880889,
-   "ts": "2026-12-04T21:56:29+00:00",
-   "ingested": "2026-12-05T01:22:01.672491+00:00",
-   "headline": "Nvidia: Former exec Puri part of board investigation $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880888,
-   "ts": "2026-12-04T21:53:44+00:00",
-   "ingested": "2026-12-05T01:22:01.672503+00:00",
-   "headline": "Nvidia: Hotline reports on former executive not escalated",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880887,
-   "ts": "2026-12-04T21:53:08+00:00",
-   "ingested": "2026-12-05T01:22:01.672520+00:00",
-   "headline": "Nvidia: Material weaknesses could result in material misstatement to co's financial statements not prevented/detected on timely basis $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880882,
-   "ts": "2026-12-04T21:47:48+00:00",
-   "ingested": "2026-12-05T01:22:01.672535+00:00",
-   "headline": "Nvidia: Re-evaluating and reviewing its disclosures following recent hearings before US congressional committees $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880871,
-   "ts": "2026-12-04T21:47:29+00:00",
-   "ingested": "2026-12-05T01:22:01.672548+00:00",
-   "headline": "Nvidia reviews Taiwan shipments for export rule compliance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880869,
-   "ts": "2026-12-04T21:47:16+00:00",
-   "ingested": "2026-12-05T01:22:01.672566+00:00",
-   "headline": "Nvidia Corporation: Material weaknesses did not result in a misstatement of Nvidia's previously issued historical consolidated financial statements. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880868,
-   "ts": "2026-12-04T21:46:51+00:00",
-   "ingested": "2026-12-05T01:22:01.672579+00:00",
-   "headline": "Nvidia board probes CEO Huang over conflict of interest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880867,
-   "ts": "2026-12-04T21:46:37+00:00",
-   "ingested": "2026-12-05T01:22:01.672594+00:00",
-   "headline": "Nvidia delays 10-Q filing, cites material weaknesses in internal control over financial reporting $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880886,
-   "ts": "2026-12-04T21:46:19+00:00",
-   "ingested": "2026-12-05T01:22:01.672606+00:00",
-   "headline": "Nvidia: Files non-timely 10-Q with US SEC",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880865,
-   "ts": "2026-12-04T21:37:14+00:00",
-   "ingested": "2026-12-05T01:22:01.672620+00:00",
-   "headline": "House Foreign Affairs Chair Rep. Mast ends remarks on Fox News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880864,
-   "ts": "2026-12-04T21:35:54+00:00",
-   "ingested": "2026-12-05T01:22:01.672634+00:00",
-   "headline": "Representative Mast adds the US has to hope Nvidia doesn't sell chips to China $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880863,
-   "ts": "2026-12-04T21:35:18+00:00",
-   "ingested": "2026-12-05T01:22:01.672647+00:00",
-   "headline": "Representative Mast: We should be rooting for Nvidia $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880862,
-   "ts": "2026-12-04T21:34:49+00:00",
-   "ingested": "2026-12-05T01:22:01.672661+00:00",
-   "headline": "Representative Mast: You will read Huang wants to sell Blackwell to China $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880844,
-   "ts": "2026-12-04T21:26:26+00:00",
-   "ingested": "2026-12-05T01:22:01.672673+00:00",
-   "headline": "Full Huang House transcript not yet released - Person familiar. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880843,
-   "ts": "2026-12-04T21:21:47+00:00",
-   "ingested": "2026-12-05T01:22:01.672686+00:00",
-   "headline": "DXY CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880842,
-   "ts": "2026-12-04T21:21:22+00:00",
-   "ingested": "2026-12-05T01:22:01.672698+00:00",
-   "headline": "EUR CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880841,
-   "ts": "2026-12-04T21:20:52+00:00",
-   "ingested": "2026-12-05T01:22:01.672709+00:00",
-   "headline": "AUD CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880840,
-   "ts": "2026-12-04T21:20:31+00:00",
-   "ingested": "2026-12-05T01:22:01.672721+00:00",
-   "headline": "JPY CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880839,
-   "ts": "2026-12-04T21:20:16+00:00",
-   "ingested": "2026-12-05T01:22:01.672742+00:00",
-   "headline": "SpaceX: Apollo affiliate to purchase equipment for up to $51.30 bln; rent attributable to financed cost expected to total $43.60 bln, initial rent payment totals $7.70 bln if all equipment bought - SEC Filing - $SPCX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880838,
-   "ts": "2026-12-04T21:20:01+00:00",
-   "ingested": "2026-12-05T01:22:01.672754+00:00",
-   "headline": "GBP CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880837,
-   "ts": "2026-12-04T21:18:54+00:00",
-   "ingested": "2026-12-05T01:22:01.672766+00:00",
-   "headline": "CHF CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880836,
-   "ts": "2026-12-04T21:18:34+00:00",
-   "ingested": "2026-12-05T01:22:01.672778+00:00",
-   "headline": "NZD CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880829,
-   "ts": "2026-12-04T21:13:22+00:00",
-   "ingested": "2026-12-05T01:22:01.672790+00:00",
-   "headline": "CAD CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880827,
-   "ts": "2026-12-04T21:11:31+00:00",
-   "ingested": "2026-12-05T01:22:01.672802+00:00",
-   "headline": "ZN CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880826,
-   "ts": "2026-12-04T21:11:08+00:00",
-   "ingested": "2026-12-05T01:22:01.672814+00:00",
-   "headline": "ZT CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880825,
-   "ts": "2026-12-04T21:10:45+00:00",
-   "ingested": "2026-12-05T01:22:01.672826+00:00",
-   "headline": "VIX CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880824,
-   "ts": "2026-12-04T21:10:20+00:00",
-   "ingested": "2026-12-05T01:22:01.672838+00:00",
-   "headline": "NQ CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880823,
-   "ts": "2026-12-04T21:09:51+00:00",
-   "ingested": "2026-12-05T01:22:01.672850+00:00",
-   "headline": "ES CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880822,
-   "ts": "2026-12-04T21:09:26+00:00",
-   "ingested": "2026-12-05T01:22:01.672862+00:00",
-   "headline": "WTI CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880821,
-   "ts": "2026-12-04T21:09:03+00:00",
-   "ingested": "2026-12-05T01:22:01.672874+00:00",
-   "headline": "Copper CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880820,
-   "ts": "2026-12-04T21:08:40+00:00",
-   "ingested": "2026-12-05T01:22:01.672887+00:00",
-   "headline": "Gold CFTC Positions Week of December 1st - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880819,
-   "ts": "2026-12-04T21:07:31+00:00",
-   "ingested": "2026-12-05T01:22:01.672901+00:00",
-   "headline": "Samsung is said to near $15B Modexus deal in data center push",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880818,
-   "ts": "2026-12-04T21:05:49+00:00",
-   "ingested": "2026-12-05T01:22:01.672914+00:00",
-   "headline": "Huang closed-door interview transcript released - Fox News $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880807,
-   "ts": "2026-12-04T20:57:44+00:00",
-   "ingested": "2026-12-05T01:22:01.672930+00:00",
-   "headline": "Exxon Mobil executives inspected key heavy oil project in Venezuela in which China's CNPC has a stake - sources $XOM",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880792,
-   "ts": "2026-12-04T20:44:52+00:00",
-   "ingested": "2026-12-05T01:22:01.672946+00:00",
-   "headline": "National Economic Council's Hassett ends remarks on Fox News",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880791,
-   "ts": "2026-12-04T20:42:32+00:00",
-   "ingested": "2026-12-05T01:22:01.672959+00:00",
-   "headline": "WH Sr. Adviser Hassett: There is huge momentum on AI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880790,
-   "ts": "2026-12-04T20:42:04+00:00",
-   "ingested": "2026-12-05T01:22:01.672974+00:00",
-   "headline": "WH Sr. Adviser Hassett asked on AI market: Companies are making a lot of money",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880789,
-   "ts": "2026-12-04T20:40:43+00:00",
-   "ingested": "2026-12-05T01:22:01.672987+00:00",
-   "headline": "WH Sr. Adviser Hassett: Think the Fed will raise rates, but they shouldn't",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880787,
-   "ts": "2026-12-04T20:35:48+00:00",
-   "ingested": "2026-12-05T01:22:01.673000+00:00",
-   "headline": "UKMTO: Reclassified as attack as fire started by projectile",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880786,
-   "ts": "2026-12-04T20:33:23+00:00",
-   "ingested": "2026-12-05T01:22:01.673012+00:00",
-   "headline": "UKMTO received report of incident 9nm east of Fujairah, UAE",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880773,
-   "ts": "2026-12-04T20:31:59+00:00",
-   "ingested": "2026-12-05T01:22:01.673025+00:00",
-   "headline": "CFTC Positions in the Week Ended December 1, 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880768,
-   "ts": "2026-12-04T20:28:58+00:00",
-   "ingested": "2026-12-05T01:22:01.673037+00:00",
-   "headline": "Trump ends remarks at TSMC event",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880766,
-   "ts": "2026-12-04T20:25:14+00:00",
-   "ingested": "2026-12-05T01:22:01.673051+00:00",
-   "headline": "Hacks impacted sensitive networks used by CIA and FBI - NYT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880765,
-   "ts": "2026-12-04T20:24:24+00:00",
-   "ingested": "2026-12-05T01:22:01.673064+00:00",
-   "headline": "China said to have hacked several US agencies - NYT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880764,
-   "ts": "2026-12-04T20:23:57+00:00",
-   "ingested": "2026-12-05T01:22:01.673077+00:00",
-   "headline": "China likely responsible for recent US government hacks - NYT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880755,
-   "ts": "2026-12-04T20:16:28+00:00",
-   "ingested": "2026-12-05T01:22:01.673097+00:00",
-   "headline": "Qatar's Emir and Trump discussed regional de-escalation, maritime security and Gaza in phone call - Emiri Diwan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880746,
-   "ts": "2026-12-04T20:11:14+00:00",
-   "ingested": "2026-12-05T01:22:01.673110+00:00",
-   "headline": "Trump: Have to be careful super intelligence not 'too' super",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880741,
-   "ts": "2026-12-04T20:02:20+00:00",
-   "ingested": "2026-12-05T01:22:01.673122+00:00",
-   "headline": "Trump: TSMC investment now $365b",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880739,
-   "ts": "2026-12-04T20:01:37+00:00",
-   "ingested": "2026-12-05T01:22:01.673136+00:00",
-   "headline": "Anthropic and OpenAI systems vulnerable to Chinese state hackers - FT $ANT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880734,
-   "ts": "2026-12-04T19:47:35+00:00",
-   "ingested": "2026-12-05T01:22:01.673150+00:00",
-   "headline": "Brent crude futures settle at $91.63/bbl, down $1.31, 1.41%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880710,
-   "ts": "2026-12-04T19:31:43+00:00",
-   "ingested": "2026-12-05T01:22:01.673164+00:00",
-   "headline": "NYMEX Nat Gas Jan. futures settle at $3.5840/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880709,
-   "ts": "2026-12-04T19:31:03+00:00",
-   "ingested": "2026-12-05T01:22:01.673176+00:00",
-   "headline": "NYMEX diesel Jan. futures settle at $3.4600 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880708,
-   "ts": "2026-12-04T19:30:55+00:00",
-   "ingested": "2026-12-05T01:22:01.673189+00:00",
-   "headline": "NYMEX gasoline Jan. futures settle at $2.4644 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9880707,
-   "ts": "2026-12-04T19:30:50+00:00",
-   "ingested": "2026-12-05T01:22:01.673203+00:00",
-   "headline": "NYMEX WTI crude futures settle at $83.15 a barrel, down $1.21, 1.43%",
    "channel": "rss",
    "source": "financialjuice"
   }
