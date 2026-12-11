@@ -1,22 +1,12 @@
 {
- "updated_et": "2026-12-10 03:02 ET",
+ "updated_et": "2026-12-10 20:27 ET",
  "horizon_days": 45,
  "note": "Scheduled releases that move ES/CL/GC. All times ET. minutes_until is relative to updated_et - recompute it from the current time, do not trust it as live.",
  "events": [
   {
-   "name": "Consumer Price Index",
-   "when_et": "2026-12-10 08:30 ET",
-   "minutes_until": 327,
-   "moves": [
-    "ES",
-    "GC"
-   ],
-   "source": "BLS"
-  },
-  {
    "name": "Producer Price Index",
    "when_et": "2026-12-15 08:30 ET",
-   "minutes_until": 7527,
+   "minutes_until": 6482,
    "moves": [
     "ES",
     "GC"
@@ -26,7 +16,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2026-12-15 16:30 ET",
-   "minutes_until": 8007,
+   "minutes_until": 6962,
    "moves": [
     "CL"
    ],
@@ -36,7 +26,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2026-12-16 10:30 ET",
-   "minutes_until": 9087,
+   "minutes_until": 8042,
    "moves": [
     "CL"
    ],
@@ -45,7 +35,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2026-12-22 16:30 ET",
-   "minutes_until": 18087,
+   "minutes_until": 17042,
    "moves": [
     "CL"
    ],
@@ -55,7 +45,7 @@
   {
    "name": "Gross Domestic Product",
    "when_et": "2026-12-23 08:30 ET",
-   "minutes_until": 19047,
+   "minutes_until": 18002,
    "moves": [
     "ES",
     "GC"
@@ -65,7 +55,7 @@
   {
    "name": "Personal Income and Outlays",
    "when_et": "2026-12-23 08:30 ET",
-   "minutes_until": 19047,
+   "minutes_until": 18002,
    "moves": [
     "ES",
     "GC"
@@ -75,7 +65,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2026-12-23 10:30 ET",
-   "minutes_until": 19167,
+   "minutes_until": 18122,
    "moves": [
     "CL"
    ],
@@ -84,7 +74,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2026-12-29 16:30 ET",
-   "minutes_until": 28167,
+   "minutes_until": 27122,
    "moves": [
     "CL"
    ],
@@ -94,7 +84,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2026-12-30 10:30 ET",
-   "minutes_until": 29247,
+   "minutes_until": 28202,
    "moves": [
     "CL"
    ],
@@ -103,7 +93,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-05 16:30 ET",
-   "minutes_until": 38247,
+   "minutes_until": 37202,
    "moves": [
     "CL"
    ],
@@ -113,7 +103,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-06 10:30 ET",
-   "minutes_until": 39327,
+   "minutes_until": 38282,
    "moves": [
     "CL"
    ],
@@ -122,7 +112,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-12 16:30 ET",
-   "minutes_until": 48327,
+   "minutes_until": 47282,
    "moves": [
     "CL"
    ],
@@ -132,7 +122,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-13 10:30 ET",
-   "minutes_until": 49407,
+   "minutes_until": 48362,
    "moves": [
     "CL"
    ],
@@ -141,7 +131,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-19 16:30 ET",
-   "minutes_until": 58407,
+   "minutes_until": 57362,
    "moves": [
     "CL"
    ],
@@ -151,7 +141,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-21 12:00 ET",
-   "minutes_until": 61017,
+   "minutes_until": 59972,
    "moves": [
     "CL"
    ],
