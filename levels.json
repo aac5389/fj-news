@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13T00:36:48.311878+00:00",
- "updated_et": "2026-12-12 19:36 ET",
+ "updated_utc": "2026-12-13T13:51:15.326433+00:00",
+ "updated_et": "2026-12-13 08:51 ET",
  "note": "Yahoo futures are exchange-delayed: ES(CME) ~10 min, CL(NYMEX) and GC(COMEX) ~30 min. bar_age_min fields were measured at BUILD time and this file is only rewritten when the market moves - compute the true age as now minus last.time_utc. A symbol or live_proxy carrying stale:true is retained data from an earlier run kept through a fetch failure. Session = latest available; on weekends that is Friday's. For a real-time price use live_proxy: fetch its quote_url for the ETF's last price and multiply by ratio.",
  "symbols": {
   "ES": {
@@ -8,14 +8,14 @@
    "yahoo_symbol": "ES=F",
    "last": {
     "price": 7068.75,
-    "time_utc": "2026-12-11T21:59:00+00:00",
+    "time_utc": "2026-12-11T21:59:59+00:00",
     "time_et": "2026-12-11 16:59 ET",
-    "bar_age_min": 1597.8
+    "bar_age_min": 2391.3
    },
    "live_proxy": {
     "etf": "SPY",
     "ratio": 10.020206,
-    "etf_bar_age_min": 1656.8,
+    "etf_bar_age_min": 2451.3,
     "etf_last": 705.29,
     "etf_last_et": "2026-12-11 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
@@ -26,26 +26,26 @@
     "alternates": [
      {
       "etf": "IVV",
-      "bar_age_min": 1656.9,
+      "bar_age_min": 2451.3,
       "fit_err_median": 0.39
      },
      {
       "etf": "VOO",
-      "bar_age_min": 1656.9,
+      "bar_age_min": 2451.4,
       "fit_err_median": 0.19
      }
     ]
    },
    "regime": {
-    "autocorr_1m_30": -0.058,
-    "autocorr_1m_60": -0.079,
-    "autocorr_1m_120": 0.051,
+    "autocorr_1m_30": -0.088,
+    "autocorr_1m_60": -0.035,
+    "autocorr_1m_120": 0.041,
     "autocorr_hint": "positive => momentum (moves continue); negative => mean reversion (fades work); |value| under ~0.05 is noise, treat as neither",
     "range_position": 0.57,
     "vwap_dist": -8.64,
     "vwap_z": -0.22,
     "realized_vol_vs_atr14": 0.47,
-    "streak_1m_bars": -1
+    "streak_1m_bars": 0
    },
    "bars_5m": [
     [
@@ -563,17 +563,17 @@
     {
      "name": "Producer Price Index",
      "when_et": "2026-12-15 08:30 ET",
-     "minutes_until": 3653
-    },
-    {
-     "name": "Gross Domestic Product",
-     "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 15173
+     "minutes_until": 2858
     },
     {
      "name": "Personal Income and Outlays",
      "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 15173
+     "minutes_until": 14378
+    },
+    {
+     "name": "Gross Domestic Product",
+     "when_et": "2026-12-23 08:30 ET",
+     "minutes_until": 14378
     }
    ]
   },
@@ -582,14 +582,14 @@
    "yahoo_symbol": "CL=F",
    "last": {
     "price": 77.2,
-    "time_utc": "2026-12-11T21:59:00+00:00",
+    "time_utc": "2026-12-11T21:59:58+00:00",
     "time_et": "2026-12-11 16:59 ET",
-    "bar_age_min": 1597.9
+    "bar_age_min": 2391.5
    },
    "live_proxy": {
     "etf": "USO",
     "ratio": 0.597748,
-    "etf_bar_age_min": 1656.9,
+    "etf_bar_age_min": 2451.4,
     "etf_last": 128.87,
     "etf_last_et": "2026-12-11 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?interval=1m&range=1d",
@@ -600,26 +600,26 @@
     "alternates": [
      {
       "etf": "DBO",
-      "bar_age_min": 1657.0,
+      "bar_age_min": 2451.5,
       "fit_err_median": 0.02
      },
      {
       "etf": "USL",
-      "bar_age_min": 1662.0,
+      "bar_age_min": 2456.5,
       "fit_err_median": 0.12
      }
     ]
    },
    "regime": {
-    "autocorr_1m_30": -0.048,
-    "autocorr_1m_60": -0.056,
+    "autocorr_1m_30": -0.052,
+    "autocorr_1m_60": -0.076,
     "autocorr_1m_120": -0.049,
     "autocorr_hint": "positive => momentum (moves continue); negative => mean reversion (fades work); |value| under ~0.05 is noise, treat as neither",
     "range_position": 0.37,
     "vwap_dist": -0.08,
     "vwap_z": -0.08,
     "realized_vol_vs_atr14": 0.61,
-    "streak_1m_bars": 1
+    "streak_1m_bars": 0
    },
    "bars_5m": [
     [
@@ -1137,18 +1137,18 @@
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-15 16:30 ET",
-     "minutes_until": 4133,
+     "minutes_until": 3338,
      "note": "approximate; not holiday-adjusted"
     },
     {
      "name": "EIA Weekly Petroleum Status Report",
      "when_et": "2026-12-16 10:30 ET",
-     "minutes_until": 5213
+     "minutes_until": 4418
     },
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-22 16:30 ET",
-     "minutes_until": 14213,
+     "minutes_until": 13418,
      "note": "approximate; not holiday-adjusted"
     }
    ]
@@ -1158,14 +1158,14 @@
    "yahoo_symbol": "GC=F",
    "last": {
     "price": 3743.7,
-    "time_utc": "2026-12-11T21:59:00+00:00",
+    "time_utc": "2026-12-11T21:59:55+00:00",
     "time_et": "2026-12-11 16:59 ET",
-    "bar_age_min": 1598.0
+    "bar_age_min": 2391.6
    },
    "live_proxy": {
     "etf": "GLD",
     "ratio": 10.984213,
-    "etf_bar_age_min": 1657.1,
+    "etf_bar_age_min": 2451.6,
     "etf_last": 340.79,
     "etf_last_et": "2026-12-11 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1m&range=1d",
@@ -1176,26 +1176,26 @@
     "alternates": [
      {
       "etf": "IAU",
-      "bar_age_min": 1657.1,
+      "bar_age_min": 2451.6,
       "fit_err_median": 0.2
      },
      {
       "etf": "GLDM",
-      "bar_age_min": 1657.1,
+      "bar_age_min": 2451.6,
       "fit_err_median": 0.2
      }
     ]
    },
    "regime": {
-    "autocorr_1m_30": 0.024,
-    "autocorr_1m_60": 0.012,
-    "autocorr_1m_120": -0.08,
+    "autocorr_1m_30": 0.01,
+    "autocorr_1m_60": 0.014,
+    "autocorr_1m_120": -0.058,
     "autocorr_hint": "positive => momentum (moves continue); negative => mean reversion (fades work); |value| under ~0.05 is noise, treat as neither",
     "range_position": 0.8,
     "vwap_dist": 10.8,
     "vwap_z": 0.44,
     "realized_vol_vs_atr14": 0.4,
-    "streak_1m_bars": -2
+    "streak_1m_bars": 0
    },
    "bars_5m": [
     [
@@ -1713,17 +1713,17 @@
     {
      "name": "Producer Price Index",
      "when_et": "2026-12-15 08:30 ET",
-     "minutes_until": 3653
-    },
-    {
-     "name": "Gross Domestic Product",
-     "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 15173
+     "minutes_until": 2858
     },
     {
      "name": "Personal Income and Outlays",
      "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 15173
+     "minutes_until": 14378
+    },
+    {
+     "name": "Gross Domestic Product",
+     "when_et": "2026-12-23 08:30 ET",
+     "minutes_until": 14378
     }
    ]
   }
