@@ -1,22 +1,12 @@
 {
- "updated_et": "2026-12-14 16:44 ET",
+ "updated_et": "2026-12-15 10:46 ET",
  "horizon_days": 45,
  "note": "Scheduled releases that move ES/CL/GC. All times ET. minutes_until is relative to updated_et - recompute it from the current time, do not trust it as live.",
  "events": [
   {
-   "name": "Producer Price Index",
-   "when_et": "2026-12-15 08:30 ET",
-   "minutes_until": 945,
-   "moves": [
-    "ES",
-    "GC"
-   ],
-   "source": "BLS"
-  },
-  {
    "name": "API Crude Inventories",
    "when_et": "2026-12-15 16:30 ET",
-   "minutes_until": 1425,
+   "minutes_until": 343,
    "moves": [
     "CL"
    ],
@@ -26,7 +16,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2026-12-16 10:30 ET",
-   "minutes_until": 2505,
+   "minutes_until": 1423,
    "moves": [
     "CL"
    ],
@@ -35,7 +25,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2026-12-22 16:30 ET",
-   "minutes_until": 11505,
+   "minutes_until": 10423,
    "moves": [
     "CL"
    ],
@@ -43,9 +33,9 @@
    "note": "approximate; not holiday-adjusted"
   },
   {
-   "name": "Gross Domestic Product",
+   "name": "Personal Income and Outlays",
    "when_et": "2026-12-23 08:30 ET",
-   "minutes_until": 12465,
+   "minutes_until": 11383,
    "moves": [
     "ES",
     "GC"
@@ -53,9 +43,9 @@
    "source": "BEA"
   },
   {
-   "name": "Personal Income and Outlays",
+   "name": "Gross Domestic Product",
    "when_et": "2026-12-23 08:30 ET",
-   "minutes_until": 12465,
+   "minutes_until": 11383,
    "moves": [
     "ES",
     "GC"
@@ -65,7 +55,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2026-12-23 10:30 ET",
-   "minutes_until": 12585,
+   "minutes_until": 11503,
    "moves": [
     "CL"
    ],
@@ -74,7 +64,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2026-12-29 16:30 ET",
-   "minutes_until": 21585,
+   "minutes_until": 20503,
    "moves": [
     "CL"
    ],
@@ -84,7 +74,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2026-12-30 10:30 ET",
-   "minutes_until": 22665,
+   "minutes_until": 21583,
    "moves": [
     "CL"
    ],
@@ -93,7 +83,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-05 16:30 ET",
-   "minutes_until": 31665,
+   "minutes_until": 30583,
    "moves": [
     "CL"
    ],
@@ -103,7 +93,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-06 10:30 ET",
-   "minutes_until": 32745,
+   "minutes_until": 31663,
    "moves": [
     "CL"
    ],
@@ -112,7 +102,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-12 16:30 ET",
-   "minutes_until": 41745,
+   "minutes_until": 40663,
    "moves": [
     "CL"
    ],
@@ -122,7 +112,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-13 10:30 ET",
-   "minutes_until": 42825,
+   "minutes_until": 41743,
    "moves": [
     "CL"
    ],
@@ -131,7 +121,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-19 16:30 ET",
-   "minutes_until": 51825,
+   "minutes_until": 50743,
    "moves": [
     "CL"
    ],
@@ -141,7 +131,7 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-21 12:00 ET",
-   "minutes_until": 54435,
+   "minutes_until": 53353,
    "moves": [
     "CL"
    ],
@@ -151,7 +141,7 @@
   {
    "name": "API Crude Inventories",
    "when_et": "2027-01-26 16:30 ET",
-   "minutes_until": 61905,
+   "minutes_until": 60823,
    "moves": [
     "CL"
    ],
@@ -161,16 +151,16 @@
   {
    "name": "EIA Weekly Petroleum Status Report",
    "when_et": "2027-01-27 10:30 ET",
-   "minutes_until": 62985,
+   "minutes_until": 61903,
    "moves": [
     "CL"
    ],
    "source": "EIA"
   },
   {
-   "name": "Gross Domestic Product",
+   "name": "Personal Income and Outlays",
    "when_et": "2027-01-28 08:30 ET",
-   "minutes_until": 64305,
+   "minutes_until": 63223,
    "moves": [
     "ES",
     "GC"
@@ -178,9 +168,9 @@
    "source": "BEA"
   },
   {
-   "name": "Personal Income and Outlays",
+   "name": "Gross Domestic Product",
    "when_et": "2027-01-28 08:30 ET",
-   "minutes_until": 64305,
+   "minutes_until": 63223,
    "moves": [
     "ES",
     "GC"
