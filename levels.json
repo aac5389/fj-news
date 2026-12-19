@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19T06:55:34.161264+00:00",
- "updated_et": "2026-12-19 01:55 ET",
+ "updated_utc": "2026-12-19T20:26:49.879366+00:00",
+ "updated_et": "2026-12-19 15:26 ET",
  "note": "Yahoo futures are exchange-delayed: ES(CME) ~10 min, CL(NYMEX) and GC(COMEX) ~30 min. bar_age_min fields were measured at BUILD time and this file is only rewritten when the market moves - compute the true age as now minus last.time_utc. A symbol or live_proxy carrying stale:true is retained data from an earlier run kept through a fetch failure. Session = latest available; on weekends that is Friday's. For a real-time price use live_proxy: fetch its quote_url for the ETF's last price and multiply by ratio.",
  "symbols": {
   "ES": {
@@ -10,12 +10,12 @@
     "price": 7372.0,
     "time_utc": "2026-12-18T21:59:00+00:00",
     "time_et": "2026-12-18 16:59 ET",
-    "bar_age_min": 536.6
+    "bar_age_min": 1347.9
    },
    "live_proxy": {
     "etf": "SPY",
     "ratio": 10.138324,
-    "etf_bar_age_min": 595.6,
+    "etf_bar_age_min": 1406.9,
     "etf_last": 727.39,
     "etf_last_et": "2026-12-18 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
@@ -26,12 +26,12 @@
     "alternates": [
      {
       "etf": "IVV",
-      "bar_age_min": 595.6,
+      "bar_age_min": 1406.9,
       "fit_err_median": 0.64
      },
      {
       "etf": "VOO",
-      "bar_age_min": 595.6,
+      "bar_age_min": 1406.9,
       "fit_err_median": 0.53
      }
     ]
@@ -561,19 +561,19 @@
    },
    "next_events": [
     {
+     "name": "Personal Income and Outlays",
+     "when_et": "2026-12-23 08:30 ET",
+     "minutes_until": 5343
+    },
+    {
      "name": "Gross Domestic Product",
      "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 6154
+     "minutes_until": 5343
     },
     {
      "name": "Personal Income and Outlays",
-     "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 6154
-    },
-    {
-     "name": "Gross Domestic Product",
      "when_et": "2027-01-28 08:30 ET",
-     "minutes_until": 57994
+     "minutes_until": 57183
     }
    ]
   },
@@ -584,12 +584,12 @@
     "price": 80.69,
     "time_utc": "2026-12-18T21:59:00+00:00",
     "time_et": "2026-12-18 16:59 ET",
-    "bar_age_min": 536.7
+    "bar_age_min": 1348.0
    },
    "live_proxy": {
     "etf": "USO",
     "ratio": 0.592284,
-    "etf_bar_age_min": 595.7,
+    "etf_bar_age_min": 1407.0,
     "etf_last": 136.62,
     "etf_last_et": "2026-12-18 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?interval=1m&range=1d",
@@ -600,7 +600,7 @@
     "alternates": [
      {
       "etf": "DBO",
-      "bar_age_min": 595.7,
+      "bar_age_min": 1407.0,
       "fit_err_median": 0.01
      }
     ],
@@ -1135,18 +1135,18 @@
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-22 16:30 ET",
-     "minutes_until": 5194,
+     "minutes_until": 4383,
      "note": "approximate; not holiday-adjusted"
     },
     {
      "name": "EIA Weekly Petroleum Status Report",
      "when_et": "2026-12-23 10:30 ET",
-     "minutes_until": 6274
+     "minutes_until": 5463
     },
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-29 16:30 ET",
-     "minutes_until": 15274,
+     "minutes_until": 14463,
      "note": "approximate; not holiday-adjusted"
     }
    ]
@@ -1158,12 +1158,12 @@
     "price": 3677.9,
     "time_utc": "2026-12-18T21:59:00+00:00",
     "time_et": "2026-12-18 16:59 ET",
-    "bar_age_min": 536.8
+    "bar_age_min": 1348.1
    },
    "live_proxy": {
     "etf": "IAU",
     "ratio": 53.48922,
-    "etf_bar_age_min": 595.8,
+    "etf_bar_age_min": 1407.1,
     "etf_last": 68.5,
     "etf_last_et": "2026-12-18 16:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/IAU?interval=1m&range=1d",
@@ -1174,12 +1174,12 @@
     "alternates": [
      {
       "etf": "GLD",
-      "bar_age_min": 595.8,
+      "bar_age_min": 1407.1,
       "fit_err_median": 0.2
      },
      {
       "etf": "GLDM",
-      "bar_age_min": 595.9,
+      "bar_age_min": 1407.1,
       "fit_err_median": 0.2
      }
     ]
@@ -1709,19 +1709,19 @@
    },
    "next_events": [
     {
+     "name": "Personal Income and Outlays",
+     "when_et": "2026-12-23 08:30 ET",
+     "minutes_until": 5343
+    },
+    {
      "name": "Gross Domestic Product",
      "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 6154
+     "minutes_until": 5343
     },
     {
      "name": "Personal Income and Outlays",
-     "when_et": "2026-12-23 08:30 ET",
-     "minutes_until": 6154
-    },
-    {
-     "name": "Gross Domestic Product",
      "when_et": "2027-01-28 08:30 ET",
-     "minutes_until": 57994
+     "minutes_until": 57183
     }
    ]
   }
