@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-19T02:21:07.439089+00:00",
+ "updated": "2026-12-19T08:17:51.100824+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9901719,
+   "ts": "2026-12-19T06:15:05+00:00",
+   "ingested": "2026-12-19T08:17:51.099960+00:00",
+   "headline": "Saudi civil defense issues warning over potential hazard in Jazan province",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901688,
+   "ts": "2026-12-19T04:54:54+00:00",
+   "ingested": "2026-12-19T08:17:51.099979+00:00",
+   "headline": "US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901646,
+   "ts": "2026-12-19T03:31:38+00:00",
+   "ingested": "2026-12-19T08:17:51.099990+00:00",
+   "headline": "FAA officials privately urge Alaska to assume some air traffic responsibilities - NYT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901645,
+   "ts": "2026-12-19T03:19:04+00:00",
+   "ingested": "2026-12-19T08:17:51.100001+00:00",
+   "headline": "Trump reaffirms willingness to hold dialogue with North Korea: S.Korea official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901644,
+   "ts": "2026-12-19T03:18:23+00:00",
+   "ingested": "2026-12-19T08:17:51.100012+00:00",
+   "headline": "Trump, South Korea president Lee agree to continue talks on addressing rising trade deficit: South Korea official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901638,
+   "ts": "2026-12-19T03:16:55+00:00",
+   "ingested": "2026-12-19T08:17:51.100022+00:00",
+   "headline": "Trump, S.Korea president Lee reaffirm commitment to shipbuilding cooperation: S.Korea official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901637,
+   "ts": "2026-12-19T03:15:32+00:00",
+   "ingested": "2026-12-19T08:17:51.100032+00:00",
+   "headline": "Korea President Lee requested progress from Trump on nuclear-powered submarines, nuclear energy: S.Korea official",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9901617,
+   "ts": "2026-12-19T02:27:30+00:00",
+   "ingested": "2026-12-19T08:17:51.100045+00:00",
+   "headline": "FAA: ground stop at California's LAX airport amid partial radar failure at SCT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9901531,
    "ts": "2026-12-19T01:46:25+00:00",
@@ -3935,70 +3999,6 @@
    "ts": "2026-12-17T14:09:24+00:00",
    "ingested": "2026-12-17T15:35:19.883486+00:00",
    "headline": "Japan Finmin Katayama: Discussed global economy, Ukraine at G7 finance meeting",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898944,
-   "ts": "2026-12-17T14:08:44+00:00",
-   "ingested": "2026-12-17T15:35:19.883496+00:00",
-   "headline": "ECB's Lagarde: Stocktaking of ops framework would be a good opportunity",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898943,
-   "ts": "2026-12-17T14:08:18+00:00",
-   "ingested": "2026-12-17T15:35:19.883504+00:00",
-   "headline": "ECB's Lagarde: Will come back to the MRR",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898942,
-   "ts": "2026-12-17T14:07:52+00:00",
-   "ingested": "2026-12-17T15:35:19.883513+00:00",
-   "headline": "Ecb's Lagarde: Should stick to a measured approach",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898941,
-   "ts": "2026-12-17T14:07:42+00:00",
-   "ingested": "2026-12-17T15:35:19.883522+00:00",
-   "headline": "ECB's President Lagarde: Shouldn't commit to any particular path",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898940,
-   "ts": "2026-12-17T14:07:23+00:00",
-   "ingested": "2026-12-17T15:35:19.883532+00:00",
-   "headline": "ECB's President Lagarde: We're really under a cloud of uncertainty",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898329,
-   "ts": "2026-12-17T08:01:51+00:00",
-   "ingested": "2026-12-17T08:55:34.391701+00:00",
-   "headline": "Currency Strength Chart: Strongest: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD- Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898328,
-   "ts": "2026-12-17T08:00:34+00:00",
-   "ingested": "2026-12-17T08:55:34.391720+00:00",
-   "headline": "Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9898312,
-   "ts": "2026-12-17T07:45:00+00:00",
-   "ingested": "2026-12-17T08:55:34.391732+00:00",
-   "headline": "French Business Climate Mfg Actual 105 (Forecast 103.5, Previous 104)",
    "channel": "rss",
    "source": "financialjuice"
   }
