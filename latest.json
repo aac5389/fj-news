@@ -1,7 +1,431 @@
 {
- "updated": "2026-12-22T11:55:28.567453+00:00",
+ "updated": "2026-12-22T18:43:19.979806+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9905035,
+   "ts": "2026-12-22T18:25:32+00:00",
+   "ingested": "2026-12-22T18:43:19.978284+00:00",
+   "headline": "CENTCOM: Commander concluded Middle East trip on Dec. 22, meeting senior civilian, military leaders in Bahrain, Kuwait, Jordan and Israel while visiting deployed US troops - Post on X",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905034,
+   "ts": "2026-12-22T18:18:40+00:00",
+   "ingested": "2026-12-22T18:43:19.978308+00:00",
+   "headline": "Mexico aims to keep Taiwan chips from inflating its US surplus.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905015,
+   "ts": "2026-12-22T18:06:39+00:00",
+   "ingested": "2026-12-22T18:43:19.978325+00:00",
+   "headline": "Nakilat: LNG carrier hit by object in Arabian Gulf on Dec. 22; vessel sustained damage, no injuries.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905011,
+   "ts": "2026-12-22T18:02:59+00:00",
+   "ingested": "2026-12-22T18:43:19.978338+00:00",
+   "headline": "US 20 Yr Note Auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905006,
+   "ts": "2026-12-22T18:02:02+00:00",
+   "ingested": "2026-12-22T18:43:19.978352+00:00",
+   "headline": "US 20-Year Bond Bid-to-Cover Actual 2.800 (Forecast -, Previous 2.630)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905005,
+   "ts": "2026-12-22T18:01:42+00:00",
+   "ingested": "2026-12-22T18:43:19.978365+00:00",
+   "headline": "US 20-Year Bond High Yield Actual 5.44% (Forecast -, Previous 5.459%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9905004,
+   "ts": "2026-12-22T18:01:19+00:00",
+   "ingested": "2026-12-22T18:43:19.978377+00:00",
+   "headline": "Treasury WI 20 Yr yield 5.439% before $13 billion auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904969,
+   "ts": "2026-12-22T17:32:05+00:00",
+   "ingested": "2026-12-22T18:43:19.978389+00:00",
+   "headline": "Trump: Very close to closing out Iran",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904952,
+   "ts": "2026-12-22T17:16:23+00:00",
+   "ingested": "2026-12-22T18:43:19.978400+00:00",
+   "headline": "Meta can't use Section 230 against ad deception suit. $META",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904946,
+   "ts": "2026-12-22T17:05:26+00:00",
+   "ingested": "2026-12-22T18:43:19.978416+00:00",
+   "headline": "S&P: business and financial fundamentals strong but potential export-control violations, ongoing investigations pose downside credit risks. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904945,
+   "ts": "2026-12-22T17:04:51+00:00",
+   "ingested": "2026-12-22T18:43:19.978428+00:00",
+   "headline": "S&P: Nvidia faces potential export-control violations. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904944,
+   "ts": "2026-12-22T17:03:59+00:00",
+   "ingested": "2026-12-22T18:43:19.978440+00:00",
+   "headline": "S&P downgrades Nvidia to 'AA-'; outlook negative",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904925,
+   "ts": "2026-12-22T16:46:13+00:00",
+   "ingested": "2026-12-22T18:43:19.978452+00:00",
+   "headline": "Senator Rochester asks FBI to seize Nvidia's Huang's devices. $NVDA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904919,
+   "ts": "2026-12-22T16:39:54+00:00",
+   "ingested": "2026-12-22T18:43:19.978464+00:00",
+   "headline": "BofA's Moynihan: Focused and aggressive on growing data center books. $BAC",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904918,
+   "ts": "2026-12-22T16:37:15+00:00",
+   "ingested": "2026-12-22T18:43:19.978476+00:00",
+   "headline": "BofA's Moynihan: Credit quality holding up despite affordability issue",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904917,
+   "ts": "2026-12-22T16:34:29+00:00",
+   "ingested": "2026-12-22T18:43:19.978488+00:00",
+   "headline": "BofA's Moynihan: Labor market in good shape despite effects of AI.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904916,
+   "ts": "2026-12-22T16:33:51+00:00",
+   "ingested": "2026-12-22T18:43:19.978504+00:00",
+   "headline": "BofA's Moynihan: Constructive growth puts economy in a good place.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904905,
+   "ts": "2026-12-22T16:32:05+00:00",
+   "ingested": "2026-12-22T18:43:19.978526+00:00",
+   "headline": "US 52-Week Bill Bid-to-Cover Actual 3.250 (Forecast -, Previous 3.040)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904904,
+   "ts": "2026-12-22T16:31:47+00:00",
+   "ingested": "2026-12-22T18:43:19.978539+00:00",
+   "headline": "US 52-Week Bill High Yield Actual 4.515% (Forecast -, Previous 4.365%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904886,
+   "ts": "2026-12-22T16:15:47+00:00",
+   "ingested": "2026-12-22T18:43:19.978551+00:00",
+   "headline": "Fed bids for 52-Week bills total $4.7 bln",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904876,
+   "ts": "2026-12-22T16:02:43+00:00",
+   "ingested": "2026-12-22T18:43:19.978567+00:00",
+   "headline": "Google: GM is building its new in-car OnStar assistant with Google Cloud and Gemini. AI assistant to debut on 2027 Cadillac Lyriq - Blog. $GOOGL $GM",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904870,
+   "ts": "2026-12-22T16:00:44+00:00",
+   "ingested": "2026-12-22T18:43:19.978580+00:00",
+   "headline": "us to sell $90 bln 4-week bills on December 24th, to settle on December 29th",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904831,
+   "ts": "2026-12-22T15:18:49+00:00",
+   "ingested": "2026-12-22T18:43:19.978591+00:00",
+   "headline": "Fear & Greed Index: 45/100 - Neutral",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904826,
+   "ts": "2026-12-22T15:17:34+00:00",
+   "ingested": "2026-12-22T18:43:19.978603+00:00",
+   "headline": "Crypto Fear & Greed Index: 12/100 - Fear",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904808,
+   "ts": "2026-12-22T15:00:20+00:00",
+   "ingested": "2026-12-22T18:43:19.978615+00:00",
+   "headline": "Richmond Fed Comp. Index Actual 4 (Forecast 4, Previous 3)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904807,
+   "ts": "2026-12-22T15:00:02+00:00",
+   "ingested": "2026-12-22T18:43:19.978628+00:00",
+   "headline": "US CB Consumer Confidence Actual 92.2 (Forecast 101.8, Previous 103.3)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904784,
+   "ts": "2026-12-22T14:32:32+00:00",
+   "ingested": "2026-12-22T18:43:19.978640+00:00",
+   "headline": "Google DeepMind: Security agent cut prompt injections by 3x. $GOOGL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904747,
+   "ts": "2026-12-22T14:15:28+00:00",
+   "ingested": "2026-12-22T18:43:19.978655+00:00",
+   "headline": "Nomura on PPI Impact on PCE - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904743,
+   "ts": "2026-12-22T14:11:58+00:00",
+   "ingested": "2026-12-22T18:43:19.978665+00:00",
+   "headline": "MUFG on Foreign Buying on JGBs - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904742,
+   "ts": "2026-12-22T14:08:26+00:00",
+   "ingested": "2026-12-22T18:43:19.978678+00:00",
+   "headline": "Sen. Reed to summon CENTCOM's Cooper to Senate hearing in January.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904741,
+   "ts": "2026-12-22T14:07:26+00:00",
+   "ingested": "2026-12-22T18:43:19.978691+00:00",
+   "headline": "METR: Not significantly more misaligned or harder to control than other public models - Website $AMZN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904740,
+   "ts": "2026-12-22T14:06:51+00:00",
+   "ingested": "2026-12-22T18:43:19.978704+00:00",
+   "headline": "METR believe its capabilities insufficient for severe loss of control risks - Website. $AMZN",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904739,
+   "ts": "2026-12-22T14:06:18+00:00",
+   "ingested": "2026-12-22T18:43:19.978717+00:00",
+   "headline": "METR: Amazon Ergo model poses loss-of-control risks no greater than most capable public frontier models - Website",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904721,
+   "ts": "2026-12-22T14:01:58+00:00",
+   "ingested": "2026-12-22T18:43:19.978731+00:00",
+   "headline": "Hegseth summoned to testify before Senate panel on Jan. 12 about the war against Iran - NYT.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904720,
+   "ts": "2026-12-22T14:01:21+00:00",
+   "ingested": "2026-12-22T18:43:19.978743+00:00",
+   "headline": "Hegseth summoned to testify before Senate panel on Jan. 12 - NYT.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904719,
+   "ts": "2026-12-22T14:00:53+00:00",
+   "ingested": "2026-12-22T18:43:19.978777+00:00",
+   "headline": "Marvell LiquidSecurity 2 hardware security module receives NIST certification for post-quantum cryptography algorithms. $MRVL",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904718,
+   "ts": "2026-12-22T14:00:29+00:00",
+   "ingested": "2026-12-22T18:43:19.978798+00:00",
+   "headline": "France keeps 2027 issuance target unchanged at record \u20ac340B net of buybacks, plans optional fourth monthly bond auction depending on demand - AFT.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904717,
+   "ts": "2026-12-22T13:59:43+00:00",
+   "ingested": "2026-12-22T18:43:19.978811+00:00",
+   "headline": "Effective Fed funds rate 4.14% Dec. 21 vs 4.14% Dec. 18",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904716,
+   "ts": "2026-12-22T13:59:18+00:00",
+   "ingested": "2026-12-22T18:43:19.978825+00:00",
+   "headline": "China is a partner of Europe, not a rival, supports EU in achieving strategic autonomy - Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904715,
+   "ts": "2026-12-22T13:58:22+00:00",
+   "ingested": "2026-12-22T18:43:19.978838+00:00",
+   "headline": "China's Foreign Minister Wang Yi holds phone talks with EU foreign policy chief - Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904714,
+   "ts": "2026-12-22T13:55:20+00:00",
+   "ingested": "2026-12-22T18:43:19.978851+00:00",
+   "headline": "US Redbook YoY Actual 11.6% (Forecast -, Previous 9.8%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904713,
+   "ts": "2026-12-22T13:52:00+00:00",
+   "ingested": "2026-12-22T18:43:19.978862+00:00",
+   "headline": "China: Accelerate development of tech innovation in market regulation.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904701,
+   "ts": "2026-12-22T13:41:31+00:00",
+   "ingested": "2026-12-22T18:43:19.978878+00:00",
+   "headline": "Adviser to Iran's Supreme Leader: 'Terrorist' attack on Iranian nationals and interests in Iraq will not go unanswered - State Media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904700,
+   "ts": "2026-12-22T13:36:35+00:00",
+   "ingested": "2026-12-22T18:43:19.978890+00:00",
+   "headline": "China Semiconductor Association urges China to review tariff on US chip products.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904679,
+   "ts": "2026-12-22T13:31:53+00:00",
+   "ingested": "2026-12-22T18:43:19.978903+00:00",
+   "headline": "Bitmine: alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904678,
+   "ts": "2026-12-22T13:31:11+00:00",
+   "ingested": "2026-12-22T18:43:19.978915+00:00",
+   "headline": "Bitmine Immersion Technologies announces formation of Post-Quantum Institutional Alliance.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904653,
+   "ts": "2026-12-22T13:15:00+00:00",
+   "ingested": "2026-12-22T18:43:19.978927+00:00",
+   "headline": "US ADP Wkly Employment Change Actual 4.75k (Forecast -, Previous 1.25k)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904652,
+   "ts": "2026-12-22T13:14:03+00:00",
+   "ingested": "2026-12-22T18:43:19.978940+00:00",
+   "headline": "MasterCard Spendingpulse: Electronics and software spending climbed 18.4% YoY.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904651,
+   "ts": "2026-12-22T13:12:22+00:00",
+   "ingested": "2026-12-22T18:43:19.978954+00:00",
+   "headline": "Mastercard SpendingPulse: US holiday retail sales rise 5.7%, fueled by strong tech spending.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904650,
+   "ts": "2026-12-22T13:06:40+00:00",
+   "ingested": "2026-12-22T18:43:19.978969+00:00",
+   "headline": "Redfin: US home prices slipped 0.1% in November, first monthly decline in more than a year",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904634,
+   "ts": "2026-12-22T12:59:56+00:00",
+   "ingested": "2026-12-22T18:43:19.978981+00:00",
+   "headline": "Secured Overnight Financing Rate 4.17% Dec. 21 vs 4.18% Dec. 18.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904633,
+   "ts": "2026-12-22T12:59:27+00:00",
+   "ingested": "2026-12-22T18:43:19.978994+00:00",
+   "headline": "Iran's IRGC claims 4 tankers caught fire in Hormuz today - IRNA.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904577,
+   "ts": "2026-12-22T12:03:05+00:00",
+   "ingested": "2026-12-22T18:43:19.979005+00:00",
+   "headline": "US agencies to prioritize AI rules enforcement, modernization.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904521,
    "ts": "2026-12-22T11:17:01+00:00",
@@ -3575,430 +3999,6 @@
    "ts": "2026-12-18T09:00:30+00:00",
    "ingested": "2026-12-18T15:23:30.984244+00:00",
    "headline": "Eurozone Current Account Actual 2.594B (Forecast -, Previous 12.500B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900392,
-   "ts": "2026-12-18T08:05:16+00:00",
-   "ingested": "2026-12-18T08:43:28.276748+00:00",
-   "headline": "MUFG to raise yen deposit rate to 0.6% from 0.5% from February 1.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900377,
-   "ts": "2026-12-18T08:00:56+00:00",
-   "ingested": "2026-12-18T08:43:28.276774+00:00",
-   "headline": "Currency Strength Chart: Strongest: AUD, JPY, CHF, CAD, NZD, USD, GBP, EUR - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900361,
-   "ts": "2026-12-18T07:45:00+00:00",
-   "ingested": "2026-12-18T08:43:28.276793+00:00",
-   "headline": "French PPI YoY Actual 7.8% (Forecast -, Previous 8.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900360,
-   "ts": "2026-12-18T07:45:00+00:00",
-   "ingested": "2026-12-18T08:43:28.276810+00:00",
-   "headline": "French PPI MoM Actual 2.6% (Forecast -, Previous 1.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900359,
-   "ts": "2026-12-18T07:38:37+00:00",
-   "ingested": "2026-12-18T08:43:28.276826+00:00",
-   "headline": "ECB's Rehn: We'll know in early 2027 if second-round effects are emerging.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900358,
-   "ts": "2026-12-18T07:37:04+00:00",
-   "ingested": "2026-12-18T08:43:28.276841+00:00",
-   "headline": "ECB's Rehn: Too much uncertainty to comment on hikes next year.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900341,
-   "ts": "2026-12-18T07:23:30+00:00",
-   "ingested": "2026-12-18T08:43:28.276861+00:00",
-   "headline": "BoJ's Governor Ueda: Underlying inflation has broadly reached 2%, but that does not mean the 2% target has been achieved in a sustainable and stable manner.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900340,
-   "ts": "2026-12-18T07:19:20+00:00",
-   "ingested": "2026-12-18T08:43:28.276875+00:00",
-   "headline": "BoJ's Governor Ueda: No comment on FX moves right after our policy change.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900332,
-   "ts": "2026-12-18T07:15:47+00:00",
-   "ingested": "2026-12-18T08:43:28.276891+00:00",
-   "headline": "ECB's Moulin: Rate of 2.75% remains 'very moderate' compared with expected 2027 inflation.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900331,
-   "ts": "2026-12-18T07:15:33+00:00",
-   "ingested": "2026-12-18T08:43:28.276905+00:00",
-   "headline": "ECB's Moulin: Rate hikes unlikely to stifle french economic growth.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900321,
-   "ts": "2026-12-18T07:07:06+00:00",
-   "ingested": "2026-12-18T08:43:28.276946+00:00",
-   "headline": "BoJ Governor Ueda: Inflation will accelerate toward next spring",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900309,
-   "ts": "2026-12-18T07:02:47+00:00",
-   "ingested": "2026-12-18T08:43:28.277041+00:00",
-   "headline": "ECB's Moulin: Policy rate still at a \"very moderate\" level",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900292,
-   "ts": "2026-12-18T07:02:02+00:00",
-   "ingested": "2026-12-18T08:43:28.277067+00:00",
-   "headline": "Bank of France cuts 2026 GDP growth forecast to 0.2% from 0.4%, cuts 2027 view to 0.5% from 0.9%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900291,
-   "ts": "2026-12-18T07:01:55+00:00",
-   "ingested": "2026-12-18T08:43:28.277102+00:00",
-   "headline": "Bank of France raises 2027 inflation forecast to 2.9% from 1.9% previously; sees 2026 inflation at 2.5%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900290,
-   "ts": "2026-12-18T07:00:26+00:00",
-   "ingested": "2026-12-18T08:43:28.277130+00:00",
-   "headline": "Norwegian Unemployment Rate NSA Actual 2% (Forecast -, Previous 2.0%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900286,
-   "ts": "2026-12-18T07:00:16+00:00",
-   "ingested": "2026-12-18T08:43:28.277146+00:00",
-   "headline": "Swedish Unemployment Rate Actual 7.9% (Forecast -, Previous 7.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900285,
-   "ts": "2026-12-18T07:00:16+00:00",
-   "ingested": "2026-12-18T08:43:28.277161+00:00",
-   "headline": "Swedish Unemployment Rate SA Actual 8.6% (Forecast 8.5%, Previous 8.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900284,
-   "ts": "2026-12-18T07:00:06+00:00",
-   "ingested": "2026-12-18T08:43:28.277175+00:00",
-   "headline": "German PPI MoM Actual 0.4% (Forecast -0.1%, Previous 1.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900283,
-   "ts": "2026-12-18T07:00:06+00:00",
-   "ingested": "2026-12-18T08:43:28.277188+00:00",
-   "headline": "German PPI YoY Actual 8.5% (Forecast 8.1%, Previous 8.1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900282,
-   "ts": "2026-12-18T07:00:03+00:00",
-   "ingested": "2026-12-18T08:43:28.277202+00:00",
-   "headline": "UK Retail Sales MoM Actual 0.3% (Forecast -0.3%, Previous 0.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900281,
-   "ts": "2026-12-18T07:00:03+00:00",
-   "ingested": "2026-12-18T08:43:28.277216+00:00",
-   "headline": "UK Core Retail Sales MoM Actual 0.1% (Forecast -0.5%, Previous 0.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900280,
-   "ts": "2026-12-18T07:00:02+00:00",
-   "ingested": "2026-12-18T08:43:28.277230+00:00",
-   "headline": "UK Retail Sales YoY Actual 2.7% (Forecast 2.4%, Previous 2.3%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900279,
-   "ts": "2026-12-18T07:00:01+00:00",
-   "ingested": "2026-12-18T08:43:28.277249+00:00",
-   "headline": "UK Core Retail Sales YoY Actual 2.9% (Forecast 2.6%, Previous 2.5%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900278,
-   "ts": "2026-12-18T07:00:00+00:00",
-   "ingested": "2026-12-18T08:43:28.277263+00:00",
-   "headline": "German GfK Consumer Sentiment Actual -31.2 (Forecast -29.8, Previous -30.2)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900277,
-   "ts": "2026-12-18T06:55:24+00:00",
-   "ingested": "2026-12-18T08:43:28.277278+00:00",
-   "headline": "BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900276,
-   "ts": "2026-12-18T06:52:46+00:00",
-   "ingested": "2026-12-18T08:43:28.277296+00:00",
-   "headline": "BoJ's Governor Ueda: Our surveys have shown that increasing number of small, medium-sized firms are feeling the impact of rising borrowing costs.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900275,
-   "ts": "2026-12-18T06:47:47+00:00",
-   "ingested": "2026-12-18T08:43:28.277312+00:00",
-   "headline": "BoJ's Governor Ueda: More difficult from now will be to anchor underlying inflation at 2%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900263,
-   "ts": "2026-12-18T06:44:08+00:00",
-   "ingested": "2026-12-18T08:43:28.277325+00:00",
-   "headline": "BoJ's Governor Ueda: Will examine upside price risks toward January meeting.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900262,
-   "ts": "2026-12-18T06:41:17+00:00",
-   "ingested": "2026-12-18T08:43:28.277340+00:00",
-   "headline": "CitiGroup sets 12-month bitcoin target at $72,597.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900261,
-   "ts": "2026-12-18T06:40:08+00:00",
-   "ingested": "2026-12-18T08:43:28.277354+00:00",
-   "headline": "BoJ's Governor Ueda: No specific pace of rate hike in mind.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900260,
-   "ts": "2026-12-18T06:38:55+00:00",
-   "ingested": "2026-12-18T08:43:28.277368+00:00",
-   "headline": "BoJ's Governor Ueda: Need to be mindful of various upside price risks.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900259,
-   "ts": "2026-12-18T06:36:24+00:00",
-   "ingested": "2026-12-18T08:43:28.277386+00:00",
-   "headline": "BoJ's Governor Ueda: BoJ will consider adjustment timing, pace while looking at likelihood of achieving economic, price outlook baseline scenario as well as risks to those outlook.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900258,
-   "ts": "2026-12-18T06:35:11+00:00",
-   "ingested": "2026-12-18T08:43:28.277400+00:00",
-   "headline": "BoJ's Governor Ueda: Japan's financial conditions have been accommodative.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900257,
-   "ts": "2026-12-18T06:34:23+00:00",
-   "ingested": "2026-12-18T08:43:28.277417+00:00",
-   "headline": "BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900256,
-   "ts": "2026-12-18T06:33:57+00:00",
-   "ingested": "2026-12-18T08:43:28.277430+00:00",
-   "headline": "BoJ's Governor Ueda: Underlying inflation is consistent with price goal.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900211,
-   "ts": "2026-12-18T06:01:04+00:00",
-   "ingested": "2026-12-18T08:43:28.277444+00:00",
-   "headline": "Russian Defence Ministry: vessel with military cargo struck in Black Sea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900193,
-   "ts": "2026-12-18T05:44:35+00:00",
-   "ingested": "2026-12-18T08:43:28.277458+00:00",
-   "headline": "Dollar/yen extends losses, last down 0.43% at 160.820",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900192,
-   "ts": "2026-12-18T05:37:26+00:00",
-   "ingested": "2026-12-18T08:43:28.277472+00:00",
-   "headline": "Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900135,
-   "ts": "2026-12-18T05:01:04+00:00",
-   "ingested": "2026-12-18T08:43:28.277486+00:00",
-   "headline": "Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900079,
-   "ts": "2026-12-18T03:39:25+00:00",
-   "ingested": "2026-12-18T08:43:28.277499+00:00",
-   "headline": "China finance ministry offers 3-year bonds at 1.0289% yield: traders",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900056,
-   "ts": "2026-12-18T03:14:32+00:00",
-   "ingested": "2026-12-18T08:43:28.277513+00:00",
-   "headline": "US Southcom: confirmed intelligence reveals vessel's active role in drug trafficking",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900055,
-   "ts": "2026-12-18T03:14:09+00:00",
-   "ingested": "2026-12-18T08:43:28.277526+00:00",
-   "headline": "US Southcom: operation kills three narco-terrorists",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900054,
-   "ts": "2026-12-18T03:13:37+00:00",
-   "ingested": "2026-12-18T08:43:28.277541+00:00",
-   "headline": "US Southcom: joint task force western hemisphere carried out lethal strike on fast vessel along narco-trafficking routes in Caribbean",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900053,
-   "ts": "2026-12-18T03:05:00+00:00",
-   "ingested": "2026-12-18T08:43:28.277555+00:00",
-   "headline": "BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900052,
-   "ts": "2026-12-18T03:02:40+00:00",
-   "ingested": "2026-12-18T08:43:28.277607+00:00",
-   "headline": "BoJ: CPI rising to about 2.5% recently on import price increase and other factors",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900042,
-   "ts": "2026-12-18T03:01:43+00:00",
-   "ingested": "2026-12-18T08:43:28.277622+00:00",
-   "headline": "BOJ says inflation expectations have stayed near 2%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900040,
-   "ts": "2026-12-18T02:58:50+00:00",
-   "ingested": "2026-12-18T08:43:28.277636+00:00",
-   "headline": "BOJ: yen depreciation likely to boost prices, mainly of durable goods",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900039,
-   "ts": "2026-12-18T02:56:49+00:00",
-   "ingested": "2026-12-18T08:43:28.277650+00:00",
-   "headline": "oj: underlying inflation expected to hold at about 2% level",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900038,
-   "ts": "2026-12-18T02:56:22+00:00",
-   "ingested": "2026-12-18T08:43:28.277663+00:00",
-   "headline": "Dollar/yen holds steady after Bank of Japan decision, last at 161.30",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900037,
-   "ts": "2026-12-18T02:56:03+00:00",
-   "ingested": "2026-12-18T08:43:28.277683+00:00",
-   "headline": "Boj\u2019s Sato: Best to carefully examine cumulative effects of past adjustments on financial conditions, maintain current monetary policy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900036,
-   "ts": "2026-12-18T02:55:36+00:00",
-   "ingested": "2026-12-18T08:43:28.277696+00:00",
-   "headline": "BOJ: risk underlying inflation could exceed 2% from multiple price pressures",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900035,
-   "ts": "2026-12-18T02:55:25+00:00",
-   "ingested": "2026-12-18T08:43:28.277711+00:00",
-   "headline": "BOJ: companies' conduct increasingly favors boosting wages and prices, with multiple factors potentially pushing prices higher",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900034,
-   "ts": "2026-12-18T02:55:23+00:00",
-   "ingested": "2026-12-18T08:43:28.277726+00:00",
-   "headline": "BOJ's Sato considered both upside and downside uncertainties in economic activity, prices increased recently",
    "channel": "rss",
    "source": "financialjuice"
   }
