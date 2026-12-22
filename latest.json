@@ -1,7 +1,327 @@
 {
- "updated": "2026-12-22T04:22:25.830351+00:00",
+ "updated": "2026-12-22T11:55:28.567453+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9904521,
+   "ts": "2026-12-22T11:17:01+00:00",
+   "ingested": "2026-12-22T11:55:28.566801+00:00",
+   "headline": "EU Spokesperson: The EU is ready to take necessary steps to protect its interest in light of us match act.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904448,
+   "ts": "2026-12-22T09:32:40+00:00",
+   "ingested": "2026-12-22T11:55:28.566815+00:00",
+   "headline": "Goldman Sachs: EUR/USD - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904443,
+   "ts": "2026-12-22T09:31:37+00:00",
+   "ingested": "2026-12-22T11:55:28.566825+00:00",
+   "headline": "Credit \u00c1gricole: The GBP - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904421,
+   "ts": "2026-12-22T09:10:47+00:00",
+   "ingested": "2026-12-22T11:55:28.566833+00:00",
+   "headline": "Italian PPI YoY Actual 15.2% (Forecast -, Previous 16.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904420,
+   "ts": "2026-12-22T09:10:44+00:00",
+   "ingested": "2026-12-22T11:55:28.566841+00:00",
+   "headline": "Italian PPI MoM Actual 0.3% (Forecast -, Previous 1.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904419,
+   "ts": "2026-12-22T09:02:27+00:00",
+   "ingested": "2026-12-22T11:55:28.566849+00:00",
+   "headline": "UKMTO gets report of incident 7nm southeast of Khor Fakkan, UAE.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904382,
+   "ts": "2026-12-22T08:33:49+00:00",
+   "ingested": "2026-12-22T11:55:28.566855+00:00",
+   "headline": "ECB's Kazaks: Another hike needed as things stand, but price path key.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904350,
+   "ts": "2026-12-22T08:14:34+00:00",
+   "ingested": "2026-12-22T11:55:28.566865+00:00",
+   "headline": "Iraqi Security Media Cell: Oil tanker attacked by unknown projectile in Basra port - State News Agency",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904332,
+   "ts": "2026-12-22T08:00:52+00:00",
+   "ingested": "2026-12-22T11:55:28.566873+00:00",
+   "headline": "Currency Strength Chart: Strongest: JPY, USD, AUD, CAD, CHF, EUR, NZD, GBP - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904329,
+   "ts": "2026-12-22T07:55:54+00:00",
+   "ingested": "2026-12-22T11:55:28.566880+00:00",
+   "headline": "UKMTO gets report of incident near Saudi's Jazan on December 20",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904313,
+   "ts": "2026-12-22T07:33:47+00:00",
+   "ingested": "2026-12-22T11:55:28.566886+00:00",
+   "headline": "South Korea sees limited impact from new US chip laws.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904296,
+   "ts": "2026-12-22T07:20:20+00:00",
+   "ingested": "2026-12-22T11:55:28.566893+00:00",
+   "headline": "Israel Army Chief: War isn't over, much remains to be done.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904290,
+   "ts": "2026-12-22T07:04:48+00:00",
+   "ingested": "2026-12-22T11:55:28.566901+00:00",
+   "headline": "ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes to ASML's operations",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904275,
+   "ts": "2026-12-22T07:00:20+00:00",
+   "ingested": "2026-12-22T11:55:28.566907+00:00",
+   "headline": "UK PSNB ex Banks Actual 8.675B (Forecast -, Previous 17.036B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904274,
+   "ts": "2026-12-22T07:00:01+00:00",
+   "ingested": "2026-12-22T11:55:28.566914+00:00",
+   "headline": "UK GDP YoY Actual 1.8% (Forecast 1.9%, Previous 1.9%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904273,
+   "ts": "2026-12-22T07:00:01+00:00",
+   "ingested": "2026-12-22T11:55:28.566921+00:00",
+   "headline": "UK GDP QoQ Actual 0.6% (Forecast 0.7%, Previous 0.7%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904272,
+   "ts": "2026-12-22T07:00:01+00:00",
+   "ingested": "2026-12-22T11:55:28.566928+00:00",
+   "headline": "UK Business Investment QoQ Actual 2.41% (Forecast 0.4%, Previous 0.4%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904271,
+   "ts": "2026-12-22T07:00:00+00:00",
+   "ingested": "2026-12-22T11:55:28.566935+00:00",
+   "headline": "UK Current Account Actual -14.013B (Forecast -18.5B, Previous -19.932B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904270,
+   "ts": "2026-12-22T06:56:15+00:00",
+   "ingested": "2026-12-22T11:55:28.566941+00:00",
+   "headline": "Bytedance, Alibaba, Tencent committed to buy Intel chips.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904269,
+   "ts": "2026-12-22T06:48:30+00:00",
+   "ingested": "2026-12-22T11:55:28.566949+00:00",
+   "headline": "Iran's Security Chief Rezaei on X: Iran's enemies have resorted to hasty assassinations, a painful revenge awaits them.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904242,
+   "ts": "2026-12-22T06:31:09+00:00",
+   "ingested": "2026-12-22T11:55:28.566971+00:00",
+   "headline": "Intel plans Q2 2027 mass production of Crescent Island AI chip, wins China commitments for over 2 million chips, can supply 500,000+ annually - Sources",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904206,
+   "ts": "2026-12-22T06:00:23+00:00",
+   "ingested": "2026-12-22T11:55:28.566993+00:00",
+   "headline": "Finnish November adjusted unemployment rate 10.6%: Statistics Finland",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904205,
+   "ts": "2026-12-22T05:49:21+00:00",
+   "ingested": "2026-12-22T11:55:28.567000+00:00",
+   "headline": "China's Xi presides over Politburo Standing Committee meeting on earthquake aid - Xinhua",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904173,
+   "ts": "2026-12-22T05:24:08+00:00",
+   "ingested": "2026-12-22T11:55:28.567009+00:00",
+   "headline": "China commerce ministry: U.S. export restrictions to prompt firm defense of national sovereignty, security, development interests and rights of Chinese companies",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904172,
+   "ts": "2026-12-22T05:23:56+00:00",
+   "ingested": "2026-12-22T11:55:28.567017+00:00",
+   "headline": "China commerce ministry: U.S. aims for short-term tech dominance by restricting AI collaboration",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904171,
+   "ts": "2026-12-22T05:23:44+00:00",
+   "ingested": "2026-12-22T11:55:28.567026+00:00",
+   "headline": "China commerce ministry: U.S. export restrictions will disrupt stable operation of global semiconductor and AI industries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904170,
+   "ts": "2026-12-22T05:23:34+00:00",
+   "ingested": "2026-12-22T11:55:28.567033+00:00",
+   "headline": "China commerce ministry: U.S. export control act severely disrupts global trade order",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904169,
+   "ts": "2026-12-22T05:23:11+00:00",
+   "ingested": "2026-12-22T11:55:28.567040+00:00",
+   "headline": "China commerce ministry: Beijing will firmly respond with countermeasures if U.S. maintains export curbs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904168,
+   "ts": "2026-12-22T05:23:11+00:00",
+   "ingested": "2026-12-22T11:55:28.567050+00:00",
+   "headline": "China\u2019s commerce ministry on US export control act: if US persists, China will firmly adopt countermeasures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904167,
+   "ts": "2026-12-22T05:22:59+00:00",
+   "ingested": "2026-12-22T11:55:28.567057+00:00",
+   "headline": "China commerce ministry: strongly urges U.S. to immediately halt improper export control measures",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904166,
+   "ts": "2026-12-22T05:22:49+00:00",
+   "ingested": "2026-12-22T11:55:28.567065+00:00",
+   "headline": "China's commerce ministry on US export controls: urges US to immediately end 'wrong practices' and cooperate with China to implement leaders' consensus",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904147,
+   "ts": "2026-12-22T05:14:04+00:00",
+   "ingested": "2026-12-22T11:55:28.567072+00:00",
+   "headline": "China summons chipmakers over risks from new US export curbs: FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904125,
+   "ts": "2026-12-22T05:02:05+00:00",
+   "ingested": "2026-12-22T11:55:28.567080+00:00",
+   "headline": "Anthropic: systems to self-build and upgrade without human input in next six months - FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904124,
+   "ts": "2026-12-22T05:01:32+00:00",
+   "ingested": "2026-12-22T11:55:28.567087+00:00",
+   "headline": "Anthropic anticipates self-improving AI by next summer: FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904123,
+   "ts": "2026-12-22T05:00:03+00:00",
+   "ingested": "2026-12-22T11:55:28.567094+00:00",
+   "headline": "November electrified vehicle market share reaches 77% of new registrations in EU, Britain, EFTA: ACEA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904122,
+   "ts": "2026-12-22T05:00:02+00:00",
+   "ingested": "2026-12-22T11:55:28.567102+00:00",
+   "headline": "Passenger car registrations in EU, Britain and EFTA rise 7.3% yoy in November, up 6.1% ytd: ACEA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904121,
+   "ts": "2026-12-22T04:56:00+00:00",
+   "ingested": "2026-12-22T11:55:28.567110+00:00",
+   "headline": "US Southcom: conducting series of maritime and amphibious exercises in Caribbean, including near US Naval Station Guantanamo Bay, Cuba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904120,
+   "ts": "2026-12-22T04:51:46+00:00",
+   "ingested": "2026-12-22T11:55:28.567117+00:00",
+   "headline": "Russian military hits two cargo vessels in Ukraine's port of Chornomorsk: Russian newswires quote defense ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904119,
+   "ts": "2026-12-22T04:50:48+00:00",
+   "ingested": "2026-12-22T11:55:28.567124+00:00",
+   "headline": "Russian military strikes bridge in Ukraine's Zaporizhzhia: Russian newswires cite defense ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9904118,
+   "ts": "2026-12-22T04:49:16+00:00",
+   "ingested": "2026-12-22T11:55:28.567131+00:00",
+   "headline": "Russian military strikes cargo ship carrying military supplies in Black Sea: Russian newswires cite defence ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9904102,
    "ts": "2026-12-22T04:19:25+00:00",
@@ -3679,326 +3999,6 @@
    "ts": "2026-12-18T02:55:23+00:00",
    "ingested": "2026-12-18T08:43:28.277726+00:00",
    "headline": "BOJ's Sato considered both upside and downside uncertainties in economic activity, prices increased recently",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900033,
-   "ts": "2026-12-18T02:55:10+00:00",
-   "ingested": "2026-12-18T08:43:28.277741+00:00",
-   "headline": "BOJ: must stay alert to risks like Middle East conflict, AI progress, FX swings and effects on Japan's economy, prices",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900032,
-   "ts": "2026-12-18T02:54:53+00:00",
-   "ingested": "2026-12-18T08:43:28.277755+00:00",
-   "headline": "BOJ's Asada considered desirable to maintain guidance for money market operations",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900031,
-   "ts": "2026-12-18T02:54:34+00:00",
-   "ingested": "2026-12-18T08:43:28.277771+00:00",
-   "headline": "BOJ: risk of medium- to long-term inflation expectations rising and core CPI inflation exceeding 2% price stability target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900030,
-   "ts": "2026-12-18T02:54:34+00:00",
-   "ingested": "2026-12-18T08:43:28.277785+00:00",
-   "headline": "BoJ: expect to continue hiking interest rates amid economic conditions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900029,
-   "ts": "2026-12-18T02:54:20+00:00",
-   "ingested": "2026-12-18T08:43:28.277803+00:00",
-   "headline": "BOJ\u2019s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900028,
-   "ts": "2026-12-18T02:54:13+00:00",
-   "ingested": "2026-12-18T08:43:28.277818+00:00",
-   "headline": "BOJ: will conduct monetary policy as appropriate to sustainably and stably achieve price target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900027,
-   "ts": "2026-12-18T02:54:09+00:00",
-   "ingested": "2026-12-18T08:43:28.277832+00:00",
-   "headline": "oj: stabilising core inflation near 2% is crucial to avoid risk of inflation overshoot",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900026,
-   "ts": "2026-12-18T02:53:53+00:00",
-   "ingested": "2026-12-18T08:43:28.277846+00:00",
-   "headline": "BOJ: will consider timing, pace of policy changes in assessing likelihood of baseline scenario and risks to outlook",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900025,
-   "ts": "2026-12-18T02:53:43+00:00",
-   "ingested": "2026-12-18T08:43:28.277860+00:00",
-   "headline": "BOJ: accommodative financial conditions likely to persist after policy rate shift",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900023,
-   "ts": "2026-12-18T02:53:31+00:00",
-   "ingested": "2026-12-18T08:43:28.277874+00:00",
-   "headline": "BoJ: companies' funding demand rises, financial institutions maintain proactive lending stance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900022,
-   "ts": "2026-12-18T02:53:27+00:00",
-   "ingested": "2026-12-18T08:43:28.277886+00:00",
-   "headline": "Boj: Japan's economy likely to keep moderate growth",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900021,
-   "ts": "2026-12-18T02:53:25+00:00",
-   "ingested": "2026-12-18T08:43:28.277899+00:00",
-   "headline": "BOJ: real interest rates stay low, mostly in short-term range",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900020,
-   "ts": "2026-12-18T02:53:23+00:00",
-   "ingested": "2026-12-18T08:43:28.277911+00:00",
-   "headline": "BOJ board members Asada, Sato opposed decision on rates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900019,
-   "ts": "2026-12-18T02:53:23+00:00",
-   "ingested": "2026-12-18T08:43:28.277925+00:00",
-   "headline": "South Korea government approves $7.6 billion transfer to US for Texas power plant investment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900018,
-   "ts": "2026-12-18T02:53:21+00:00",
-   "ingested": "2026-12-18T08:43:28.277939+00:00",
-   "headline": "BOJ: plans to continue hiking interest rates amid economic, price, financial changes",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900017,
-   "ts": "2026-12-18T02:53:19+00:00",
-   "ingested": "2026-12-18T08:43:28.277951+00:00",
-   "headline": "boj: japan's economy improving moderately despite some vulnerabilities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900016,
-   "ts": "2026-12-18T02:53:18+00:00",
-   "ingested": "2026-12-18T08:43:28.277963+00:00",
-   "headline": "BoJ: financial conditions remain accommodative",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900015,
-   "ts": "2026-12-18T02:53:12+00:00",
-   "ingested": "2026-12-18T08:43:28.277975+00:00",
-   "headline": "BOJ sets rate policy with 7-2 split vote",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900014,
-   "ts": "2026-12-18T02:53:12+00:00",
-   "ingested": "2026-12-18T08:43:28.277988+00:00",
-   "headline": "BoJ lifts short-term interest rate target to 1.5%, highest since 1995",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900013,
-   "ts": "2026-12-18T02:53:12+00:00",
-   "ingested": "2026-12-18T08:43:28.278000+00:00",
-   "headline": "Dollar/yen last slips 0.32% to 161",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900012,
-   "ts": "2026-12-18T02:53:08+00:00",
-   "ingested": "2026-12-18T08:43:28.278015+00:00",
-   "headline": "BoJ lifts short-term interest rate target, first time delivering three hikes in a year since 1989",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900011,
-   "ts": "2026-12-18T02:53:06+00:00",
-   "ingested": "2026-12-18T08:43:28.278029+00:00",
-   "headline": "BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9900024,
-   "ts": "2026-12-18T02:53:06+00:00",
-   "ingested": "2026-12-18T08:43:28.278042+00:00",
-   "headline": "BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899991,
-   "ts": "2026-12-18T02:21:26+00:00",
-   "ingested": "2026-12-18T02:34:36.683062+00:00",
-   "headline": "Dollar/yen extends losses, last down 0.25% at 161.110",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899990,
-   "ts": "2026-12-18T02:04:38+00:00",
-   "ingested": "2026-12-18T02:34:36.683078+00:00",
-   "headline": "South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899863,
-   "ts": "2026-12-18T01:21:27+00:00",
-   "ingested": "2026-12-18T02:34:36.683088+00:00",
-   "headline": "China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899850,
-   "ts": "2026-12-18T01:15:56+00:00",
-   "ingested": "2026-12-18T02:34:36.683099+00:00",
-   "headline": "China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899845,
-   "ts": "2026-12-18T01:14:02+00:00",
-   "ingested": "2026-12-18T02:34:36.683108+00:00",
-   "headline": "China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899834,
-   "ts": "2026-12-18T01:00:48+00:00",
-   "ingested": "2026-12-18T02:34:36.683116+00:00",
-   "headline": "Taiwan overnight interbank rate starts at 0.930% (previous session open 0.805%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899808,
-   "ts": "2026-12-18T00:14:35+00:00",
-   "ingested": "2026-12-18T02:34:36.683125+00:00",
-   "headline": "China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899807,
-   "ts": "2026-12-18T00:12:30+00:00",
-   "ingested": "2026-12-18T02:34:36.683133+00:00",
-   "headline": "IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899806,
-   "ts": "2026-12-18T00:11:34+00:00",
-   "ingested": "2026-12-18T02:34:36.683141+00:00",
-   "headline": "IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899794,
-   "ts": "2026-12-18T00:01:02+00:00",
-   "ingested": "2026-12-18T02:34:36.683149+00:00",
-   "headline": "UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899793,
-   "ts": "2026-12-18T00:01:02+00:00",
-   "ingested": "2026-12-18T02:34:36.683157+00:00",
-   "headline": "UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899792,
-   "ts": "2026-12-18T00:01:02+00:00",
-   "ingested": "2026-12-18T02:34:36.683164+00:00",
-   "headline": "UK vehicle output dropped 16.1% YoY to 55,369 units in November: SMMT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899791,
-   "ts": "2026-12-18T00:01:02+00:00",
-   "ingested": "2026-12-18T02:34:36.683171+00:00",
-   "headline": "UK GfK major purchases index drops 2 points to -19",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899790,
-   "ts": "2026-12-18T00:01:02+00:00",
-   "ingested": "2026-12-18T02:34:36.683179+00:00",
-   "headline": "UK's Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899778,
-   "ts": "2026-12-18T00:00:04+00:00",
-   "ingested": "2026-12-18T02:34:36.683186+00:00",
-   "headline": "New Zealand business confidence at 54.3% in December vs 57% in previous survey: ANZ Bank survey",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899777,
-   "ts": "2026-12-18T00:00:03+00:00",
-   "ingested": "2026-12-18T02:34:36.683194+00:00",
-   "headline": "New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9899776,
-   "ts": "2026-12-18T00:00:03+00:00",
-   "ingested": "2026-12-18T02:34:36.683201+00:00",
-   "headline": "Japan Nov Nationwide core CPI rises 2.6% year/year, government source says",
    "channel": "rss",
    "source": "financialjuice"
   }
