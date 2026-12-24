@@ -1,7 +1,327 @@
 {
- "updated": "2026-12-24T02:42:28.679612+00:00",
+ "updated": "2026-12-24T09:28:22.191354+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9907241,
+   "ts": "2026-12-24T09:16:34+00:00",
+   "ingested": "2026-12-24T09:28:22.190144+00:00",
+   "headline": "ECB's Stournaras: ECB likely to pause rate hikes at its next meeting.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907240,
+   "ts": "2026-12-24T09:16:24+00:00",
+   "ingested": "2026-12-24T09:28:22.190171+00:00",
+   "headline": "ECB's Stournaras: No need for more forceful response from ECB to the ongoing rise in inflation.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907239,
+   "ts": "2026-12-24T09:16:13+00:00",
+   "ingested": "2026-12-24T09:28:22.190189+00:00",
+   "headline": "ECB's Stournaras: Smooth adjustment needed to avoid hurting the real economy.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907189,
+   "ts": "2026-12-24T08:02:29+00:00",
+   "ingested": "2026-12-24T09:28:22.190206+00:00",
+   "headline": "Currency Strength Chart: Strongest: AUD, NZD, GBP, CHF, EUR, CAD, USD, JPY - Weakest",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907183,
+   "ts": "2026-12-24T08:01:09+00:00",
+   "ingested": "2026-12-24T09:28:22.190223+00:00",
+   "headline": "South Korea to issue 15.5t won of treasury bonds in January.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907182,
+   "ts": "2026-12-24T07:59:16+00:00",
+   "ingested": "2026-12-24T09:28:22.190237+00:00",
+   "headline": "UKMTO gets report of incident in vicinity of Shinas, Oman.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907167,
+   "ts": "2026-12-24T07:08:45+00:00",
+   "ingested": "2026-12-24T09:28:22.190253+00:00",
+   "headline": "China Foreign Ministry, on US trade truce extension, chips legislation: Hope US, China will meet each other halfway.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907119,
+   "ts": "2026-12-24T06:14:06+00:00",
+   "ingested": "2026-12-24T09:28:22.190339+00:00",
+   "headline": "Japanese Chain Store Sales YoY Actual -0% (Forecast -, Previous 1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907118,
+   "ts": "2026-12-24T06:14:06+00:00",
+   "ingested": "2026-12-24T09:28:22.190356+00:00",
+   "headline": "Japanese Leading Indicator Change Rev. Actual 0.2 (Forecast -, Previous 0.4)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907104,
+   "ts": "2026-12-24T05:41:16+00:00",
+   "ingested": "2026-12-24T09:28:22.190370+00:00",
+   "headline": "Saudi October imports decline 4.8%: government data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907103,
+   "ts": "2026-12-24T05:40:57+00:00",
+   "ingested": "2026-12-24T09:28:22.190384+00:00",
+   "headline": "Saudi Oct non-oil exports, including re-exports, decline 12.0%: govt data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907102,
+   "ts": "2026-12-24T05:40:46+00:00",
+   "ingested": "2026-12-24T09:28:22.190403+00:00",
+   "headline": "Saudi oct merchandise exports rise 28.9%: govt data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907101,
+   "ts": "2026-12-24T05:40:34+00:00",
+   "ingested": "2026-12-24T09:28:22.190416+00:00",
+   "headline": "Saudi oil exports in October rose 48.9%: government data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907100,
+   "ts": "2026-12-24T05:33:04+00:00",
+   "ingested": "2026-12-24T09:28:22.190431+00:00",
+   "headline": "Japan PM Takaichi: tax receipts for fy2027 projected at 99.8 trillion yen",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907093,
+   "ts": "2026-12-24T05:31:48+00:00",
+   "ingested": "2026-12-24T09:28:22.190443+00:00",
+   "headline": "Dutch final Q3 GDP rises 2.2% y/y NSA: CBS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907089,
+   "ts": "2026-12-24T05:30:04+00:00",
+   "ingested": "2026-12-24T09:28:22.190456+00:00",
+   "headline": "Dutch final Q3 GDP rises 0.7% q/q SA: CBS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907088,
+   "ts": "2026-12-24T05:30:03+00:00",
+   "ingested": "2026-12-24T09:28:22.190470+00:00",
+   "headline": "Dutch GDP QoQ Final SA Actual 0.7% (Forecast 0.6%, Previous 0.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907087,
+   "ts": "2026-12-24T05:30:02+00:00",
+   "ingested": "2026-12-24T09:28:22.190482+00:00",
+   "headline": "Dutch GDP YoY Final NSA Actual 2.2% (Forecast 2.1%, Previous 2.1%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907086,
+   "ts": "2026-12-24T05:30:00+00:00",
+   "ingested": "2026-12-24T09:28:22.190495+00:00",
+   "headline": "Dutch Manufacturing Confidence Actual 2.9 (Forecast -, Previous 3.4)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907080,
+   "ts": "2026-12-24T05:06:56+00:00",
+   "ingested": "2026-12-24T09:28:22.190509+00:00",
+   "headline": "S.Korea President Lee: autonomy of public institution's work not defined by location",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907056,
+   "ts": "2026-12-24T05:02:02+00:00",
+   "ingested": "2026-12-24T09:28:22.190522+00:00",
+   "headline": "US eyes $45 billion gain from EU ban on Russian LNG: FT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907048,
+   "ts": "2026-12-24T04:32:39+00:00",
+   "ingested": "2026-12-24T09:28:22.190535+00:00",
+   "headline": "China extends trade truce with US until July 10: China commerce ministry",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907047,
+   "ts": "2026-12-24T04:32:32+00:00",
+   "ingested": "2026-12-24T09:28:22.190549+00:00",
+   "headline": "China commerce ministry: China, US prolong trade deal by six months to July 10",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907041,
+   "ts": "2026-12-24T04:23:51+00:00",
+   "ingested": "2026-12-24T09:28:22.190563+00:00",
+   "headline": "China's housing ministry: to boost sale of finished homes - state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907040,
+   "ts": "2026-12-24T04:22:47+00:00",
+   "ingested": "2026-12-24T09:28:22.190579+00:00",
+   "headline": "China's housing ministry: to boost affordable housing supply via property acquisitions, renovations, redevelopment and new construction -state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907039,
+   "ts": "2026-12-24T04:21:59+00:00",
+   "ingested": "2026-12-24T09:28:22.190595+00:00",
+   "headline": "China's housing ministry: introduce system connecting land supply with real estate stock - state media",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907020,
+   "ts": "2026-12-24T04:00:57+00:00",
+   "ingested": "2026-12-24T09:28:22.190612+00:00",
+   "headline": "BoJ Governor Ueda: Must examine how AI, amid shifts in economic and social environment, impacts natural interest rate, core inflation, and key monetary policy factors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907018,
+   "ts": "2026-12-24T03:58:08+00:00",
+   "ingested": "2026-12-24T09:28:22.190627+00:00",
+   "headline": "boj sees developments around al as key factor in timing and pace of monetary adjustment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907017,
+   "ts": "2026-12-24T03:52:24+00:00",
+   "ingested": "2026-12-24T09:28:22.190640+00:00",
+   "headline": "BoJ Governor Ueda: AI could significantly affect labor market",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907016,
+   "ts": "2026-12-24T03:51:23+00:00",
+   "ingested": "2026-12-24T09:28:22.190658+00:00",
+   "headline": "BoJ Governor Ueda: all developments crucial in assessing speed and timing of future rate increases",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907015,
+   "ts": "2026-12-24T03:50:57+00:00",
+   "ingested": "2026-12-24T09:28:22.190672+00:00",
+   "headline": "BoJ Governor Ueda: rising global AI demand to push up Japan's durable goods prices in short term",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907014,
+   "ts": "2026-12-24T03:50:37+00:00",
+   "ingested": "2026-12-24T09:28:22.190689+00:00",
+   "headline": "BoJ Governor Ueda: bank sees crucial to carefully evaluate how major shifts in economic and social environment affect key economic variables for monetary policy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907013,
+   "ts": "2026-12-24T03:50:08+00:00",
+   "ingested": "2026-12-24T09:28:22.190702+00:00",
+   "headline": "BoJ governor Ueda: rising global AI demand boosts Japan exports and business investment",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907012,
+   "ts": "2026-12-24T03:49:47+00:00",
+   "ingested": "2026-12-24T09:28:22.190717+00:00",
+   "headline": "BoJ governor Ueda: global al demand lifts chip and goods prices, weak yen drives up business-to-business costs",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907011,
+   "ts": "2026-12-24T03:49:33+00:00",
+   "ingested": "2026-12-24T09:28:22.190749+00:00",
+   "headline": "BoJ Governor Ueda: close public-private cooperation essential to address AI challenges and maximize economic gains",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907010,
+   "ts": "2026-12-24T03:49:21+00:00",
+   "ingested": "2026-12-24T09:28:22.190769+00:00",
+   "headline": "BoJ's Governor Ueda: if al adoption boosts productivity medium to long term, it could raise supply capacity, potential growth rate and exert downward pressure on inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907009,
+   "ts": "2026-12-24T03:47:59+00:00",
+   "ingested": "2026-12-24T09:28:22.190784+00:00",
+   "headline": "BoJ governor Ueda: Bank will implement monetary policy suitably while assessing AI's impact on wider economy",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907006,
+   "ts": "2026-12-24T03:47:14+00:00",
+   "ingested": "2026-12-24T09:28:22.190798+00:00",
+   "headline": "BoJ Governor Ueda: business confidence rises among smaller regional companies on strong demand for AI-related products",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907005,
+   "ts": "2026-12-24T03:45:25+00:00",
+   "ingested": "2026-12-24T09:28:22.190815+00:00",
+   "headline": "BoJ governor Ueda: strong global AI demand boosting Japan\u2019s exports, corporate profits",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9907000,
+   "ts": "2026-12-24T03:43:43+00:00",
+   "ingested": "2026-12-24T09:28:22.190828+00:00",
+   "headline": "BoJ governor Ueda: Japan's economy has rebounded moderately",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9906960,
    "ts": "2026-12-24T02:13:46+00:00",
@@ -3679,326 +3999,6 @@
    "ts": "2026-12-21T09:56:41+00:00",
    "ingested": "2026-12-21T17:30:43.812692+00:00",
    "headline": "rench European Affairs Minister Haddad: France aims to reach EU budget agreement in January",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902561,
-   "ts": "2026-12-21T09:05:34+00:00",
-   "ingested": "2026-12-21T17:30:43.812704+00:00",
-   "headline": "Samsung to invest at least 20T won in HBM4E DRAM lines - Daily",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902906,
-   "ts": "2026-12-21T08:35:40+00:00",
-   "ingested": "2026-12-21T17:30:43.812716+00:00",
-   "headline": "Malaysia tells data centers to screen clients for US compliance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902892,
-   "ts": "2026-12-21T08:31:04+00:00",
-   "ingested": "2026-12-21T17:30:43.812729+00:00",
-   "headline": "Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902865,
-   "ts": "2026-12-21T08:01:01+00:00",
-   "ingested": "2026-12-21T17:30:43.812743+00:00",
-   "headline": "Currency Strength Chart: Strongest: AUD, NZD, EUR, CHF, CAD, JPY, USD, GBP - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902768,
-   "ts": "2026-12-21T06:11:18+00:00",
-   "ingested": "2026-12-21T07:51:16.294150+00:00",
-   "headline": "Dutch Consumer Confidence Adjusted Actual -31 (Forecast -, Previous -32)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902728,
-   "ts": "2026-12-21T05:30:03+00:00",
-   "ingested": "2026-12-21T07:51:16.294167+00:00",
-   "headline": "Dutch December consumer confidence drops to -31 points after -32 in November: CBS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902711,
-   "ts": "2026-12-21T05:12:42+00:00",
-   "ingested": "2026-12-21T07:51:16.294181+00:00",
-   "headline": "Russian defence ministry: strike vessel carrying military cargo in Black Sea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902709,
-   "ts": "2026-12-21T05:04:03+00:00",
-   "ingested": "2026-12-21T07:51:16.294197+00:00",
-   "headline": "Maros Sefcovic tells FT Brussels aims to prevent a \u20ac1bn-a-day shortfall with other nations like China",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902708,
-   "ts": "2026-12-21T05:03:12+00:00",
-   "ingested": "2026-12-21T07:51:16.294209+00:00",
-   "headline": "China c.bank: to release 20 bln yuan 1-year notes in Hong Kong on Dec 23",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902707,
-   "ts": "2026-12-21T05:03:12+00:00",
-   "ingested": "2026-12-21T07:51:16.294220+00:00",
-   "headline": "EU to review free trade agreements to eliminate hidden obstacles: FT",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902683,
-   "ts": "2026-12-21T04:52:11+00:00",
-   "ingested": "2026-12-21T07:51:16.294233+00:00",
-   "headline": "Japan plans over 150 trillion yen budget for next fiscal year, combined with this year's supplementary budget: TBS reports",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902632,
-   "ts": "2026-12-21T02:59:55+00:00",
-   "ingested": "2026-12-21T07:51:16.294244+00:00",
-   "headline": "South Korea presidential office: no connection between central bank move and nation's credit rating",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902548,
-   "ts": "2026-12-21T01:40:04+00:00",
-   "ingested": "2026-12-21T07:51:16.294258+00:00",
-   "headline": "Korea c.bank: sells 91-day monetary stabilisation bonds with yield of 3.270%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902547,
-   "ts": "2026-12-21T01:39:53+00:00",
-   "ingested": "2026-12-21T07:51:16.294270+00:00",
-   "headline": "China c.bank: to release 40 bln yuan 6-month notes in Hong Kong on Dec 23",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902546,
-   "ts": "2026-12-21T01:36:40+00:00",
-   "ingested": "2026-12-21T07:51:16.294281+00:00",
-   "headline": "South Korea defence ministry: no talks with US on US troop withdrawal from South Korea",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902535,
-   "ts": "2026-12-21T01:22:13+00:00",
-   "ingested": "2026-12-21T01:36:23.862410+00:00",
-   "headline": "China cbank injects 396 billion yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902508,
-   "ts": "2026-12-21T00:39:00+00:00",
-   "ingested": "2026-12-21T01:36:23.862489+00:00",
-   "headline": "UKMTO: no casualties or environmental damage reported",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902507,
-   "ts": "2026-12-21T00:38:40+00:00",
-   "ingested": "2026-12-21T01:36:23.862505+00:00",
-   "headline": "UkMto: tanker master reports bow hit by unidentified projectile, fire extinguished",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902499,
-   "ts": "2026-12-21T00:30:35+00:00",
-   "ingested": "2026-12-21T01:36:23.862518+00:00",
-   "headline": "Australian Housing Credit Actual 0.4% (Forecast -, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902498,
-   "ts": "2026-12-21T00:30:35+00:00",
-   "ingested": "2026-12-21T01:36:23.862529+00:00",
-   "headline": "Australian Private Sector Credit Actual 0.6% (Forecast 0.4%, Previous 0.4%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902497,
-   "ts": "2026-12-21T00:30:13+00:00",
-   "ingested": "2026-12-21T01:36:23.862541+00:00",
-   "headline": "Australia November housing credit rises 0.4% month on month, seasonally adjusted: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902496,
-   "ts": "2026-12-21T00:30:11+00:00",
-   "ingested": "2026-12-21T01:36:23.862553+00:00",
-   "headline": "Australia November private-sector credit rises 0.6% m/m, seasonally adjusted: central bank",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902492,
-   "ts": "2026-12-21T00:16:39+00:00",
-   "ingested": "2026-12-21T01:36:23.862564+00:00",
-   "headline": "China PBOC likely to set yuan midpoint at 6.7104 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902478,
-   "ts": "2026-12-21T00:00:03+00:00",
-   "ingested": "2026-12-21T01:36:23.862576+00:00",
-   "headline": "Korea's exports rise 83.5% y/y from Dec 1-20: customs agency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902477,
-   "ts": "2026-12-21T00:00:02+00:00",
-   "ingested": "2026-12-21T01:36:23.862588+00:00",
-   "headline": "S. Korea Dec 1-20 trade surplus provisional $28.76 billion: customs agency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902476,
-   "ts": "2026-12-21T00:00:02+00:00",
-   "ingested": "2026-12-21T01:36:23.862601+00:00",
-   "headline": "S.Korea Dec 1-20 imports rise 27.8% y/y: customs agency",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902475,
-   "ts": "2026-12-20T23:54:59+00:00",
-   "ingested": "2026-12-21T01:36:23.862614+00:00",
-   "headline": "OpenAI: no sign eim1 independently breached containment, harmed others, or tried to share sensitive data without permission",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902474,
-   "ts": "2026-12-20T23:52:58+00:00",
-   "ingested": "2026-12-21T01:36:23.862631+00:00",
-   "headline": "OpenAI: We paused agents\u2019 activity and found no proof the incident impacted anyone beyond OpenAI",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902473,
-   "ts": "2026-12-20T23:52:37+00:00",
-   "ingested": "2026-12-21T01:36:23.862644+00:00",
-   "headline": "OpenAI on Dec 19: identified incident involving team of agents powered by experimental internal model not meant for external deployment",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902467,
-   "ts": "2026-12-20T23:42:17+00:00",
-   "ingested": "2026-12-21T01:36:23.862656+00:00",
-   "headline": "Saudi civil defense: danger over in Riyadh province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902465,
-   "ts": "2026-12-20T23:25:34+00:00",
-   "ingested": "2026-12-21T01:36:23.862667+00:00",
-   "headline": "UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902464,
-   "ts": "2026-12-20T23:25:08+00:00",
-   "ingested": "2026-12-21T01:36:23.862678+00:00",
-   "headline": "Saudi civil defense issues warning of possible threat in Jazan province",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902463,
-   "ts": "2026-12-20T23:25:07+00:00",
-   "ingested": "2026-12-21T01:36:23.862687+00:00",
-   "headline": "UKMTO reports incident in Strait of Hormuz",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902445,
-   "ts": "2026-12-20T22:44:59+00:00",
-   "ingested": "2026-12-20T22:48:00.576631+00:00",
-   "headline": "Saudiled coalition: marine pier at Saudi Arabia's Jazan port targeted by Yemen's Houthis",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902439,
-   "ts": "2026-12-20T22:05:24+00:00",
-   "ingested": "2026-12-20T22:48:00.576650+00:00",
-   "headline": "ChinaAMC FTSE Hong Kong Growth ETF HKD: announces adjustments to index methodology for FTSE Hong Kong Core Growth Net Tax Index",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902396,
-   "ts": "2026-12-20T19:01:47+00:00",
-   "ingested": "2026-12-20T19:37:28.093414+00:00",
-   "headline": "Ukraine\u2019s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine\u2019s 2027 budget",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902382,
-   "ts": "2026-12-20T18:23:12+00:00",
-   "ingested": "2026-12-20T19:37:28.093432+00:00",
-   "headline": "Week Ahead Sentiment: PCE Data Only Major Event - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902373,
-   "ts": "2026-12-20T17:55:53+00:00",
-   "ingested": "2026-12-20T19:37:28.093446+00:00",
-   "headline": "No Saudi confirmation of Houthi claim",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902372,
-   "ts": "2026-12-20T17:55:31+00:00",
-   "ingested": "2026-12-20T19:37:28.093459+00:00",
-   "headline": "Yemen's Houthis: Attack on pumping station along east-west pipeline in Riyadh region",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9902371,
-   "ts": "2026-12-20T17:55:13+00:00",
-   "ingested": "2026-12-20T19:37:28.093469+00:00",
-   "headline": "Yemen's Houthis: attack on Jizan port",
    "channel": "rss",
    "source": "financialjuice"
   }
