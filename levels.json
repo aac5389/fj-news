@@ -1,51 +1,51 @@
 {
- "updated_utc": "2026-12-24T15:55:49.176589+00:00",
- "updated_et": "2026-12-24 10:55 ET",
+ "updated_utc": "2026-12-24T21:00:58.528023+00:00",
+ "updated_et": "2026-12-24 16:00 ET",
  "note": "Yahoo futures are exchange-delayed: ES(CME) ~10 min, CL(NYMEX) and GC(COMEX) ~30 min. bar_age_min fields were measured at BUILD time and this file is only rewritten when the market moves - compute the true age as now minus last.time_utc. A symbol or live_proxy carrying stale:true is retained data from an earlier run kept through a fetch failure. Session = latest available; on weekends that is Friday's. For a real-time price use live_proxy: fetch its quote_url for the ETF's last price and multiply by ratio.",
  "symbols": {
   "ES": {
    "name": "E-mini S&P 500",
    "yahoo_symbol": "ES=F",
    "last": {
-    "price": 7494.25,
-    "time_utc": "2026-12-24T15:45:47+00:00",
-    "time_et": "2026-12-24 10:45 ET",
-    "bar_age_min": 10.1
+    "price": 7495.0,
+    "time_utc": "2026-12-24T18:00:00+00:00",
+    "time_et": "2026-12-24 13:00 ET",
+    "bar_age_min": 181.0
    },
    "live_proxy": {
-    "etf": "VOO",
-    "ratio": 11.014841,
-    "etf_bar_age_min": 0.1,
-    "etf_last": 680.28,
-    "etf_last_et": "2026-12-24 10:55 ET",
-    "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/VOO?interval=1m&range=1d",
-    "ratio_asof_et": "2026-12-24 10:45 ET",
+    "etf": "SPY",
+    "ratio": 10.12799,
+    "etf_bar_age_min": 181.0,
+    "etf_last": 740.23,
+    "etf_last_et": "2026-12-24 13:00 ET",
+    "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1m&range=1d",
+    "ratio_asof_et": "2026-12-24 13:00 ET",
     "bars_used": 30,
-    "fit_err_median": 0.1,
-    "fit_err_max": 0.76,
+    "fit_err_median": 0.17,
+    "fit_err_max": 2.04,
     "alternates": [
      {
-      "etf": "SPY",
-      "bar_age_min": 0.2,
-      "fit_err_median": 0.13
+      "etf": "IVV",
+      "bar_age_min": 181.0,
+      "fit_err_median": 0.19
      },
      {
-      "etf": "IVV",
-      "bar_age_min": 0.1,
-      "fit_err_median": 0.25
+      "etf": "VOO",
+      "bar_age_min": 181.1,
+      "fit_err_median": 0.17
      }
     ]
    },
    "regime": {
     "autocorr_1m_30": -0.225,
-    "autocorr_1m_60": -0.091,
-    "autocorr_1m_120": -0.065,
+    "autocorr_1m_60": -0.053,
+    "autocorr_1m_120": -0.002,
     "autocorr_hint": "positive => momentum (moves continue); negative => mean reversion (fades work); |value| under ~0.05 is noise, treat as neither",
-    "range_position": 0.95,
-    "vwap_dist": 11.58,
-    "vwap_z": 1.38,
-    "realized_vol_vs_atr14": 0.1,
-    "streak_1m_bars": 1
+    "range_position": 0.89,
+    "vwap_dist": 6.61,
+    "vwap_z": 0.96,
+    "realized_vol_vs_atr14": 0.16,
+    "streak_1m_bars": -1
    },
    "bars_5m": [
     [
@@ -171,10 +171,226 @@
     [
      "10:45",
      7494.5,
+     7495.0,
+     7490.75,
+     7493.5,
+     7752
+    ],
+    [
+     "10:50",
+     7493.5,
+     7495.25,
+     7492.0,
+     7494.0,
+     7330
+    ],
+    [
+     "10:55",
+     7494.0,
      7494.75,
-     7492.5,
+     7492.75,
+     7493.5,
+     5806
+    ],
+    [
+     "11:00",
+     7493.5,
+     7494.75,
+     7487.0,
+     7490.75,
+     11870
+    ],
+    [
+     "11:05",
+     7491.0,
+     7491.5,
+     7489.0,
+     7490.0,
+     5495
+    ],
+    [
+     "11:10",
+     7489.75,
+     7496.5,
+     7489.5,
+     7494.75,
+     7976
+    ],
+    [
+     "11:15",
+     7494.75,
+     7496.25,
+     7493.5,
      7494.25,
-     0
+     5351
+    ],
+    [
+     "11:20",
+     7494.0,
+     7497.25,
+     7492.75,
+     7497.25,
+     7109
+    ],
+    [
+     "11:25",
+     7497.25,
+     7499.0,
+     7496.25,
+     7497.25,
+     7069
+    ],
+    [
+     "11:30",
+     7497.25,
+     7499.25,
+     7497.0,
+     7497.25,
+     6951
+    ],
+    [
+     "11:35",
+     7497.25,
+     7497.25,
+     7488.75,
+     7489.75,
+     9883
+    ],
+    [
+     "11:40",
+     7489.5,
+     7490.5,
+     7486.75,
+     7487.75,
+     9471
+    ],
+    [
+     "11:45",
+     7487.75,
+     7489.25,
+     7483.75,
+     7488.25,
+     10580
+    ],
+    [
+     "11:50",
+     7488.5,
+     7492.0,
+     7488.0,
+     7491.75,
+     5908
+    ],
+    [
+     "11:55",
+     7492.0,
+     7494.25,
+     7490.5,
+     7493.0,
+     5724
+    ],
+    [
+     "12:00",
+     7493.25,
+     7498.5,
+     7493.25,
+     7498.0,
+     8335
+    ],
+    [
+     "12:05",
+     7498.0,
+     7499.0,
+     7494.75,
+     7497.25,
+     9689
+    ],
+    [
+     "12:10",
+     7497.25,
+     7498.5,
+     7489.5,
+     7492.0,
+     8775
+    ],
+    [
+     "12:15",
+     7491.75,
+     7495.25,
+     7491.75,
+     7495.0,
+     5820
+    ],
+    [
+     "12:20",
+     7495.25,
+     7497.75,
+     7494.75,
+     7496.75,
+     8432
+    ],
+    [
+     "12:25",
+     7497.0,
+     7499.75,
+     7496.25,
+     7497.25,
+     8572
+    ],
+    [
+     "12:30",
+     7497.25,
+     7498.0,
+     7490.5,
+     7492.25,
+     10912
+    ],
+    [
+     "12:35",
+     7492.25,
+     7493.75,
+     7488.25,
+     7489.5,
+     8451
+    ],
+    [
+     "12:40",
+     7489.75,
+     7490.25,
+     7483.25,
+     7485.75,
+     17325
+    ],
+    [
+     "12:45",
+     7485.75,
+     7488.0,
+     7485.0,
+     7487.0,
+     11480
+    ],
+    [
+     "12:50",
+     7487.25,
+     7490.75,
+     7483.75,
+     7490.75,
+     16365
+    ],
+    [
+     "12:55",
+     7490.25,
+     7498.0,
+     7486.25,
+     7496.5,
+     45517
+    ],
+    [
+     "13:00",
+     7496.5,
+     7499.0,
+     7493.5,
+     7495.0,
+     12341
     ]
    ],
    "bars_5m_cols": [
@@ -188,11 +404,11 @@
    "session": {
     "date_et": "2026-12-24",
     "open": 7461.5,
-    "high": 7496.0,
+    "high": 7499.75,
     "low": 7457.75,
-    "vwap": 7482.67,
-    "volume_poc": 7482.0,
-    "volume": 195922
+    "vwap": 7488.39,
+    "volume_poc": 7488.0,
+    "volume": 482211
    },
    "prior_session": {
     "date_et": "2026-12-23",
@@ -211,12 +427,12 @@
     {
      "name": "Personal Income and Outlays",
      "when_et": "2027-01-28 08:30 ET",
-     "minutes_until": 50254
+     "minutes_until": 49949
     },
     {
      "name": "Gross Domestic Product",
      "when_et": "2027-01-28 08:30 ET",
-     "minutes_until": 50254
+     "minutes_until": 49949
     }
    ]
   },
@@ -224,42 +440,42 @@
    "name": "WTI Crude Oil",
    "yahoo_symbol": "CL=F",
    "last": {
-    "price": 80.81,
-    "time_utc": "2026-12-24T15:45:54+00:00",
-    "time_et": "2026-12-24 10:45 ET",
-    "bar_age_min": 10.0
+    "price": 80.53,
+    "time_utc": "2026-12-24T18:00:00+00:00",
+    "time_et": "2026-12-24 13:00 ET",
+    "bar_age_min": 181.1
    },
    "live_proxy": {
     "etf": "USO",
-    "ratio": 0.592004,
-    "etf_bar_age_min": 0.4,
-    "etf_last": 136.65,
-    "etf_last_et": "2026-12-24 10:55 ET",
+    "ratio": 0.592014,
+    "etf_bar_age_min": 181.1,
+    "etf_last": 136.02,
+    "etf_last_et": "2026-12-24 13:00 ET",
     "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?interval=1m&range=1d",
-    "ratio_asof_et": "2026-12-24 10:45 ET",
+    "ratio_asof_et": "2026-12-24 13:00 ET",
     "bars_used": 30,
     "fit_err_median": 0.01,
-    "fit_err_max": 0.04,
+    "fit_err_max": 0.03,
     "alternates": [
      {
       "etf": "DBO",
-      "bar_age_min": 1.3,
-      "fit_err_median": 0.02
+      "bar_age_min": 181.2,
+      "fit_err_median": 0.01
      }
     ],
     "candidate_errors": [
-     "USL: only 3 bars overlap USL"
+     "USL: only 4 bars overlap USL"
     ]
    },
    "regime": {
-    "autocorr_1m_30": -0.246,
-    "autocorr_1m_60": -0.175,
-    "autocorr_1m_120": -0.126,
+    "autocorr_1m_30": -0.139,
+    "autocorr_1m_60": -0.009,
+    "autocorr_1m_120": 0.063,
     "autocorr_hint": "positive => momentum (moves continue); negative => mean reversion (fades work); |value| under ~0.05 is noise, treat as neither",
-    "range_position": 0.76,
-    "vwap_dist": 0.13,
-    "vwap_z": 1.18,
-    "realized_vol_vs_atr14": 0.14,
+    "range_position": 0.21,
+    "vwap_dist": -0.29,
+    "vwap_z": -1.78,
+    "realized_vol_vs_atr14": 0.2,
     "streak_1m_bars": 0
    },
    "bars_5m": [
@@ -386,10 +602,226 @@
     [
      "10:45",
      80.77,
-     80.81,
+     80.82,
      80.74,
+     80.82,
+     516
+    ],
+    [
+     "10:50",
      80.81,
-     0
+     80.97,
+     80.78,
+     80.92,
+     627
+    ],
+    [
+     "10:55",
+     80.92,
+     80.92,
+     80.8,
+     80.87,
+     524
+    ],
+    [
+     "11:00",
+     80.87,
+     80.89,
+     80.74,
+     80.75,
+     537
+    ],
+    [
+     "11:05",
+     80.75,
+     80.77,
+     80.71,
+     80.75,
+     395
+    ],
+    [
+     "11:10",
+     80.75,
+     80.92,
+     80.72,
+     80.91,
+     365
+    ],
+    [
+     "11:15",
+     80.91,
+     81.07,
+     80.91,
+     81.0,
+     796
+    ],
+    [
+     "11:20",
+     81.01,
+     81.01,
+     80.93,
+     80.95,
+     453
+    ],
+    [
+     "11:25",
+     80.94,
+     80.94,
+     80.85,
+     80.9,
+     714
+    ],
+    [
+     "11:30",
+     80.9,
+     80.92,
+     80.73,
+     80.87,
+     1070
+    ],
+    [
+     "11:35",
+     80.87,
+     81.0,
+     80.86,
+     80.95,
+     675
+    ],
+    [
+     "11:40",
+     80.96,
+     80.96,
+     80.81,
+     80.83,
+     432
+    ],
+    [
+     "11:45",
+     80.84,
+     80.87,
+     80.76,
+     80.8,
+     555
+    ],
+    [
+     "11:50",
+     80.8,
+     80.85,
+     80.78,
+     80.78,
+     371
+    ],
+    [
+     "11:55",
+     80.79,
+     80.85,
+     80.75,
+     80.82,
+     503
+    ],
+    [
+     "12:00",
+     80.82,
+     81.0,
+     80.82,
+     81.0,
+     845
+    ],
+    [
+     "12:05",
+     81.0,
+     81.04,
+     80.98,
+     81.03,
+     494
+    ],
+    [
+     "12:10",
+     81.04,
+     81.09,
+     81.0,
+     81.05,
+     448
+    ],
+    [
+     "12:15",
+     81.05,
+     81.13,
+     81.04,
+     81.08,
+     572
+    ],
+    [
+     "12:20",
+     81.08,
+     81.18,
+     81.07,
+     81.15,
+     454
+    ],
+    [
+     "12:25",
+     81.16,
+     81.25,
+     81.12,
+     81.22,
+     1102
+    ],
+    [
+     "12:30",
+     81.22,
+     81.22,
+     81.05,
+     81.05,
+     623
+    ],
+    [
+     "12:35",
+     81.05,
+     81.08,
+     80.98,
+     80.99,
+     585
+    ],
+    [
+     "12:40",
+     80.99,
+     81.02,
+     80.82,
+     80.84,
+     1149
+    ],
+    [
+     "12:45",
+     80.84,
+     80.87,
+     80.76,
+     80.77,
+     810
+    ],
+    [
+     "12:50",
+     80.76,
+     80.77,
+     80.67,
+     80.7,
+     1072
+    ],
+    [
+     "12:55",
+     80.7,
+     80.71,
+     80.52,
+     80.53,
+     807
+    ],
+    [
+     "13:00",
+     80.52,
+     80.56,
+     80.49,
+     80.53,
+     171
     ]
    ],
    "bars_5m_cols": [
@@ -403,11 +835,11 @@
    "session": {
     "date_et": "2026-12-24",
     "open": 80.36,
-    "high": 80.96,
+    "high": 81.25,
     "low": 80.34,
-    "vwap": 80.68,
-    "volume_poc": 80.6,
-    "volume": 10600
+    "vwap": 80.82,
+    "volume_poc": 80.85,
+    "volume": 28265
    },
    "prior_session": {
     "date_et": "2026-12-23",
@@ -426,18 +858,18 @@
     {
      "name": "API Crude Inventories",
      "when_et": "2026-12-29 16:30 ET",
-     "minutes_until": 7534,
+     "minutes_until": 7229,
      "note": "approximate; not holiday-adjusted"
     },
     {
      "name": "EIA Weekly Petroleum Status Report",
      "when_et": "2026-12-30 10:30 ET",
-     "minutes_until": 8614
+     "minutes_until": 8309
     },
     {
      "name": "API Crude Inventories",
      "when_et": "2027-01-05 16:30 ET",
-     "minutes_until": 17614,
+     "minutes_until": 17309,
      "note": "approximate; not holiday-adjusted"
     }
    ]
@@ -446,45 +878,45 @@
    "name": "Gold",
    "yahoo_symbol": "GC=F",
    "last": {
-    "price": 3654.9,
-    "time_utc": "2026-12-24T15:45:52+00:00",
-    "time_et": "2026-12-24 10:45 ET",
-    "bar_age_min": 10.2
+    "price": 3647.4,
+    "time_utc": "2026-12-24T18:00:00+00:00",
+    "time_et": "2026-12-24 13:00 ET",
+    "bar_age_min": 181.2
    },
    "live_proxy": {
-    "etf": "GLD",
-    "ratio": 10.964999,
-    "etf_bar_age_min": 0.0,
-    "etf_last": 332.83,
-    "etf_last_et": "2026-12-24 10:56 ET",
-    "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?interval=1m&range=1d",
-    "ratio_asof_et": "2026-12-24 10:45 ET",
+    "etf": "IAU",
+    "ratio": 53.467451,
+    "etf_bar_age_min": 181.3,
+    "etf_last": 68.17,
+    "etf_last_et": "2026-12-24 13:00 ET",
+    "quote_url": "https://query1.finance.yahoo.com/v8/finance/chart/IAU?interval=1m&range=1d",
+    "ratio_asof_et": "2026-12-24 13:00 ET",
     "bars_used": 30,
     "fit_err_median": 0.2,
-    "fit_err_max": 0.6,
+    "fit_err_max": 2.5,
     "alternates": [
      {
-      "etf": "IAU",
-      "bar_age_min": 0.4,
+      "etf": "GLD",
+      "bar_age_min": 181.2,
       "fit_err_median": 0.2
      },
      {
       "etf": "GLDM",
-      "bar_age_min": 0.3,
-      "fit_err_median": 0.2
+      "bar_age_min": 181.3,
+      "fit_err_median": 0.3
      }
     ]
    },
    "regime": {
-    "autocorr_1m_30": 0.087,
-    "autocorr_1m_60": -0.032,
-    "autocorr_1m_120": -0.11,
+    "autocorr_1m_30": -0.133,
+    "autocorr_1m_60": -0.127,
+    "autocorr_1m_120": -0.236,
     "autocorr_hint": "positive => momentum (moves continue); negative => mean reversion (fades work); |value| under ~0.05 is noise, treat as neither",
-    "range_position": 0.53,
-    "vwap_dist": 0.2,
-    "vwap_z": 0.04,
-    "realized_vol_vs_atr14": 0.12,
-    "streak_1m_bars": 0
+    "range_position": 0.31,
+    "vwap_dist": -3.0,
+    "vwap_z": -0.6,
+    "realized_vol_vs_atr14": 0.17,
+    "streak_1m_bars": 1
    },
    "bars_5m": [
     [
@@ -610,10 +1042,226 @@
     [
      "10:45",
      3653.9,
-     3655.5,
-     3653.9,
-     3654.9,
-     0
+     3655.7,
+     3651.8,
+     3652.7,
+     276
+    ],
+    [
+     "10:50",
+     3652.3,
+     3653.6,
+     3649.2,
+     3649.9,
+     357
+    ],
+    [
+     "10:55",
+     3649.7,
+     3650.4,
+     3645.7,
+     3649.3,
+     653
+    ],
+    [
+     "11:00",
+     3649.2,
+     3649.4,
+     3646.0,
+     3648.6,
+     451
+    ],
+    [
+     "11:05",
+     3648.5,
+     3651.3,
+     3647.6,
+     3650.7,
+     366
+    ],
+    [
+     "11:10",
+     3650.1,
+     3650.9,
+     3647.8,
+     3647.8,
+     249
+    ],
+    [
+     "11:15",
+     3647.7,
+     3650.8,
+     3647.7,
+     3650.4,
+     262
+    ],
+    [
+     "11:20",
+     3650.2,
+     3650.7,
+     3648.3,
+     3648.6,
+     285
+    ],
+    [
+     "11:25",
+     3648.3,
+     3649.8,
+     3647.7,
+     3649.0,
+     163
+    ],
+    [
+     "11:30",
+     3649.9,
+     3652.5,
+     3648.6,
+     3649.5,
+     554
+    ],
+    [
+     "11:35",
+     3649.4,
+     3650.3,
+     3645.9,
+     3646.6,
+     250
+    ],
+    [
+     "11:40",
+     3646.5,
+     3647.1,
+     3644.0,
+     3644.2,
+     436
+    ],
+    [
+     "11:45",
+     3644.3,
+     3646.0,
+     3643.1,
+     3645.9,
+     351
+    ],
+    [
+     "11:50",
+     3645.9,
+     3646.8,
+     3644.7,
+     3645.8,
+     237
+    ],
+    [
+     "11:55",
+     3645.9,
+     3648.3,
+     3645.9,
+     3648.0,
+     138
+    ],
+    [
+     "12:00",
+     3648.2,
+     3649.2,
+     3647.0,
+     3647.2,
+     226
+    ],
+    [
+     "12:05",
+     3647.4,
+     3648.3,
+     3646.0,
+     3647.6,
+     205
+    ],
+    [
+     "12:10",
+     3647.6,
+     3649.2,
+     3646.5,
+     3649.0,
+     151
+    ],
+    [
+     "12:15",
+     3648.7,
+     3649.4,
+     3647.8,
+     3649.0,
+     236
+    ],
+    [
+     "12:20",
+     3649.3,
+     3650.0,
+     3648.4,
+     3648.8,
+     263
+    ],
+    [
+     "12:25",
+     3648.2,
+     3648.5,
+     3645.2,
+     3646.2,
+     1127
+    ],
+    [
+     "12:30",
+     3646.1,
+     3647.8,
+     3644.8,
+     3647.5,
+     461
+    ],
+    [
+     "12:35",
+     3647.7,
+     3648.0,
+     3646.5,
+     3647.6,
+     81
+    ],
+    [
+     "12:40",
+     3647.6,
+     3648.5,
+     3647.1,
+     3648.0,
+     109
+    ],
+    [
+     "12:45",
+     3648.0,
+     3648.0,
+     3643.4,
+     3643.9,
+     208
+    ],
+    [
+     "12:50",
+     3643.9,
+     3644.4,
+     3640.2,
+     3643.3,
+     452
+    ],
+    [
+     "12:55",
+     3643.2,
+     3645.6,
+     3642.0,
+     3644.8,
+     258
+    ],
+    [
+     "13:00",
+     3645.2,
+     3647.7,
+     3644.8,
+     3647.4,
+     164
     ]
    ],
    "bars_5m_cols": [
@@ -628,10 +1276,10 @@
     "date_et": "2026-12-24",
     "open": 3651.8,
     "high": 3663.4,
-    "low": 3645.3,
-    "vwap": 3654.7,
+    "low": 3640.2,
+    "vwap": 3650.4,
     "volume_poc": 3649.0,
-    "volume": 5659
+    "volume": 14628
    },
    "prior_session": {
     "date_et": "2026-12-23",
@@ -650,12 +1298,12 @@
     {
      "name": "Personal Income and Outlays",
      "when_et": "2027-01-28 08:30 ET",
-     "minutes_until": 50254
+     "minutes_until": 49949
     },
     {
      "name": "Gross Domestic Product",
      "when_et": "2027-01-28 08:30 ET",
-     "minutes_until": 50254
+     "minutes_until": 49949
     }
    ]
   }
