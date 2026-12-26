@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-26T18:41:41.882841+00:00",
+ "updated": "2026-12-26T22:28:19.912471+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908340,
+   "ts": "2026-12-26T20:48:06+00:00",
+   "ingested": "2026-12-26T22:28:19.911833+00:00",
+   "headline": "Israeli military: struck and killed Hezbollah chief of staff",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908339,
+   "ts": "2026-12-26T20:47:03+00:00",
+   "ingested": "2026-12-26T22:28:19.911856+00:00",
+   "headline": "Lebanon's Middle East Airlines cancels over 30 Sunday flights due to protests: airline",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908098,
    "ts": "2026-12-25T22:43:30+00:00",
@@ -3983,22 +3999,6 @@
    "ts": "2026-12-22T01:00:22+00:00",
    "ingested": "2026-12-22T04:22:25.829377+00:00",
    "headline": "LG Electronics broadens automotive software partnership with Google",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903853,
-   "ts": "2026-12-22T00:30:04+00:00",
-   "ingested": "2026-12-22T04:22:25.829385+00:00",
-   "headline": "RBA members saw significant risks on both sides of inflation and unemployment forecasts",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903852,
-   "ts": "2026-12-22T00:30:04+00:00",
-   "ingested": "2026-12-22T04:22:25.829394+00:00",
-   "headline": "RBA board judged financial conditions restrictive, cash rate clearly above neutral estimates",
    "channel": "rss",
    "source": "financialjuice"
   }
