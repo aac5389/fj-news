@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-27T01:47:40.375303+00:00",
+ "updated": "2026-12-27T07:50:32.414840+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9908469,
+   "ts": "2026-12-27T07:29:58+00:00",
+   "ingested": "2026-12-27T07:50:32.414260+00:00",
+   "headline": "Crew safe and accounted for, no environmental impact reported so far",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908468,
+   "ts": "2026-12-27T07:29:33+00:00",
+   "ingested": "2026-12-27T07:50:32.414280+00:00",
+   "headline": "Vessel hit by unidentified projectile in engine room, causing fire on upper deck",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908467,
+   "ts": "2026-12-27T07:29:12+00:00",
+   "ingested": "2026-12-27T07:50:32.414293+00:00",
+   "headline": "UKMTO: reports incident 69nm northeast of Jubail, Saudi Arabia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908465,
+   "ts": "2026-12-27T06:54:21+00:00",
+   "ingested": "2026-12-27T07:50:32.414306+00:00",
+   "headline": "Saudi-led coalition: air defenses intercepted two drones launched by Yemen's Houthis toward western Saudi Arabia",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908464,
+   "ts": "2026-12-27T06:33:21+00:00",
+   "ingested": "2026-12-27T07:50:32.414318+00:00",
+   "headline": "Israeli military issues evacuation alert for residents of buildings in Lebanon's Nabi Chit village",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908453,
+   "ts": "2026-12-27T05:03:52+00:00",
+   "ingested": "2026-12-27T07:50:32.414329+00:00",
+   "headline": "Kuwait November Bank Loans to Private Sector Grow 6.70% Year-on-Year: Central Bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908452,
+   "ts": "2026-12-27T05:02:58+00:00",
+   "ingested": "2026-12-27T07:50:32.414339+00:00",
+   "headline": "Kuwait November M2 money supply down 0.23% y/y: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908434,
+   "ts": "2026-12-27T04:59:46+00:00",
+   "ingested": "2026-12-27T07:50:32.414350+00:00",
+   "headline": "Kuwait Oct bank lending to private sector rises 6.12% y/y: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908433,
+   "ts": "2026-12-27T04:58:23+00:00",
+   "ingested": "2026-12-27T07:50:32.414359+00:00",
+   "headline": "Kuwait Oct M2 money supply rises 0.36% y/y: central bank",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9908428,
+   "ts": "2026-12-27T04:03:24+00:00",
+   "ingested": "2026-12-27T07:50:32.414369+00:00",
+   "headline": "Lebanon's Hezbollah: chief of staff Abu Issa killed in Israeli strike on Mount Lebanon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9908370,
    "ts": "2026-12-27T01:30:25+00:00",
@@ -3919,86 +3999,6 @@
    "ts": "2026-12-22T01:29:27+00:00",
    "ingested": "2026-12-22T04:22:25.829257+00:00",
    "headline": "South Korea finance ministry plans gradual removal of nationwide fuel price caps next year",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903902,
-   "ts": "2026-12-22T01:29:27+00:00",
-   "ingested": "2026-12-22T04:22:25.829265+00:00",
-   "headline": "South Korea finance ministry to prioritize economic policy on tackling inequality",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903901,
-   "ts": "2026-12-22T01:23:15+00:00",
-   "ingested": "2026-12-22T04:22:25.829274+00:00",
-   "headline": "IMF: Undisclosed deficits and debt key in reassessing Senegal's public debt as distress",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903900,
-   "ts": "2026-12-22T01:22:43+00:00",
-   "ingested": "2026-12-22T04:22:25.829283+00:00",
-   "headline": "IMF: previously undisclosed deficits and debt put Senegal government's finances under significant pressure",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903899,
-   "ts": "2026-12-22T01:22:03+00:00",
-   "ingested": "2026-12-22T04:22:25.829292+00:00",
-   "headline": "China cbank injects 247 billion yuan via overnight reverse repos at 1.25%: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903898,
-   "ts": "2026-12-22T01:21:57+00:00",
-   "ingested": "2026-12-22T04:22:25.829303+00:00",
-   "headline": "IMF: Data show public and central government debt reached 120.6% and 111.6% of GDP in Senegal at end-2023",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903897,
-   "ts": "2026-12-22T01:21:30+00:00",
-   "ingested": "2026-12-22T04:22:25.829312+00:00",
-   "headline": "executive board also considers corrective steps already implemented and future promises by authorities",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903896,
-   "ts": "2026-12-22T01:20:44+00:00",
-   "ingested": "2026-12-22T04:22:25.829322+00:00",
-   "headline": "IMF: positive assessment of Senegal program performance under 2020 policy coordination instrument can no longer be maintained",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903895,
-   "ts": "2026-12-22T01:20:17+00:00",
-   "ingested": "2026-12-22T04:22:25.829331+00:00",
-   "headline": "IMF on Senegal: Executive board approves waivers for missed performance criteria due to corrective measures",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903894,
-   "ts": "2026-12-22T01:19:51+00:00",
-   "ingested": "2026-12-22T04:22:25.829340+00:00",
-   "headline": "IMF executive board reviews Senegal's misreporting under policy coordination instrument",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9903893,
-   "ts": "2026-12-22T01:18:17+00:00",
-   "ingested": "2026-12-22T04:22:25.829349+00:00",
-   "headline": "Japan finmin Katayama: new bond sales for next fiscal year will be capped to maintain market trust",
    "channel": "rss",
    "source": "financialjuice"
   }
