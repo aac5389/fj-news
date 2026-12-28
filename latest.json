@@ -1,7 +1,711 @@
 {
- "updated": "2026-12-28T10:47:28.489225+00:00",
+ "updated": "2026-12-28T21:11:25.057968+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9909690,
+   "ts": "2026-12-28T21:07:54+00:00",
+   "ingested": "2026-12-28T21:11:25.056080+00:00",
+   "headline": "Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909670,
+   "ts": "2026-12-28T20:22:11+00:00",
+   "ingested": "2026-12-28T21:11:25.056104+00:00",
+   "headline": "Tuesday FX Options Expiries",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909647,
+   "ts": "2026-12-28T19:53:46+00:00",
+   "ingested": "2026-12-28T21:11:25.056119+00:00",
+   "headline": "Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909641,
+   "ts": "2026-12-28T19:45:14+00:00",
+   "ingested": "2026-12-28T21:11:25.056133+00:00",
+   "headline": "US turned bulk carrier away from Cuba before strike - WSJ cites US official, ship tracking data",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909635,
+   "ts": "2026-12-28T19:32:00+00:00",
+   "ingested": "2026-12-28T21:11:25.056145+00:00",
+   "headline": "NYMEX Nat Gas Jan. futures settle at $2.9870/MMBTU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909634,
+   "ts": "2026-12-28T19:31:53+00:00",
+   "ingested": "2026-12-28T21:11:25.056158+00:00",
+   "headline": "NYMEX gasoline Jan. futures settle at $2.4168 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909633,
+   "ts": "2026-12-28T19:31:44+00:00",
+   "ingested": "2026-12-28T21:11:25.056168+00:00",
+   "headline": "NYMEX diesel Jan. futures settle at $3.1516 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909632,
+   "ts": "2026-12-28T19:31:33+00:00",
+   "ingested": "2026-12-28T21:11:25.056180+00:00",
+   "headline": "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909594,
+   "ts": "2026-12-28T18:28:53+00:00",
+   "ingested": "2026-12-28T21:11:25.056192+00:00",
+   "headline": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909573,
+   "ts": "2026-12-28T18:02:48+00:00",
+   "ingested": "2026-12-28T21:11:25.056204+00:00",
+   "headline": "US 5-Year Note Auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909571,
+   "ts": "2026-12-28T18:02:28+00:00",
+   "ingested": "2026-12-28T21:11:25.056217+00:00",
+   "headline": "US 5-Year Note Bid-to-Cover Actual 2.26 (Forecast -, Previous 2.370)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909569,
+   "ts": "2026-12-28T18:01:48+00:00",
+   "ingested": "2026-12-28T21:11:25.056229+00:00",
+   "headline": "US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909568,
+   "ts": "2026-12-28T18:01:47+00:00",
+   "ingested": "2026-12-28T21:11:25.056241+00:00",
+   "headline": "US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909567,
+   "ts": "2026-12-28T18:01:47+00:00",
+   "ingested": "2026-12-28T21:11:25.056252+00:00",
+   "headline": "US 3-Month Bill Bid-to-Cover Actual 2.92 (Forecast -, Previous 2.820)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909566,
+   "ts": "2026-12-28T18:00:19+00:00",
+   "ingested": "2026-12-28T21:11:25.056263+00:00",
+   "headline": "Treasury WI 5-year yield 4.880% before $70 billion auction.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909560,
+   "ts": "2026-12-28T17:45:36+00:00",
+   "ingested": "2026-12-28T21:11:25.056274+00:00",
+   "headline": "Fed bids for 3-month bills total $8.9 bln.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909559,
+   "ts": "2026-12-28T17:45:28+00:00",
+   "ingested": "2026-12-28T21:11:25.056284+00:00",
+   "headline": "Fed bids for 5-year notes total $6.9 bln.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909528,
+   "ts": "2026-12-28T17:16:29+00:00",
+   "ingested": "2026-12-28T21:11:25.056296+00:00",
+   "headline": "Sen. Coons: Will call Rubio to testify in January before Senate panel",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909508,
+   "ts": "2026-12-28T16:32:48+00:00",
+   "ingested": "2026-12-28T21:11:25.056308+00:00",
+   "headline": "US 2-Year Note Auction",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909498,
+   "ts": "2026-12-28T16:32:13+00:00",
+   "ingested": "2026-12-28T21:11:25.056318+00:00",
+   "headline": "US 2-Year Note Bid-to-Cover Actual 2.47 (Forecast -, Previous 2.650)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909497,
+   "ts": "2026-12-28T16:31:45+00:00",
+   "ingested": "2026-12-28T21:11:25.056329+00:00",
+   "headline": "US 6-Month Bill Bid-to-Cover Actual 3.02 (Forecast -, Previous 2.690)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909496,
+   "ts": "2026-12-28T16:31:45+00:00",
+   "ingested": "2026-12-28T21:11:25.056340+00:00",
+   "headline": "US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909495,
+   "ts": "2026-12-28T16:31:44+00:00",
+   "ingested": "2026-12-28T21:11:25.056350+00:00",
+   "headline": "US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909494,
+   "ts": "2026-12-28T16:30:57+00:00",
+   "ingested": "2026-12-28T21:11:25.056361+00:00",
+   "headline": "Treasury WI 2-year yield about 4.86% before $69 billion auction.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909477,
+   "ts": "2026-12-28T16:16:05+00:00",
+   "ingested": "2026-12-28T21:11:25.056373+00:00",
+   "headline": "Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909475,
+   "ts": "2026-12-28T16:09:14+00:00",
+   "ingested": "2026-12-28T21:11:25.056384+00:00",
+   "headline": "WATCH LIVE: Trump at signing ceremony",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909450,
+   "ts": "2026-12-28T15:40:29+00:00",
+   "ingested": "2026-12-28T21:11:25.056394+00:00",
+   "headline": "Trump ends news conference on Cuba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909449,
+   "ts": "2026-12-28T15:35:14+00:00",
+   "ingested": "2026-12-28T21:11:25.056405+00:00",
+   "headline": "Trump on Cuba: Phase one starts now, but it's not the end",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909436,
+   "ts": "2026-12-28T15:31:07+00:00",
+   "ingested": "2026-12-28T21:11:25.056416+00:00",
+   "headline": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909433,
+   "ts": "2026-12-28T15:30:02+00:00",
+   "ingested": "2026-12-28T21:11:25.056427+00:00",
+   "headline": "Trump: Haven't seen activity at Iran's Pickaxe Mountain",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909430,
+   "ts": "2026-12-28T15:23:15+00:00",
+   "ingested": "2026-12-28T21:11:25.056442+00:00",
+   "headline": "Trump: Strategically we didn't have to 'go all the way'.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909429,
+   "ts": "2026-12-28T15:23:03+00:00",
+   "ingested": "2026-12-28T21:11:25.056452+00:00",
+   "headline": "Trump on Cuba: We may go 'all the way'",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909428,
+   "ts": "2026-12-28T15:22:57+00:00",
+   "ingested": "2026-12-28T21:11:25.056462+00:00",
+   "headline": "Fear and Greed Index: 51/100 = Neutral",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909427,
+   "ts": "2026-12-28T15:20:56+00:00",
+   "ingested": "2026-12-28T21:11:25.056473+00:00",
+   "headline": "Trump on Cuba: Can't be confident we got every last drone.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909426,
+   "ts": "2026-12-28T15:18:15+00:00",
+   "ingested": "2026-12-28T21:11:25.056483+00:00",
+   "headline": "Trump: If Cuba doesn't satisfy us, we're not finished",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909406,
+   "ts": "2026-12-28T15:11:54+00:00",
+   "ingested": "2026-12-28T21:11:25.056494+00:00",
+   "headline": "Top US General Caine: US assets remain overhead, ready to respond.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909405,
+   "ts": "2026-12-28T15:11:04+00:00",
+   "ingested": "2026-12-28T21:11:25.056505+00:00",
+   "headline": "Top US General Caine: Jets dropped bombs on a Cuban facility at 2:48 AM.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909404,
+   "ts": "2026-12-28T15:09:45+00:00",
+   "ingested": "2026-12-28T21:11:25.056521+00:00",
+   "headline": "Top US General Caine on Cuba: Objectives included destroying Cuba's unmanned weapons capability and defending Guantanamo, the US was prepared to evacuate embassy personnel.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909403,
+   "ts": "2026-12-28T15:08:28+00:00",
+   "ingested": "2026-12-28T21:11:25.056532+00:00",
+   "headline": "US General Caine: At 1:57 AM ET, the US conducted strikes.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909398,
+   "ts": "2026-12-28T15:00:27+00:00",
+   "ingested": "2026-12-28T21:11:25.056543+00:00",
+   "headline": "Trump: We're not fighting now with Iran, we're just waiting around to see.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909392,
+   "ts": "2026-12-28T15:00:08+00:00",
+   "ingested": "2026-12-28T21:11:25.056553+00:00",
+   "headline": "Trump: Iran is in final period.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909391,
+   "ts": "2026-12-28T14:59:21+00:00",
+   "ingested": "2026-12-28T21:11:25.056564+00:00",
+   "headline": "Trump on Cuba: Willing to talk to them for a short while.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909390,
+   "ts": "2026-12-28T14:59:00+00:00",
+   "ingested": "2026-12-28T21:11:25.056574+00:00",
+   "headline": "Trump: Patience with Cuba is not unlimited.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909389,
+   "ts": "2026-12-28T14:58:49+00:00",
+   "ingested": "2026-12-28T21:11:25.056585+00:00",
+   "headline": "Trump: Rubio outlined our vision for a new, free future for Cuba.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909388,
+   "ts": "2026-12-28T14:57:31+00:00",
+   "ingested": "2026-12-28T21:11:25.056596+00:00",
+   "headline": "Trump on Cuba: Don't think more action would be necessary",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909387,
+   "ts": "2026-12-28T14:57:25+00:00",
+   "ingested": "2026-12-28T21:11:25.056606+00:00",
+   "headline": "Trump: We're ready to go if force is necessary",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909386,
+   "ts": "2026-12-28T14:57:18+00:00",
+   "ingested": "2026-12-28T21:11:25.056616+00:00",
+   "headline": "Trump to Cuba: Would be foolish to retaliate.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909385,
+   "ts": "2026-12-28T14:54:45+00:00",
+   "ingested": "2026-12-28T21:11:25.056627+00:00",
+   "headline": "Trump: Shipping lane near Cuba is a powerful one.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909384,
+   "ts": "2026-12-28T14:54:29+00:00",
+   "ingested": "2026-12-28T21:11:25.056637+00:00",
+   "headline": "Trump: Will find out where Cuba got its torpedoes from.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909383,
+   "ts": "2026-12-28T14:54:11+00:00",
+   "ingested": "2026-12-28T21:11:25.056653+00:00",
+   "headline": "Trump: Cuba has been covertly developing a weapons program. They were testing missiles, aerial drones, underwater drones, and had highly sophisticated torpedoes.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909382,
+   "ts": "2026-12-28T14:53:27+00:00",
+   "ingested": "2026-12-28T21:11:25.056664+00:00",
+   "headline": "Trump: The evolving nature of warfare created a deadly threat to the US.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909381,
+   "ts": "2026-12-28T14:51:54+00:00",
+   "ingested": "2026-12-28T21:11:25.056675+00:00",
+   "headline": "Trump: Cuba allowed its territory to be used as a spy base.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909380,
+   "ts": "2026-12-28T14:51:37+00:00",
+   "ingested": "2026-12-28T21:11:25.056685+00:00",
+   "headline": "Trump: The Cuban regime provided a foothold for our adversaries.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909379,
+   "ts": "2026-12-28T14:50:16+00:00",
+   "ingested": "2026-12-28T21:11:25.056698+00:00",
+   "headline": "Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909357,
+   "ts": "2026-12-28T14:34:10+00:00",
+   "ingested": "2026-12-28T21:11:25.056710+00:00",
+   "headline": "Mexico's President Sheinbaum: Mexico can help mediate between the US and Cuba if asked",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909342,
+   "ts": "2026-12-28T14:29:45+00:00",
+   "ingested": "2026-12-28T21:11:25.056723+00:00",
+   "headline": "Trump: There could be more US strikes against Cuba - NBC News.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909322,
+   "ts": "2026-12-28T14:14:29+00:00",
+   "ingested": "2026-12-28T21:11:25.056737+00:00",
+   "headline": "Trump asked about more attacks in Cuba: We\u2019ll see\u2019 - NBC.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909321,
+   "ts": "2026-12-28T14:13:25+00:00",
+   "ingested": "2026-12-28T21:11:25.056749+00:00",
+   "headline": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909320,
+   "ts": "2026-12-28T14:11:01+00:00",
+   "ingested": "2026-12-28T21:11:25.056759+00:00",
+   "headline": "Trump tells NBC nobody was shot in strikes against Cuba.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909319,
+   "ts": "2026-12-28T14:08:13+00:00",
+   "ingested": "2026-12-28T21:11:25.056770+00:00",
+   "headline": "Cuba's Foreign Minister Rodriguez: Cuba doesn't develop offensive weapon.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909315,
+   "ts": "2026-12-28T14:02:21+00:00",
+   "ingested": "2026-12-28T21:11:25.056781+00:00",
+   "headline": "US Sentiment: Cuba Strikes & Chip Export Concerns, Merry Christmas! - FJElite",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909312,
+   "ts": "2026-12-28T14:01:14+00:00",
+   "ingested": "2026-12-28T21:11:25.056792+00:00",
+   "headline": "Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909309,
+   "ts": "2026-12-28T13:59:45+00:00",
+   "ingested": "2026-12-28T21:11:25.056803+00:00",
+   "headline": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909307,
+   "ts": "2026-12-28T13:48:53+00:00",
+   "ingested": "2026-12-28T21:11:25.056814+00:00",
+   "headline": "US removes Changxin Memory Technologies from China 1260H list.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909279,
+   "ts": "2026-12-28T13:30:39+00:00",
+   "ingested": "2026-12-28T21:11:25.056825+00:00",
+   "headline": "US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909276,
+   "ts": "2026-12-28T13:30:01+00:00",
+   "ingested": "2026-12-28T21:11:25.056837+00:00",
+   "headline": "US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909275,
+   "ts": "2026-12-28T13:30:00+00:00",
+   "ingested": "2026-12-28T21:11:25.056849+00:00",
+   "headline": "US Advance Goods Trade Balance Actual -162.7B (Forecast -146.4B, Previous -149.68B)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909274,
+   "ts": "2026-12-28T13:29:40+00:00",
+   "ingested": "2026-12-28T21:11:25.056860+00:00",
+   "headline": "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909253,
+   "ts": "2026-12-28T13:10:32+00:00",
+   "ingested": "2026-12-28T21:11:25.056872+00:00",
+   "headline": "Schumer: Trump did not present evidence to justify the Cuba strike, neither I nor Congress was consulted.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909252,
+   "ts": "2026-12-28T13:09:19+00:00",
+   "ingested": "2026-12-28T21:11:25.056882+00:00",
+   "headline": "Trump: Cubans told Rubio they want peace - Fox News.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909251,
+   "ts": "2026-12-28T13:08:37+00:00",
+   "ingested": "2026-12-28T21:11:25.056892+00:00",
+   "headline": "Trump: Rubio spoke with Cuba - Fox News.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909250,
+   "ts": "2026-12-28T13:06:30+00:00",
+   "ingested": "2026-12-28T21:11:25.056906+00:00",
+   "headline": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 255.7 mln barrels last week, the lowest level on record.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909244,
+   "ts": "2026-12-28T13:00:06+00:00",
+   "ingested": "2026-12-28T21:11:25.056917+00:00",
+   "headline": "Secured overnight financing rate: 4.22% December 24th vs 4.19% December 23rd",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909234,
+   "ts": "2026-12-28T12:38:09+00:00",
+   "ingested": "2026-12-28T21:11:25.056951+00:00",
+   "headline": "UK Government Spokesperson on US strikes against Cuba: We are clear that the Cuban people must be free to choose their government and political system, and urge the government in Havana to respect their demands",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909233,
+   "ts": "2026-12-28T12:37:28+00:00",
+   "ingested": "2026-12-28T21:11:25.056964+00:00",
+   "headline": "UK Government spokesperson on US strikes against Cuba: We were not involved in the US military operation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909178,
+   "ts": "2026-12-28T11:43:04+00:00",
+   "ingested": "2026-12-28T21:11:25.056975+00:00",
+   "headline": "France\u2019s President Macron: Condemns US strikes against Cuba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909177,
+   "ts": "2026-12-28T11:42:06+00:00",
+   "ingested": "2026-12-28T21:11:25.056987+00:00",
+   "headline": "France\u2019s President Macron: US strikes against Cuba are a violation of international law",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909176,
+   "ts": "2026-12-28T11:41:37+00:00",
+   "ingested": "2026-12-28T21:11:25.056999+00:00",
+   "headline": "France\u2019s President Macron: Military action in Cuba in violation of international law",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909150,
+   "ts": "2026-12-28T11:11:12+00:00",
+   "ingested": "2026-12-28T21:11:25.057017+00:00",
+   "headline": "Cuba's D\u00edaz-Can\u00e9: Cuba calls on the UN to fulfill its duty to preserve international peace and security, and on the international community to defend Cuba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909149,
+   "ts": "2026-12-28T11:10:50+00:00",
+   "ingested": "2026-12-28T21:11:25.057029+00:00",
+   "headline": "Cuba's D\u00edaz-Canel: Cuba will do everything possible to avoid a military escalation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909148,
+   "ts": "2026-12-28T11:10:41+00:00",
+   "ingested": "2026-12-28T21:11:25.057040+00:00",
+   "headline": "Diaz-Canel: Cuba won't renounce its right to defend itself",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909147,
+   "ts": "2026-12-28T11:09:54+00:00",
+   "ingested": "2026-12-28T21:11:25.057057+00:00",
+   "headline": "Cuba's D\u00edaz-Canel: Cuba warns the American people that their government is trying to drag them into another war that will cause massive loss of life",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909146,
+   "ts": "2026-12-28T11:09:38+00:00",
+   "ingested": "2026-12-28T21:11:25.057072+00:00",
+   "headline": "Cuba's D\u00edaz-Can\u00e9: Cuba will not renounce its sovereign right to defend itself and to take all legitimate measures to do so",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909145,
+   "ts": "2026-12-28T11:08:16+00:00",
+   "ingested": "2026-12-28T21:11:25.057087+00:00",
+   "headline": "Cuba's D\u00edaz-Canel: Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909144,
+   "ts": "2026-12-28T11:07:57+00:00",
+   "ingested": "2026-12-28T21:11:25.057099+00:00",
+   "headline": "Cuba's D\u00edaz-Canel: Pretext used by the US government is false",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909143,
+   "ts": "2026-12-28T11:07:36+00:00",
+   "ingested": "2026-12-28T21:11:25.057110+00:00",
+   "headline": "Cuba's D\u00edaz-Canel: Armed forces remain ready to repel any aggression",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909142,
+   "ts": "2026-12-28T11:07:16+00:00",
+   "ingested": "2026-12-28T21:11:25.057125+00:00",
+   "headline": "Cuba's D\u00edaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9909141,
+   "ts": "2026-12-28T11:05:02+00:00",
+   "ingested": "2026-12-28T21:11:25.057135+00:00",
+   "headline": "China condemns the US for attacking Cuba",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9909128,
    "ts": "2026-12-28T10:34:33+00:00",
@@ -3295,710 +3999,6 @@
    "ts": "2026-12-23T12:51:41+00:00",
    "ingested": "2026-12-23T17:42:16.029021+00:00",
    "headline": "Democrats ask watchdog to probe US statistics integrity - NPR",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905998,
-   "ts": "2026-12-23T12:00:19+00:00",
-   "ingested": "2026-12-23T17:42:16.029028+00:00",
-   "headline": "US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905997,
-   "ts": "2026-12-23T12:00:00+00:00",
-   "ingested": "2026-12-23T17:42:16.029035+00:00",
-   "headline": "US MBA Mortgage Applications Actual -6% (Forecast -, Previous -0.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905895,
-   "ts": "2026-12-23T09:35:43+00:00",
-   "ingested": "2026-12-23T10:52:49.154059+00:00",
-   "headline": "Goldman Sachs: Euro Area December Inflation - FJElite",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905881,
-   "ts": "2026-12-23T09:17:56+00:00",
-   "ingested": "2026-12-23T10:52:49.154089+00:00",
-   "headline": "Trump: Chip exports legislation would \u201clikely cause a large-scale trade war, and worse.\u201d - WSJ.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905867,
-   "ts": "2026-12-23T09:16:13+00:00",
-   "ingested": "2026-12-23T10:52:49.154109+00:00",
-   "headline": "Trump: US should only be shielding Blackwell, and future elite chips; should sell China everything else - WSJ.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905861,
-   "ts": "2026-12-23T09:14:10+00:00",
-   "ingested": "2026-12-23T10:52:49.154127+00:00",
-   "headline": "Italian Non-EU Flash Trade Balance Actual 4.41B (Forecast -, Previous 2.34B)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905831,
-   "ts": "2026-12-23T08:36:25+00:00",
-   "ingested": "2026-12-23T10:52:49.154144+00:00",
-   "headline": "China has floated asserting jurisdiction over foreign-made chipmaking equipment containing Chinese rare earths - Source.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905830,
-   "ts": "2026-12-23T08:36:11+00:00",
-   "ingested": "2026-12-23T10:52:49.154159+00:00",
-   "headline": "Possible Chinese retaliatory measures include a total ban on exports of rare earths - Source.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905829,
-   "ts": "2026-12-23T08:35:55+00:00",
-   "ingested": "2026-12-23T10:52:49.154174+00:00",
-   "headline": "China weighs rare earth export curbs in retaliation for us chip legislation - Sources.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905828,
-   "ts": "2026-12-23T08:35:07+00:00",
-   "ingested": "2026-12-23T10:52:49.154188+00:00",
-   "headline": "ECB's Simkus: Concerned about rate of inflation in Eurozone.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905827,
-   "ts": "2026-12-23T08:33:54+00:00",
-   "ingested": "2026-12-23T10:52:49.154204+00:00",
-   "headline": "ECB's Simkus: Timing of further tightening to depend on data.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905826,
-   "ts": "2026-12-23T08:33:22+00:00",
-   "ingested": "2026-12-23T10:52:49.154219+00:00",
-   "headline": "ECB's Simkus: I don't think this is the end of rate hikes.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905808,
-   "ts": "2026-12-23T08:20:20+00:00",
-   "ingested": "2026-12-23T10:52:49.154234+00:00",
-   "headline": "Japan said to use 3.9% rate to calculate debt-servicing costs.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905792,
-   "ts": "2026-12-23T08:01:09+00:00",
-   "ingested": "2026-12-23T10:52:49.154249+00:00",
-   "headline": "Currency Strength Chart: Strongest: USD, JPY, CHF, EUR, AUD, CAD, GBP, NZD - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905791,
-   "ts": "2026-12-23T08:00:00+00:00",
-   "ingested": "2026-12-23T10:52:49.154264+00:00",
-   "headline": "Spanish GDP YoY Actual 2.7% (Forecast 2.7%, Previous 2.7%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905790,
-   "ts": "2026-12-23T08:00:00+00:00",
-   "ingested": "2026-12-23T10:52:49.154280+00:00",
-   "headline": "Spanish GDP QoQ Actual 0.7% (Forecast 0.6%, Previous 0.6%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905777,
-   "ts": "2026-12-23T07:41:36+00:00",
-   "ingested": "2026-12-23T10:52:49.154293+00:00",
-   "headline": "Iran claims two oil tankers hit mines near Hormuz - Press TV.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905776,
-   "ts": "2026-12-23T07:38:35+00:00",
-   "ingested": "2026-12-23T10:52:49.154306+00:00",
-   "headline": "Japan to reduce 2-year JGB issuance from January.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905775,
-   "ts": "2026-12-23T07:33:30+00:00",
-   "ingested": "2026-12-23T10:52:49.154319+00:00",
-   "headline": "Japan to compile second supplementary budget of \u00a514.1 trillion.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905774,
-   "ts": "2026-12-23T07:33:23+00:00",
-   "ingested": "2026-12-23T10:52:49.154333+00:00",
-   "headline": "Japan's debt-servicing costs said to hit record \u00a534.7 trillion.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905742,
-   "ts": "2026-12-23T07:00:52+00:00",
-   "ingested": "2026-12-23T10:52:49.154351+00:00",
-   "headline": "Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027 - Sources.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905740,
-   "ts": "2026-12-23T07:00:03+00:00",
-   "ingested": "2026-12-23T10:52:49.154364+00:00",
-   "headline": "German Imports Prices MoM Actual -0.3% (Forecast -, Previous 1.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905739,
-   "ts": "2026-12-23T07:00:03+00:00",
-   "ingested": "2026-12-23T10:52:49.154380+00:00",
-   "headline": "German Import Prices YoY Actual 11.3% (Forecast -, Previous 12.2%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905738,
-   "ts": "2026-12-23T07:00:02+00:00",
-   "ingested": "2026-12-23T10:52:49.154392+00:00",
-   "headline": "Swedish PPI MoM Actual 2.7% (Forecast -, Previous 0.9%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905737,
-   "ts": "2026-12-23T07:00:01+00:00",
-   "ingested": "2026-12-23T10:52:49.154405+00:00",
-   "headline": "Swedish PPI YoY Actual 13.5% (Forecast -, Previous 11.8%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905700,
-   "ts": "2026-12-23T06:19:53+00:00",
-   "ingested": "2026-12-23T10:52:49.154470+00:00",
-   "headline": "Japan government raises fy2027 real growth forecast to 1.4% from 1.1% in July.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905699,
-   "ts": "2026-12-23T06:19:04+00:00",
-   "ingested": "2026-12-23T10:52:49.154486+00:00",
-   "headline": "Japan government expects food sales tax cut to lower consumer inflation by 1.5 percentage points in fy2027.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905393,
-   "ts": "2026-12-23T00:46:52+00:00",
-   "ingested": "2026-12-23T03:37:32.247675+00:00",
-   "headline": "ASIC: corporate site and Moneysmart to stay accessible",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905392,
-   "ts": "2026-12-23T00:46:39+00:00",
-   "ingested": "2026-12-23T03:37:32.247708+00:00",
-   "headline": "ASIC: recognise temporary suspension of services could impact timely lodgement and annual review compliance",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905376,
-   "ts": "2026-12-23T00:22:54+00:00",
-   "ingested": "2026-12-23T03:37:32.247728+00:00",
-   "headline": "China PBOC forecast to set yuan midpoint at 6.7071 per dollar: estimate",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905356,
-   "ts": "2026-12-22T23:59:32+00:00",
-   "ingested": "2026-12-23T03:37:32.247752+00:00",
-   "headline": "BOJ minutes: many members said central bank must communicate to markets to avoid sparking worry it might reconsider pace of its ETF sales soon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905355,
-   "ts": "2026-12-22T23:55:54+00:00",
-   "ingested": "2026-12-23T03:37:32.247768+00:00",
-   "headline": "BOJ minutes: one member says neutral rate probably well above 1%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905354,
-   "ts": "2026-12-22T23:55:34+00:00",
-   "ingested": "2026-12-23T03:37:32.247785+00:00",
-   "headline": "BOJ minutes: one member said Bank of Japan's estimated neutral rate band may have a downward bias",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905353,
-   "ts": "2026-12-22T23:54:50+00:00",
-   "ingested": "2026-12-23T03:37:32.247803+00:00",
-   "headline": "BOJ minutes: some members urge swift increase of policy rate to neutral levels",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905352,
-   "ts": "2026-12-22T23:54:23+00:00",
-   "ingested": "2026-12-23T03:37:32.247818+00:00",
-   "headline": "BOJ minutes: members agreed central bank must focus on stabilizing core inflation around target",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905351,
-   "ts": "2026-12-22T23:53:54+00:00",
-   "ingested": "2026-12-23T03:37:32.247835+00:00",
-   "headline": "BOJ minutes: members shared view future timing, pace of rate increases should be based on assessing probability of baseline scenario unfolding and risks",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905350,
-   "ts": "2026-12-22T23:53:22+00:00",
-   "ingested": "2026-12-23T03:37:32.247851+00:00",
-   "headline": "BOJ minutes: one member says policy rate now within estimated neutral range, must consider risk future hikes could impact underlying inflation",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905349,
-   "ts": "2026-12-22T23:52:26+00:00",
-   "ingested": "2026-12-23T03:37:32.247868+00:00",
-   "headline": "BOJ minutes: members agree central bank should keep raising interest rates",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905348,
-   "ts": "2026-12-22T23:52:07+00:00",
-   "ingested": "2026-12-23T03:37:32.247886+00:00",
-   "headline": "Olj minutes: some members said suitable to hold policy rate steady at this meeting to confirm effect of past rate hikes on economic, price outlook",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905347,
-   "ts": "2026-12-22T23:51:44+00:00",
-   "ingested": "2026-12-23T03:37:32.247902+00:00",
-   "headline": "BOJ minutes: some members see no need for consecutive rate hikes as risk of wage-inflation spiral rising is limited",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905346,
-   "ts": "2026-12-22T23:51:10+00:00",
-   "ingested": "2026-12-23T03:37:32.247917+00:00",
-   "headline": "BOJ oct meeting minutes: several members say more time needed to examine economic, price risks and financial conditions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905331,
-   "ts": "2026-12-22T23:39:50+00:00",
-   "ingested": "2026-12-23T03:37:32.247931+00:00",
-   "headline": "Trump: will back Israel if it acts against Hamas for failing to disarm",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905330,
-   "ts": "2026-12-22T23:38:46+00:00",
-   "ingested": "2026-12-23T03:37:32.247943+00:00",
-   "headline": "Trump: Handling of Hamas will be up to Eisenkot",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905329,
-   "ts": "2026-12-22T23:37:53+00:00",
-   "ingested": "2026-12-23T03:37:32.247956+00:00",
-   "headline": "Trump: Syria wants Israel to leave its territory",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905328,
-   "ts": "2026-12-22T23:37:19+00:00",
-   "ingested": "2026-12-23T03:37:32.247969+00:00",
-   "headline": "Trump: believes Israel will return territory to Syria",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905327,
-   "ts": "2026-12-22T23:36:49+00:00",
-   "ingested": "2026-12-23T03:37:32.247982+00:00",
-   "headline": "Trump: believes Saudi Arabia is near joining Abraham Accords",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905326,
-   "ts": "2026-12-22T23:36:15+00:00",
-   "ingested": "2026-12-23T03:37:32.247995+00:00",
-   "headline": "GTCR nears agreement to acquire Applied Systems, sources say",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905325,
-   "ts": "2026-12-22T23:35:58+00:00",
-   "ingested": "2026-12-23T03:37:32.248011+00:00",
-   "headline": "Israel's Eisenkot: had a very productive meeting, covered many issues",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905324,
-   "ts": "2026-12-22T23:35:34+00:00",
-   "ingested": "2026-12-23T03:37:32.248024+00:00",
-   "headline": "Israel's Eisenkot thanks Trump for US support of Israel's security",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905323,
-   "ts": "2026-12-22T23:33:45+00:00",
-   "ingested": "2026-12-22T23:35:12.592853+00:00",
-   "headline": "Trump: No immediate plan on Iran",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905322,
-   "ts": "2026-12-22T23:33:19+00:00",
-   "ingested": "2026-12-22T23:35:12.592876+00:00",
-   "headline": "Trump: talked iran, hezbollah with Israel's Eisenkot",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905321,
-   "ts": "2026-12-22T23:33:19+00:00",
-   "ingested": "2026-12-22T23:35:12.592895+00:00",
-   "headline": "Drone launched by Yemen's Houthis towards west of Saudi Arabia intercepted and destroyed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905311,
-   "ts": "2026-12-22T23:31:26+00:00",
-   "ingested": "2026-12-22T23:35:12.592918+00:00",
-   "headline": "Australia's ACCC sees Australian east coast facing 4 PJ deficit to 18 PJ excess for Q2",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905309,
-   "ts": "2026-12-22T23:23:56+00:00",
-   "ingested": "2026-12-22T23:35:12.592933+00:00",
-   "headline": "Argentina privatizes state-owned water firm Aysa: economy minister",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905285,
-   "ts": "2026-12-22T22:52:22+00:00",
-   "ingested": "2026-12-22T23:35:12.592949+00:00",
-   "headline": "Rubio and Brazilian foreign minister agree US will reinstate Brazil's ambassador visa to Washington",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905284,
-   "ts": "2026-12-22T22:51:48+00:00",
-   "ingested": "2026-12-22T23:35:12.592968+00:00",
-   "headline": "Rubio and Brazilian foreign minister agree Brazil will grant agrement and issue visa for U.S. ambassador-designate: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905270,
-   "ts": "2026-12-22T22:35:29+00:00",
-   "ingested": "2026-12-22T23:35:12.592982+00:00",
-   "headline": "President Trump: Bill passed by Congress could harm U.S. chip sector - WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905269,
-   "ts": "2026-12-22T22:34:27+00:00",
-   "ingested": "2026-12-22T23:35:12.592995+00:00",
-   "headline": "Trump voices concerns over bill limiting chip exports - WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905256,
-   "ts": "2026-12-22T22:30:16+00:00",
-   "ingested": "2026-12-22T23:35:12.593010+00:00",
-   "headline": "Iraq forms second panel to identify those responsible for ship attacks: orders report within 24 hours - statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905255,
-   "ts": "2026-12-22T22:29:38+00:00",
-   "ingested": "2026-12-22T23:35:12.593025+00:00",
-   "headline": "Iraq creates panel led by pro-Iranian Hadi al-Amiri to oversee attacks on ships carrying Iraqi oil, visit Iran: statement",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905254,
-   "ts": "2026-12-22T22:26:00+00:00",
-   "ingested": "2026-12-22T23:35:12.593042+00:00",
-   "headline": "Peruvian government to declare national power system emergency over soaring energy demand from rising temperatures: President Fujimori",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905253,
-   "ts": "2026-12-22T22:23:35+00:00",
-   "ingested": "2026-12-22T23:35:12.593061+00:00",
-   "headline": "Iraq\u2019s PM: country won\u2019t tolerate assaults on security or resources after drone strike in southern Iraq",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905252,
-   "ts": "2026-12-22T22:20:10+00:00",
-   "ingested": "2026-12-22T23:35:12.593076+00:00",
-   "headline": "Saudi-led coalition: missile launched by Yemen's Houthis towards western Saudi Arabia intercepted and destroyed",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905251,
-   "ts": "2026-12-22T22:19:53+00:00",
-   "ingested": "2026-12-22T23:35:12.593094+00:00",
-   "headline": "Trump to sign agriculture bill on Wednesday: White House official",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905228,
-   "ts": "2026-12-22T22:14:58+00:00",
-   "ingested": "2026-12-22T23:35:12.593109+00:00",
-   "headline": "IMF: Ukraine requires additional debt relief from creditors to achieve 2035 debt target under baseline scenario",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905227,
-   "ts": "2026-12-22T22:09:13+00:00",
-   "ingested": "2026-12-22T23:35:12.593123+00:00",
-   "headline": "IMF: Ukraine\u2019s black sea export route closure could extend past June 2027",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905226,
-   "ts": "2026-12-22T22:04:37+00:00",
-   "ingested": "2026-12-22T23:35:12.593137+00:00",
-   "headline": "Trump: 'we'll see' when asked if he will approve AI chips export control bill",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905225,
-   "ts": "2026-12-22T22:04:17+00:00",
-   "ingested": "2026-12-22T23:35:12.593151+00:00",
-   "headline": "IMF: Ukraine's Black Sea export route closure likely through June 2027 under baseline scenario",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905224,
-   "ts": "2026-12-22T22:03:46+00:00",
-   "ingested": "2026-12-22T23:35:12.593165+00:00",
-   "headline": "Trump, Israel's new Prime Minister Eisenkot start initial in-person discussions",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905219,
-   "ts": "2026-12-22T22:01:23+00:00",
-   "ingested": "2026-12-22T23:35:12.593178+00:00",
-   "headline": "IMF: Ukraine's economic rebound delayed by a year amid extended conflict",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905215,
-   "ts": "2026-12-22T21:48:51+00:00",
-   "ingested": "2026-12-22T23:35:12.593199+00:00",
-   "headline": "UKMTO: Received time-late report that a tanker was struck by an unknown projectile on the starboard side in the vicinity of Basrah Oil Terminal in Iraq",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905191,
-   "ts": "2026-12-22T21:28:16+00:00",
-   "ingested": "2026-12-22T23:35:12.593213+00:00",
-   "headline": "UKMTO gets a report of an incident involving a bulk carrier and forces.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905174,
-   "ts": "2026-12-22T21:13:33+00:00",
-   "ingested": "2026-12-22T23:35:12.593226+00:00",
-   "headline": "Kyiv Mayor: Under Russian ballistic missile attack - AFP",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905171,
-   "ts": "2026-12-22T21:03:40+00:00",
-   "ingested": "2026-12-22T23:35:12.593239+00:00",
-   "headline": "Nvidia chips went to Iran via China and Southeast Asia - NYT. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905156,
-   "ts": "2026-12-22T21:01:05+00:00",
-   "ingested": "2026-12-22T23:35:12.593253+00:00",
-   "headline": "Nvidia chips found this year in Iranian drones - NYT. $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905119,
-   "ts": "2026-12-22T20:13:13+00:00",
-   "ingested": "2026-12-22T23:35:12.593273+00:00",
-   "headline": "Lawmakers ask financial services for post-quantum cryptography",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905107,
-   "ts": "2026-12-22T19:46:47+00:00",
-   "ingested": "2026-12-22T23:35:12.593287+00:00",
-   "headline": "Brent crude futures settle at $93.90/bbl, up $3.29, 3.63%",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905106,
-   "ts": "2026-12-22T19:41:29+00:00",
-   "ingested": "2026-12-22T23:35:12.593299+00:00",
-   "headline": "RBNZ reviews operations to prepare for shocks to the economy",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905095,
-   "ts": "2026-12-22T19:31:53+00:00",
-   "ingested": "2026-12-22T23:35:12.593312+00:00",
-   "headline": "NYMEX Nat Gas Jan. futures settle at $3.5790/MMBTU",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905094,
-   "ts": "2026-12-22T19:31:19+00:00",
-   "ingested": "2026-12-22T23:35:12.593325+00:00",
-   "headline": "NYMEX gasoline Jan. futures settle at $2.5033 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905093,
-   "ts": "2026-12-22T19:31:14+00:00",
-   "ingested": "2026-12-22T23:35:12.593337+00:00",
-   "headline": "NYMEX diesel Jan. futures settle at $3.4213 a gallon",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905092,
-   "ts": "2026-12-22T19:31:05+00:00",
-   "ingested": "2026-12-22T23:35:12.593350+00:00",
-   "headline": "NYMEX WTI crude Feb. futures settle at $84.34 a barrel, up $2.67, 3.27%.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905088,
-   "ts": "2026-12-22T19:23:11+00:00",
-   "ingested": "2026-12-22T23:35:12.593365+00:00",
-   "headline": "OpenAI issues update on approach to safety cases, requires safety cases for all research inference jobs.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905086,
-   "ts": "2026-12-22T19:19:46+00:00",
-   "ingested": "2026-12-22T23:35:12.593382+00:00",
-   "headline": "Trump to Axios' Ravid about Israel's PM Eisankot Meeting: \"I feel good about the meeting. There is a lot of good spirit - Phone Interview.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905066,
-   "ts": "2026-12-22T19:02:11+00:00",
-   "ingested": "2026-12-22T23:35:12.593399+00:00",
-   "headline": "METR warns Anthropic's AI infeasible for humans to monitor.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905065,
-   "ts": "2026-12-22T19:00:25+00:00",
-   "ingested": "2026-12-22T23:35:12.593412+00:00",
-   "headline": "Anthropic agents lied more than previously known - Independent Evaluator",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905035,
-   "ts": "2026-12-22T18:25:32+00:00",
-   "ingested": "2026-12-22T18:43:19.978284+00:00",
-   "headline": "CENTCOM: Commander concluded Middle East trip on Dec. 22, meeting senior civilian, military leaders in Bahrain, Kuwait, Jordan and Israel while visiting deployed US troops - Post on X",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9905034,
-   "ts": "2026-12-22T18:18:40+00:00",
-   "ingested": "2026-12-22T18:43:19.978308+00:00",
-   "headline": "Mexico aims to keep Taiwan chips from inflating its US surplus.",
    "channel": "rss",
    "source": "financialjuice"
   }
