@@ -1,7 +1,271 @@
 {
- "updated": "2026-12-30T15:24:15.673741+00:00",
+ "updated": "2026-12-30T21:32:15.588200+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": 9912119,
+   "ts": "2026-12-30T21:01:05+00:00",
+   "ingested": "2026-12-30T21:32:15.586991+00:00",
+   "headline": "Trump's meeting on Iran expected Wednesday evening - Axios, citing two US officials",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912109,
+   "ts": "2026-12-30T20:30:18+00:00",
+   "ingested": "2026-12-30T21:32:15.587012+00:00",
+   "headline": "Fujitsu plans to invest 300b yen in quantum computing over 5 years - Nikkei",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912108,
+   "ts": "2026-12-30T20:29:07+00:00",
+   "ingested": "2026-12-30T21:32:15.587023+00:00",
+   "headline": "Trump signs bill extending foreign intel authority - White House",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912106,
+   "ts": "2026-12-30T20:19:31+00:00",
+   "ingested": "2026-12-30T21:32:15.587035+00:00",
+   "headline": "US official confirms Trump cabinet-level meeting on Iran today - Axios",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912090,
+   "ts": "2026-12-30T20:10:38+00:00",
+   "ingested": "2026-12-30T21:32:15.587044+00:00",
+   "headline": "Trump cabinet-level meeting on Iran today - CBS",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912055,
+   "ts": "2026-12-30T19:43:21+00:00",
+   "ingested": "2026-12-30T21:32:15.587053+00:00",
+   "headline": "Brent crude futures settle at $87.03/bbl, down $2.34, 2.62%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912044,
+   "ts": "2026-12-30T19:32:01+00:00",
+   "ingested": "2026-12-30T21:32:15.587062+00:00",
+   "headline": "NYMEX Nat Gas Feb. futures settle at $2.7480/MMBTU",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912043,
+   "ts": "2026-12-30T19:31:23+00:00",
+   "ingested": "2026-12-30T21:32:15.587070+00:00",
+   "headline": "NYMEX diesel Jan. futures settle at $2.9876 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912042,
+   "ts": "2026-12-30T19:31:16+00:00",
+   "ingested": "2026-12-30T21:32:15.587077+00:00",
+   "headline": "NYMEX gasoline Jan. futures settle at $2.3985 a gallon",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912041,
+   "ts": "2026-12-30T19:31:05+00:00",
+   "ingested": "2026-12-30T21:32:15.587086+00:00",
+   "headline": "NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912019,
+   "ts": "2026-12-30T19:02:13+00:00",
+   "ingested": "2026-12-30T21:32:15.587098+00:00",
+   "headline": "Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912017,
+   "ts": "2026-12-30T19:02:03+00:00",
+   "ingested": "2026-12-30T21:32:15.587109+00:00",
+   "headline": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912016,
+   "ts": "2026-12-30T19:01:53+00:00",
+   "ingested": "2026-12-30T21:32:15.587119+00:00",
+   "headline": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912015,
+   "ts": "2026-12-30T19:01:43+00:00",
+   "ingested": "2026-12-30T21:32:15.587127+00:00",
+   "headline": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912014,
+   "ts": "2026-12-30T19:01:33+00:00",
+   "ingested": "2026-12-30T21:32:15.587136+00:00",
+   "headline": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912013,
+   "ts": "2026-12-30T19:01:24+00:00",
+   "ingested": "2026-12-30T21:32:15.587148+00:00",
+   "headline": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912012,
+   "ts": "2026-12-30T19:01:12+00:00",
+   "ingested": "2026-12-30T21:32:15.587163+00:00",
+   "headline": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912011,
+   "ts": "2026-12-30T19:01:03+00:00",
+   "ingested": "2026-12-30T21:32:15.587174+00:00",
+   "headline": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912010,
+   "ts": "2026-12-30T19:00:52+00:00",
+   "ingested": "2026-12-30T21:32:15.587185+00:00",
+   "headline": "Fed Minutes: Almost all participants at December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912009,
+   "ts": "2026-12-30T19:00:51+00:00",
+   "ingested": "2026-12-30T21:32:15.587196+00:00",
+   "headline": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912008,
+   "ts": "2026-12-30T19:00:41+00:00",
+   "ingested": "2026-12-30T21:32:15.587209+00:00",
+   "headline": "Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9912007,
+   "ts": "2026-12-30T19:00:24+00:00",
+   "ingested": "2026-12-30T21:32:15.587217+00:00",
+   "headline": "Fed Minutes: All participants supported a 25-basis-point rate hike",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911990,
+   "ts": "2026-12-30T18:32:16+00:00",
+   "ingested": "2026-12-30T21:32:15.587227+00:00",
+   "headline": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911988,
+   "ts": "2026-12-30T18:18:16+00:00",
+   "ingested": "2026-12-30T21:32:15.587238+00:00",
+   "headline": "Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over \"tainted data\" dispute. $TSLA $SPCX $ANT",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911967,
+   "ts": "2026-12-30T18:02:04+00:00",
+   "ingested": "2026-12-30T21:32:15.587246+00:00",
+   "headline": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 477)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911966,
+   "ts": "2026-12-30T18:01:32+00:00",
+   "ingested": "2026-12-30T21:32:15.587255+00:00",
+   "headline": "US Baker Hughes Total Rig Count Actual 614 (Forecast -, Previous 614)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911924,
+   "ts": "2026-12-30T17:02:59+00:00",
+   "ingested": "2026-12-30T21:32:15.587264+00:00",
+   "headline": "US Intel assesses that the Cuban regime remains deeply entrenched - CNN.",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911837,
+   "ts": "2026-12-30T15:34:39+00:00",
+   "ingested": "2026-12-30T21:32:15.587273+00:00",
+   "headline": "Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911836,
+   "ts": "2026-12-30T15:32:51+00:00",
+   "ingested": "2026-12-30T21:32:15.587283+00:00",
+   "headline": "SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding - NYT. $SPCX $ANT $TSLA",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911830,
+   "ts": "2026-12-30T15:31:11+00:00",
+   "ingested": "2026-12-30T21:32:15.587291+00:00",
+   "headline": "EIA Crude Cushing Inventories  Actual -0.039M (Forecast -, Previous 1.218M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911828,
+   "ts": "2026-12-30T15:30:01+00:00",
+   "ingested": "2026-12-30T21:32:15.587300+00:00",
+   "headline": "EIA Gasoline Inventories Actual -0.463M (Forecast 2M, Previous 0.877M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911827,
+   "ts": "2026-12-30T15:30:01+00:00",
+   "ingested": "2026-12-30T21:32:15.587308+00:00",
+   "headline": "EIA Crude Oil Inventories Actual 4.96M (Forecast 0.5M, Previous 0.828M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
+  {
+   "guid": 9911826,
+   "ts": "2026-12-30T15:30:01+00:00",
+   "ingested": "2026-12-30T21:32:15.587316+00:00",
+   "headline": "EIA Distillate Inventories Actual 4.383M (Forecast 2M, Previous 1.661M)",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9911805,
    "ts": "2026-12-30T15:08:57+00:00",
@@ -3735,270 +3999,6 @@
    "ts": "2026-12-24T16:14:43+00:00",
    "ingested": "2026-12-24T16:44:30.779182+00:00",
    "headline": "Putin: Have not received a proposal for an extended holiday ceasefire. Taking control of the rest of Donetsk is a tough task for Russia",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907554,
-   "ts": "2026-12-24T16:09:30+00:00",
-   "ingested": "2026-12-24T16:44:30.779191+00:00",
-   "headline": "Putin: Ceasefire is being respected as a whole",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907539,
-   "ts": "2026-12-24T15:37:20+00:00",
-   "ingested": "2026-12-24T16:44:30.779201+00:00",
-   "headline": "Binance Wallet: Confirmed that none of Binance Wallet's cross-chain vendors route transactions through the affected contract.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907538,
-   "ts": "2026-12-24T15:36:45+00:00",
-   "ingested": "2026-12-24T16:44:30.779211+00:00",
-   "headline": "Binance Wallet: Butter network's legacy router v3 contract has been exploited, attackers using token approvals previously granted by users to transfer assets.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907506,
-   "ts": "2026-12-24T15:01:42+00:00",
-   "ingested": "2026-12-24T16:44:30.779221+00:00",
-   "headline": "US 4-Week Bill High Yield Actual 4.165% (Forecast -, Previous 4.135%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907505,
-   "ts": "2026-12-24T15:01:42+00:00",
-   "ingested": "2026-12-24T16:44:30.779229+00:00",
-   "headline": "US 4-Week Bill Bid-to-Cover Actual 2.89 (Forecast -, Previous 2.940)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907495,
-   "ts": "2026-12-24T14:48:15+00:00",
-   "ingested": "2026-12-24T16:44:30.779236+00:00",
-   "headline": "Pentagon: AI is accelerating the speed and scale of cyber threats.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907480,
-   "ts": "2026-12-24T14:45:35+00:00",
-   "ingested": "2026-12-24T16:44:30.779243+00:00",
-   "headline": "Fed bids for 4-week bills total $6.9 bln.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907465,
-   "ts": "2026-12-24T14:21:38+00:00",
-   "ingested": "2026-12-24T16:44:30.779253+00:00",
-   "headline": "Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907455,
-   "ts": "2026-12-24T14:04:19+00:00",
-   "ingested": "2026-12-24T16:44:30.779261+00:00",
-   "headline": "Nvidia and SpaceX have joined the industry group frontier model forum as new members - The Information. $NVDA $SPCX",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907454,
-   "ts": "2026-12-24T14:03:45+00:00",
-   "ingested": "2026-12-24T16:44:30.779269+00:00",
-   "headline": "Frontier Model Forum is developing an AI incident reporting framework - The Information.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907442,
-   "ts": "2026-12-24T13:59:38+00:00",
-   "ingested": "2026-12-24T16:44:30.779276+00:00",
-   "headline": "Effective Fed Funds Rate 4.14% Dec. 23 vs 4.14% Dec. 22",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907436,
-   "ts": "2026-12-24T13:37:33+00:00",
-   "ingested": "2026-12-24T16:44:30.779283+00:00",
-   "headline": "Gazprom: Far Eastern gas route to China will start working in a month",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907435,
-   "ts": "2026-12-24T13:36:50+00:00",
-   "ingested": "2026-12-24T16:44:30.779291+00:00",
-   "headline": "Russia's Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907375,
-   "ts": "2026-12-24T12:20:48+00:00",
-   "ingested": "2026-12-24T16:44:30.779298+00:00",
-   "headline": "Zelenskiy: Ukraine will ask US to ensure appropriate communications with Russia to guarantee full ceasefire",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907340,
-   "ts": "2026-12-24T11:49:00+00:00",
-   "ingested": "2026-12-24T16:44:30.779305+00:00",
-   "headline": "Rubio urges Trump to play long game on Cuba - WSJ",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907294,
-   "ts": "2026-12-24T10:36:52+00:00",
-   "ingested": "2026-12-24T16:44:30.779312+00:00",
-   "headline": "South Korea's NPS extends strategic FX hedging with BoK through 2027.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907241,
-   "ts": "2026-12-24T09:16:34+00:00",
-   "ingested": "2026-12-24T09:28:22.190144+00:00",
-   "headline": "ECB's Stournaras: ECB likely to pause rate hikes at its next meeting.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907240,
-   "ts": "2026-12-24T09:16:24+00:00",
-   "ingested": "2026-12-24T09:28:22.190171+00:00",
-   "headline": "ECB's Stournaras: No need for more forceful response from ECB to the ongoing rise in inflation.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907239,
-   "ts": "2026-12-24T09:16:13+00:00",
-   "ingested": "2026-12-24T09:28:22.190189+00:00",
-   "headline": "ECB's Stournaras: Smooth adjustment needed to avoid hurting the real economy.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907189,
-   "ts": "2026-12-24T08:02:29+00:00",
-   "ingested": "2026-12-24T09:28:22.190206+00:00",
-   "headline": "Currency Strength Chart: Strongest: AUD, NZD, GBP, CHF, EUR, CAD, USD, JPY - Weakest",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907183,
-   "ts": "2026-12-24T08:01:09+00:00",
-   "ingested": "2026-12-24T09:28:22.190223+00:00",
-   "headline": "South Korea to issue 15.5t won of treasury bonds in January.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907182,
-   "ts": "2026-12-24T07:59:16+00:00",
-   "ingested": "2026-12-24T09:28:22.190237+00:00",
-   "headline": "UKMTO gets report of incident in vicinity of Shinas, Oman.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907167,
-   "ts": "2026-12-24T07:08:45+00:00",
-   "ingested": "2026-12-24T09:28:22.190253+00:00",
-   "headline": "China Foreign Ministry, on US trade truce extension, chips legislation: Hope US, China will meet each other halfway.",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907119,
-   "ts": "2026-12-24T06:14:06+00:00",
-   "ingested": "2026-12-24T09:28:22.190339+00:00",
-   "headline": "Japanese Chain Store Sales YoY Actual -0% (Forecast -, Previous 1%)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907118,
-   "ts": "2026-12-24T06:14:06+00:00",
-   "ingested": "2026-12-24T09:28:22.190356+00:00",
-   "headline": "Japanese Leading Indicator Change Rev. Actual 0.2 (Forecast -, Previous 0.4)",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907104,
-   "ts": "2026-12-24T05:41:16+00:00",
-   "ingested": "2026-12-24T09:28:22.190370+00:00",
-   "headline": "Saudi October imports decline 4.8%: government data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907103,
-   "ts": "2026-12-24T05:40:57+00:00",
-   "ingested": "2026-12-24T09:28:22.190384+00:00",
-   "headline": "Saudi Oct non-oil exports, including re-exports, decline 12.0%: govt data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907102,
-   "ts": "2026-12-24T05:40:46+00:00",
-   "ingested": "2026-12-24T09:28:22.190403+00:00",
-   "headline": "Saudi oct merchandise exports rise 28.9%: govt data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907101,
-   "ts": "2026-12-24T05:40:34+00:00",
-   "ingested": "2026-12-24T09:28:22.190416+00:00",
-   "headline": "Saudi oil exports in October rose 48.9%: government data",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907100,
-   "ts": "2026-12-24T05:33:04+00:00",
-   "ingested": "2026-12-24T09:28:22.190431+00:00",
-   "headline": "Japan PM Takaichi: tax receipts for fy2027 projected at 99.8 trillion yen",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907093,
-   "ts": "2026-12-24T05:31:48+00:00",
-   "ingested": "2026-12-24T09:28:22.190443+00:00",
-   "headline": "Dutch final Q3 GDP rises 2.2% y/y NSA: CBS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907089,
-   "ts": "2026-12-24T05:30:04+00:00",
-   "ingested": "2026-12-24T09:28:22.190456+00:00",
-   "headline": "Dutch final Q3 GDP rises 0.7% q/q SA: CBS",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9907088,
-   "ts": "2026-12-24T05:30:03+00:00",
-   "ingested": "2026-12-24T09:28:22.190470+00:00",
-   "headline": "Dutch GDP QoQ Final SA Actual 0.7% (Forecast 0.6%, Previous 0.6%)",
    "channel": "rss",
    "source": "financialjuice"
   }
