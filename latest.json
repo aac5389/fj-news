@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T18:42:08.715772+00:00",
+ "updated": "2027-01-02T00:14:58.319640+00:00",
  "count": 500,
  "items": [
+  {
+   "guid": null,
+   "ts": "2026-12-31T12:00:00+00:00",
+   "ingested": "2027-01-02T00:14:58.318952+00:00",
+   "headline": "This RSS feed has closed. Use the FinancialJuice API instead",
+   "channel": "rss",
+   "source": "financialjuice"
+  },
   {
    "guid": 9913779,
    "ts": "2027-01-01T18:38:52+00:00",
@@ -3991,14 +3999,6 @@
    "ts": "2026-12-28T07:37:22+00:00",
    "ingested": "2026-12-28T10:47:28.488428+00:00",
    "headline": "US Sec. of Defense Hegseth: Strike destroyed specifically air and sea attack drones",
-   "channel": "rss",
-   "source": "financialjuice"
-  },
-  {
-   "guid": 9908964,
-   "ts": "2026-12-28T07:37:08+00:00",
-   "ingested": "2026-12-28T10:47:28.488443+00:00",
-   "headline": "US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones",
    "channel": "rss",
    "source": "financialjuice"
   }
